@@ -246,6 +246,7 @@
     </div>
 
     <button class="tutorial-btn" id="open-tutorial" type="button">不会装描述文件？点我看教程</button>
+    <button class="tutorial-btn" id="open-signers" type="button" style="background:var(--chip);color:var(--text)">免费签名安装（自己的 Apple ID · 7 天）</button>
     <div class="gate-card" id="price-card">
       <h3>卡密价格</h3>
       <p>233 个开源应用、中文简介、每日自动更新。预览免费看，网页卡激活后下载，源卡添加源到签名软件，<b>双卡不互通</b>；每张卡只绑一台设备，换设备需联系管理员。证书自备，不含破解应用，卖的是整理与更新维护。</p>
@@ -318,6 +319,31 @@
       <li><b>提示卡已绑定其他设备</b>：一张卡只绑一台，换手机联系管理员解绑。</li>
     </ul>
     <button class="gate-btn" id="close-tutorial" type="button">知道了</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="signers-mask" hidden>
+  <div class="modal" role="dialog" aria-label="免费签名安装教程">
+    <h3>免费签名安装</h3>
+    <p>没有证书也能装：用<b>你自己的 Apple ID</b> 免费签名，有效期 <b>7 天</b>，到期打开签名软件点续签/重签即可；免费 ID 同时最多装 <b>3 个</b>应用。这里只放开源签名软件的官方链接，<b>不提供共享证书/他人证书</b>，别用陌生人发的证书，容易掉签还不安全。</p>
+    <h4>签名软件（官方最新版，每日自动检查更新）</h4>
+    <div id="signers-list"><p>正在加载最新版本…</p></div>
+    <p id="signers-updated" style="font-size:12px"></p>
+    <h4>简要步骤</h4>
+    <ol>
+      <li>按上面官方链接装一个签名软件（AltStore 首次需电脑装 AltServer；SideStore 装好后可脱离电脑续签）。</li>
+      <li>在签名软件里用<b>自己的 Apple ID</b> 登录（只在官方软件里填，别发给任何人）。</li>
+      <li>添加 Aix 源：源卡绑定后拿到的专属源地址，粘贴到签名软件的「源」里。</li>
+      <li>在源里选应用点下载安装，签名软件会自动用你的 ID 签名。</li>
+      <li>装完去手机「设置 → 通用 → VPN与设备管理」，点你的 Apple ID，<b>信任开发者</b>后就能打开。</li>
+    </ol>
+    <h4>掉签了怎么办</h4>
+    <ul>
+      <li><b>7 天到期</b>应用打不开是正常的，打开签名软件点续签/重签就恢复，数据一般还在。</li>
+      <li><b>签名软件本身掉签/打不开</b>：回来刷新本页，这里每日检查官方最新版，下载最新版重装再签。</li>
+      <li>续签时尽量连着 Wi-Fi；AltStore 续签需电脑开着 AltServer 且同一网络。</li>
+    </ul>
+    <button class="gate-btn" id="close-signers" type="button">知道了</button>
   </div>
 </div>
 
@@ -515,6 +541,43 @@
   });
   tutorialMask.addEventListener("click", function(e){
     if (e.target === tutorialMask) tutorialMask.hidden = true;
+  });
+
+  // ---------- 免费签名清单（signers.json 动态加载，每日更新防掉签） ----------
+  var signersMask = document.getElementById("signers-mask");
+  var signersLoaded = false;
+  function loadSigners(){
+    fetch("signers.json", { cache: "no-store" })
+      .then(function(r){ if (!r.ok) throw new Error("signers"); return r.json(); })
+      .then(function(d){
+        signersLoaded = true;
+        var html = (d.signers || []).map(function(x){
+          return '<div class="price-item" style="margin-bottom:8px">' +
+            '<div class="p-name"><b style="color:var(--text);font-size:15px">' + esc(x.name) + '</b>' +
+            (x.latest_version ? ' · 最新 ' + esc(x.latest_version) : '') + '</div>' +
+            '<p style="margin:4px 0 8px">' + esc(x.note || "") + '</p>' +
+            '<a class="download" href="' + esc(x.release_url || x.github) + '" target="_blank" rel="noopener">官方下载</a> ' +
+            '<a class="download" style="background:var(--chip);color:var(--text)" href="' + esc(x.homepage || x.github) + '" target="_blank" rel="noopener">官网/GitHub</a>' +
+            '</div>';
+        }).join("");
+        document.getElementById("signers-list").innerHTML = html || "<p>清单暂时为空，刷新试试。</p>";
+        document.getElementById("signers-updated").textContent =
+          d.updated_at ? ("清单更新时间：" + d.updated_at.replace("T", " ").replace("Z", " UTC")) : "";
+      })
+      .catch(function(){
+        document.getElementById("signers-list").innerHTML =
+          "<p>清单加载失败，刷新本页再试。官方仓库：AltStore / SideStore / Feather / Ksign（GitHub 搜索同名）。</p>";
+      });
+  }
+  document.getElementById("open-signers").addEventListener("click", function(){
+    signersMask.hidden = false;
+    loadSigners(); // 每次打开都拉最新，防掉签
+  });
+  document.getElementById("close-signers").addEventListener("click", function(){
+    signersMask.hidden = true;
+  });
+  signersMask.addEventListener("click", function(e){
+    if (e.target === signersMask) signersMask.hidden = true;
   });
 
   // ---------- 购买动态飘条（后端真实发卡记录，脱敏） ----------

@@ -15,6 +15,7 @@ import urllib.request
 
 SOURCE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "source.json")
 PREVIEW_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "preview.json")
+SIGNERS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "signers.json")
 SOURCE_NAME = "Aix"
 SOURCE_ICON_URL = "https://raw.githubusercontent.com/Aix00026/Aix/main/icon.jpg"
 # 每日合并的免费开源源：(网址, 只收这些应用名或 None=全收, 额外屏蔽名)
@@ -141,6 +142,54 @@ def write_preview(source):
     print(f"已写入 {PREVIEW_PATH}，共 {len(source.get('apps', []))} 个应用（无下载链接）")
 
 
+# ---------- 免费签名软件清单 signers.json：每日查官方最新 release ----------
+SIGNER_REPOS = [
+    ("AltStore", "altstoreio/AltStore", "https://altstore.io",
+     "经典免费签名，需电脑装 AltServer 首次安装，同一 Wi-Fi 下自动续签。"),
+    ("SideStore", "SideStore/SideStore", "https://sidestore.io",
+     "AltStore 的分支，装好后可脱离电脑在手机上续签。"),
+    ("Feather", "claration/feather", "https://github.com/claration/feather",
+     "开源签名工具，导入自己的证书或 Apple ID 签名安装 IPA。"),
+    ("Ksign", "Nyasami/Ksign", "https://github.com/Nyasami/Ksign",
+     "开源签名工具，支持添加源、签名安装。"),
+]
+
+
+def update_signers():
+    """查四家官方 GitHub 最新 release，更新 signers.json（防掉签/链接失效）。"""
+    import datetime
+    old = {}
+    if os.path.exists(SIGNERS_PATH):
+        try:
+            with open(SIGNERS_PATH, encoding="utf-8") as f:
+                old = {x.get("name"): x for x in json.load(f).get("signers", [])}
+        except Exception:  # noqa: BLE001
+            old = {}
+    signers = []
+    for name, repo, homepage, note in SIGNER_REPOS:
+        item = dict(old.get(name) or {})
+        item.update({"name": name, "repo": repo, "homepage": homepage,
+                     "github": f"https://github.com/{repo}", "note": note})
+        try:
+            rel = fetch_json(f"https://api.github.com/repos/{repo}/releases/latest")
+            item["latest_version"] = rel.get("tag_name") or item.get("latest_version", "")
+            item["release_url"] = rel.get("html_url") or item.get("release_url", "")
+            item["release_date"] = rel.get("published_at") or item.get("release_date", "")
+            print(f"签名软件 {name}: 最新 {item['latest_version']}")
+        except Exception as e:  # noqa: BLE001
+            print(f"签名软件 {name} 查 release 失败，保留旧数据: {e}", file=sys.stderr)
+        signers.append(item)
+    data = {
+        "updated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "note": "用自己的 Apple ID 免费签名，7天有效、到期重签；免费ID同时最多装3个应用。不提供共享证书。",
+        "signers": signers,
+    }
+    with open(SIGNERS_PATH, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print(f"已写入 {SIGNERS_PATH}")
+
+
 def main():
     with open(SOURCE_PATH, encoding="utf-8") as f:
         source = json.load(f)
@@ -248,6 +297,7 @@ def main():
 
     apps.sort(key=sort_key)
     write_preview(source)
+    update_signers()
     if changed:
         with open(SOURCE_PATH, "w", encoding="utf-8") as f:
             json.dump(source, f, ensure_ascii=False, indent=2)

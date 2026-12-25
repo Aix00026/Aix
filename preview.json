@@ -136,19 +136,26 @@
       ]
     },
     {
-      "name": "AltStore Classic",
+      "name": "AltStore",
       "bundleIdentifier": "com.rileytestut.AltStore",
-      "developerName": "Riley Testut / AltStore",
+      "developerName": "Riley & Shane",
       "subtitle": "配合电脑侧载应用的商店",
       "localizedDescription": "AltStore Classic 配合 Mac/PC 上的 AltServer，把未公证的 IPA 侧载安装到 iPhone。",
-      "iconURL": "https://github.com/altstoreio.png",
-      "screenshots": [],
-      "tintColor": "0A84FF",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/images/myapps.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/images/app-detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/images/browse.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/images/sources.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/images/add-source.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/images/settings.webp"
+      ],
+      "tintColor": "#018084",
       "category": "utilities",
       "versions": [
         {
           "version": "2.3.1",
-          "date": "2026-09-30T22:08:53Z",
+          "date": "2026-09-30T20:16:23Z",
           "size": 40616419,
           "minOSVersion": "17.4"
         }
@@ -611,6 +618,24 @@
       ]
     },
     {
+      "name": "Bluebox",
+      "bundleIdentifier": "app.bluebox.Bluebox",
+      "developerName": "BCYAYAY14",
+      "subtitle": "自有片源影视播放器",
+      "localizedDescription": "Bluebox 是开源影视播放器，播放自己的片源：支持 Stremio 插件、种子、Jellyfin 与本地文件。",
+      "iconURL": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/main/icon.png",
+      "tintColor": "#0A84FF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-25T13:11:03Z",
+          "size": 44488590,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "blurt.blog",
       "bundleIdentifier": "blog.blurt.blurt",
       "developerName": "sagarkothari88",
@@ -632,9 +657,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.0.7(36)",
-          "date": "2023-01-01T19:05:35Z",
-          "size": 89872503
+          "version": "1.0.7",
+          "date": "2023-01-01",
+          "size": 857669
         }
       ]
     },
@@ -740,9 +765,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.3.0",
-          "date": "2026-12-25T08:33:16Z",
-          "size": 7427485,
+          "version": "1.2.2",
+          "date": "2026-12-21T02:36:20Z",
+          "size": 7233955,
           "minOSVersion": "16.0"
         }
       ]
@@ -941,6 +966,24 @@
       ]
     },
     {
+      "name": "CupO-X",
+      "bundleIdentifier": "com.cupo.x",
+      "developerName": "kbykb",
+      "subtitle": "全平台极简影院播放器",
+      "localizedDescription": "CupO-X 是开源跨平台影院端，支持 macOS、Windows、iOS、Android 与 Android TV，界面极简，适合播放自有影音资源。",
+      "iconURL": "https://raw.githubusercontent.com/kbykb/CupO-X/v1.0.20/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "tintColor": "#4E8DF5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.34",
+          "date": "2026-12-24",
+          "size": 17035032,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "D2R Mobile",
       "bundleIdentifier": "org.d2rmobile.app",
       "developerName": "d2r-mobile",
@@ -1125,9 +1168,9 @@
       "category": "social",
       "versions": [
         {
-          "version": "3.3.0",
-          "date": "2026-12-25T12:07:02Z",
-          "size": 25364557,
+          "version": "3.2.0",
+          "date": "2026-12-24T15:18:04Z",
+          "size": 25280361,
           "minOSVersion": "26.0"
         }
       ]
@@ -1585,20 +1628,20 @@
     {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
-      "developerName": "Lucas04-nhr",
+      "developerName": "huamidev",
       "subtitle": "MobileGestalt 系统参数编辑器",
       "localizedDescription": "编辑 MobileGestalt 系统参数，带地区码调整、设备预设、备份和字段编辑器。",
-      "iconURL": "https://raw.githubusercontent.com/huamidev/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/images/home.webp"
       ],
-      "tintColor": "#3A3A3C",
+      "tintColor": "#007AFF",
       "category": "utilities",
       "versions": [
         {
-          "version": "2.0.1",
-          "date": "2026-12-23",
-          "size": 8042511,
+          "version": "1.2.4",
+          "date": "2026-12-22T17:32:00Z",
+          "size": 7142403,
           "minOSVersion": "26.0"
         }
       ]
@@ -1784,6 +1827,29 @@
           "date": "2026-12-23T08:08:16Z",
           "size": 1885247,
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Helix",
+      "bundleIdentifier": "com.E5N97.helix",
+      "developerName": "E5N97",
+      "subtitle": "游戏库与应用运行器",
+      "localizedDescription": "Helix 是开源的主机风游戏库，把 iPhone/iPad 上的游戏和应用做成卡带式收藏陈列，方便集中打开和管理。",
+      "iconURL": "https://raw.githubusercontent.com/E5N97/helix/main/docs/source-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/E5N97/helix/main/docs/screenshots/ipad-console.jpg",
+        "https://raw.githubusercontent.com/E5N97/helix/main/docs/screenshots/ipad-cartridges.jpg",
+        "https://raw.githubusercontent.com/E5N97/helix/main/docs/screenshots/iphone-cartridges.jpg"
+      ],
+      "tintColor": "#F2C46D",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.0.3",
+          "date": "2026-12-20",
+          "size": 16230552,
+          "minOSVersion": "27.0"
         }
       ]
     },
@@ -2179,11 +2245,10 @@
     {
       "name": "iSH",
       "bundleIdentifier": "app.ish.iSH",
-      "developerName": "ish-app (TBL)",
+      "developerName": "Theodore Dubois and contributors",
       "subtitle": "iOS 上的 Linux 终端",
       "localizedDescription": "在 iOS 本地运行 Linux shell 环境，基于用户态 x86 模拟器。",
-      "iconURL": "https://github.com/ish-app.png",
-      "screenshots": [],
+      "iconURL": "https://ish.app/assets/icon-full.png",
       "screenshotURLs": [
         "https://ish.app/assets/front-iphone-full.png"
       ],
@@ -2191,10 +2256,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.3.3",
-          "date": "2026-08-22T06:20:16Z",
-          "size": 4602446,
-          "minOSVersion": "11.0"
+          "version": "1.3.2",
+          "date": "2023-04-23T04:37:22+00:00",
+          "size": 4183791
         }
       ]
     },
@@ -2455,17 +2519,17 @@
     {
       "name": "Ksign",
       "bundleIdentifier": "nya.asami.ksign",
-      "developerName": "Nagata Asami",
+      "developerName": "Nyasami",
       "subtitle": "设备端 IPA 签名工具",
       "localizedDescription": "更清爽的 ESign 类签名工具，用自己的证书在设备上签名安装 IPA，无需电脑。",
-      "iconURL": "https://github.com/Nyasami/Ksign/blob/v1.5/Ksign/Resources/Assets.xcassets/AppIcon.appiconset/Ksign-default.png?raw=true",
-      "tintColor": "3c94fc",
+      "iconURL": "https://raw.githubusercontent.com/Nyasami/Ksign/main/Ksign/Resources/Assets.xcassets/AppIcon.appiconset/Ksign-default.png",
+      "tintColor": "#2496FD",
       "category": "utilities",
       "versions": [
         {
           "version": "1.6",
-          "date": "2026-05-25T21:17:37+07:00",
-          "size": 14000000,
+          "date": "2026-05-24",
+          "size": 16394645,
           "minOSVersion": "16.0"
         }
       ]
@@ -3124,16 +3188,20 @@
       "developerName": "margbug01",
       "subtitle": "开源原生十合一视频、直播、小说与有声书客户端",
       "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
-      "iconURL": "https://github.com/margbug01.png",
-      "screenshots": [],
-      "tintColor": "4455AA",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/3.webp"
+      ],
+      "tintColor": "#25F4EE",
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.4.17",
-          "date": "2026-12-25T09:44:09Z",
-          "size": 18383348,
-          "minOSVersion": "15.0"
+          "version": "0.4.16",
+          "date": "2026-12-25T05:17:52Z",
+          "size": 18361483,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -3426,6 +3494,24 @@
       ]
     },
     {
+      "name": "PicaComic",
+      "bundleIdentifier": "com.github.pacalini.picaComic",
+      "developerName": "ccbkv",
+      "subtitle": "多源漫画阅读器",
+      "localizedDescription": "PicaComic 是开源多图源漫画阅读器（Flutter），支持多个漫画源、收藏与阅读记录。",
+      "iconURL": "https://raw.githubusercontent.com/ccbkv/PicaComic/5.1.3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "tintColor": "#F2683C",
+      "category": "books",
+      "versions": [
+        {
+          "version": "5.1.3",
+          "date": "2026-11-22",
+          "size": 31853757,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Pikapika",
       "bundleIdentifier": "opensource.pikapika",
       "developerName": "ComicSparks",
@@ -3545,6 +3631,24 @@
           "date": "2026-12-22T03:33:47Z",
           "size": 13402745,
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Placard",
+      "bundleIdentifier": "me.ssus.placard",
+      "developerName": "frs0n",
+      "subtitle": "PosterBoard 壁纸管理",
+      "localizedDescription": "Placard 是开源壁纸管理工具，用于 iOS 26+ 的 PosterBoard 壁纸导入与管理。",
+      "iconURL": "https://raw.githubusercontent.com/frs0n/placard/v2.0.3/docs/images/app-icon.png",
+      "tintColor": "#B4762E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-11-14",
+          "size": 6699817,
+          "minOSVersion": "26.0"
         }
       ]
     },
@@ -4063,9 +4167,9 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.8.6",
-          "date": "2026-12-25T09:32:54Z",
-          "size": 76236666,
+          "version": "0.8.5",
+          "date": "2026-12-22T21:36:17Z",
+          "size": 76236687,
           "minOSVersion": "18.0"
         }
       ]
@@ -4194,9 +4298,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.7.0",
-          "date": "2026-12-24T21:44:56Z",
-          "size": 13499342,
+          "version": "2.6.0",
+          "date": "2026-12-20T18:52:22Z",
+          "size": 13030842,
           "minOSVersion": "17.4"
         }
       ]
@@ -4348,20 +4452,20 @@
       ]
     },
     {
-      "name": "Spotube",
+      "name": "Spotube 5 (Legacy)",
       "bundleIdentifier": "oss.krtirtho.spotube.stable",
-      "developerName": "KRTirtho",
+      "developerName": "KRTirtho (Spotube)",
       "subtitle": "Spotube 旧版音乐客户端",
       "localizedDescription": "Spotube 5.x 旧版，从 YouTube Music 与 Piped 串流音乐，兼容旧 iOS。",
-      "iconURL": "https://raw.githubusercontent.com/team-spotube/spotube/master/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+      "iconURL": "https://github.com/KRTirtho.png",
       "screenshots": [],
-      "tintColor": "#3B6DF6",
-      "category": "entertainment",
+      "tintColor": "1DB954",
+      "category": "music",
       "versions": [
         {
-          "version": "6.2.0",
-          "date": "2026-12-08",
-          "size": 47659467,
+          "version": "5.1.2",
+          "date": "2026-06-05T05:10:46Z",
+          "size": 34853093,
           "minOSVersion": "14.0"
         }
       ]
@@ -4390,17 +4494,21 @@
     {
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
-      "developerName": "StiKDebug (StikDebug)",
+      "developerName": "StikDebug",
       "subtitle": "设备端 JIT 开启与调试工具箱",
       "localizedDescription": "在设备上开启 JIT 的调试工具，需 LocalDevVPN，面向 iOS 17.4 以上。",
-      "iconURL": "https://github.com/StiKDebug.png",
-      "screenshots": [],
-      "tintColor": "FF2D55",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/scripts.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/settings.webp"
+      ],
+      "tintColor": "#4080F0",
       "category": "developer",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-16T06:09:21Z",
+          "date": "2026-12-16T06:07:23Z",
           "size": 17399661,
           "minOSVersion": "17.4"
         }
@@ -4509,6 +4617,24 @@
           "date": "2026-12-13T01:25:46Z",
           "size": 65666672,
           "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "T-Box",
+      "bundleIdentifier": "io.github.maniac75.tbox",
+      "developerName": "maniac75",
+      "subtitle": "TorBox 非官方客户端",
+      "localizedDescription": "T-Box 是开源的 TorBox 非官方 iPhone 客户端（SwiftUI），管理种子与网络下载。",
+      "iconURL": "https://github.com/maniac75.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-24T21:17:21Z",
+          "size": 3101157,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -4639,18 +4765,24 @@
     {
       "name": "TwinDesk",
       "bundleIdentifier": "com.twindesk.ios",
-      "developerName": "InukaAsith",
+      "developerName": "Inuka Asith",
       "subtitle": "手机与电脑合一桌面",
       "localizedDescription": "把 iPhone/iPad 与电脑变成一张桌子：屏幕镜像、文件、剪贴板、通知互通。",
-      "iconURL": "https://github.com/InukaAsith.png",
-      "screenshots": [],
-      "tintColor": "4455AA",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-3.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-4.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-6.webp"
+      ],
+      "tintColor": "#5E5CE6",
       "category": "utilities",
       "versions": [
         {
-          "version": "3.4.2",
-          "date": "2026-12-25T08:27:32Z",
-          "size": 5762227,
+          "version": "3.4.1",
+          "date": "2026-12-24T02:10:38Z",
+          "size": 5708407,
           "minOSVersion": "16.0"
         }
       ]
@@ -4693,19 +4825,23 @@
     {
       "name": "UTM",
       "bundleIdentifier": "com.utmapp.UTM",
-      "developerName": "UTM Team (osy)",
+      "developerName": "osy",
       "subtitle": "iOS 虚拟机",
       "localizedDescription": "功能完整的虚拟机宿主，在 iPhone/iPad 上运行 Windows、Android 等系统。",
-      "iconURL": "https://github.com/utmapp.png",
-      "screenshots": [],
-      "tintColor": "FF9500",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/images/settings.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/images/display.webp"
+      ],
+      "tintColor": "#5080E0",
       "category": "utilities",
       "versions": [
         {
-          "version": "5.0.9",
-          "date": "2026-11-18T10:10:57Z",
-          "size": 150730267,
-          "minOSVersion": "15.0"
+          "version": "5.0.9-2",
+          "date": "2026-11-18T09:03:04Z",
+          "size": 150730029,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -4757,6 +4893,42 @@
       ]
     },
     {
+      "name": "Venera Prime",
+      "bundleIdentifier": "com.github.wgh136.venera.prime",
+      "developerName": "venera-app",
+      "subtitle": "多图源漫画阅读器",
+      "localizedDescription": "Venera Prime 是开源多图源漫画阅读器，支持图源扩展、收藏、历史与本地漫画。",
+      "iconURL": "https://raw.githubusercontent.com/venera-app/venera-prime/v2.8.5/assets/app_icon.png",
+      "tintColor": "#0784FC",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.8.5",
+          "date": "2026-12-13",
+          "size": 16769594,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Venera-SSR",
+      "bundleIdentifier": "com.github.kiastr.venera-ssr",
+      "developerName": "Kiastr",
+      "subtitle": "带 AI 上色超分的漫画阅读器",
+      "localizedDescription": "Venera-SSR 是开源漫画阅读器，带本地 AI 上色、Anime4K 超分与 OCR 翻译。",
+      "iconURL": "https://raw.githubusercontent.com/Kiastr/Venera-SSR/v2.1.5/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "tintColor": "#C4BA12",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.1.5",
+          "date": "2026-08-01",
+          "size": 15740079,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "VeneraNext",
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "developerName": "CyrilPeng",
@@ -4776,6 +4948,42 @@
           "date": "2026-12-22T12:14:47Z",
           "size": 22276471,
           "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "VeneraX",
+      "bundleIdentifier": "io.github.kyosee.venera",
+      "developerName": "Kyosee",
+      "subtitle": "增强版多图源漫画阅读器",
+      "localizedDescription": "VeneraX 是基于 Venera 增强的开源跨平台漫画阅读器，支持多图源与 AI 翻译。",
+      "iconURL": "https://raw.githubusercontent.com/Kyosee/VeneraX/v3.0.6/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#4A8FE7",
+      "category": "books",
+      "versions": [
+        {
+          "version": "3.0.6",
+          "date": "2026-12-18",
+          "size": 41394628,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "Vesper",
+      "bundleIdentifier": "app.vesper",
+      "developerName": "DjangoCustard225",
+      "subtitle": "支持扩展的媒体播放器",
+      "localizedDescription": "Vesper 是开源 iOS 媒体内容中心/播放器，支持扩展源，适用于 iPhone 与 iPad。",
+      "iconURL": "https://raw.githubusercontent.com/DjangoCustard225/Vesper/main/docs/app-icon.png",
+      "tintColor": "#7C8494",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.7",
+          "date": "2026-12-23",
+          "size": 18092871,
+          "minOSVersion": "27.0"
         }
       ]
     },

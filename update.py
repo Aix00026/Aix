@@ -38,7 +38,36 @@ UPSTREAM_SOURCES = [
     ("https://buildbot.libretro.com/stable/altstore.json", None, set()),
     ("https://provenance-emu.com/apps.json", None, set()),
     ("https://ish.app/altstore.json", None, set()),
+    # laincat 源混有改版/成人聚合，只收逐个核实过的开源应用
+    ("https://raw.githubusercontent.com/laincat/AltStore/main/apps.json",
+     {"CupO-X", "Helix", "PicaComic", "Placard", "Venera Prime", "Venera-SSR",
+      "VeneraX", "Vesper"}, set()),
+    ("https://raw.githubusercontent.com/aloosely/bluebox/main/source.json", {"Bluebox"}, set()),
 ]
+# 新增应用中文简介（上游英文/泛称时覆盖）
+ZH_INTRO = {
+    "CupO-X": ("全平台极简影院播放器", "CupO-X 是开源跨平台影院端，支持 macOS、Windows、iOS、Android 与 Android TV，界面极简，适合播放自有影音资源。"),
+    "Helix": ("游戏库与应用运行器", "Helix 是开源的主机风游戏库，把 iPhone/iPad 上的游戏和应用做成卡带式收藏陈列，方便集中打开和管理。"),
+    "PicaComic": ("多源漫画阅读器", "PicaComic 是开源多图源漫画阅读器（Flutter），支持多个漫画源、收藏与阅读记录。"),
+    "Placard": ("PosterBoard 壁纸管理", "Placard 是开源壁纸管理工具，用于 iOS 26+ 的 PosterBoard 壁纸导入与管理。"),
+    "Venera Prime": ("多图源漫画阅读器", "Venera Prime 是开源多图源漫画阅读器，支持图源扩展、收藏、历史与本地漫画。"),
+    "Venera-SSR": ("带 AI 上色超分的漫画阅读器", "Venera-SSR 是开源漫画阅读器，带本地 AI 上色、Anime4K 超分与 OCR 翻译。"),
+    "VeneraX": ("增强版多图源漫画阅读器", "VeneraX 是基于 Venera 增强的开源跨平台漫画阅读器，支持多图源与 AI 翻译。"),
+    "Vesper": ("支持扩展的媒体播放器", "Vesper 是开源 iOS 媒体内容中心/播放器，支持扩展源，适用于 iPhone 与 iPad。"),
+    "Bluebox": ("自有片源影视播放器", "Bluebox 是开源影视播放器，播放自己的片源：支持 Stremio 插件、种子、Jellyfin 与本地文件。"),
+    "T-Box": ("TorBox 非官方客户端", "T-Box 是开源的 TorBox 非官方 iPhone 客户端（SwiftUI），管理种子与网络下载。"),
+}
+# 无官方源、逐个核实过的开源应用种子（版本由下方 GitHub release 检查自动更新）
+EXTRA_APPS = [{
+    "name": "T-Box", "bundleIdentifier": "io.github.maniac75.tbox",
+    "developerName": "maniac75", "subtitle": ZH_INTRO["T-Box"][0],
+    "localizedDescription": ZH_INTRO["T-Box"][1],
+    "iconURL": "https://github.com/maniac75.png", "tintColor": "#0A84FF",
+    "category": "utilities",
+    "versions": [{"version": "1.0.1", "date": "2026-12-24T21:17:21Z",
+                  "downloadURL": "https://github.com/maniac75/t-box-for-torbox/releases/download/v1.0.1/T-Box-1.0.1.ipa",
+                  "size": 3101157, "minOSVersion": "17.0"}],
+}]
 # 改版/破解类应用，不收录
 BLOCKLIST = {"Apollo for Reddit", "NeoFreeBird", "Unbound", "YouProEXTRA"}
 BLOCK_PAT = re.compile(r"(\+\+|crack|tweak|reborn|unlocked|premium|解锁|破解|内购)", re.I)
@@ -341,6 +370,8 @@ def main():
                 for k, dv in [("developerName", ""), ("subtitle", ""), ("localizedDescription", ""),
                               ("iconURL", ""), ("tintColor", "#0A84FF"), ("category", "utilities")]:
                     app.setdefault(k, dv)
+                if name in ZH_INTRO:
+                    app["subtitle"], app["localizedDescription"] = ZH_INTRO[name]
                 apps.append(app)
                 by_bundle[bid] = app
                 have_names.add(re.sub(r"[^a-z0-9\u4e00-\u9fff]", "", name.lower()))
@@ -360,6 +391,13 @@ def main():
                     print(f"上游刷新: {name}")
     if pending_zh:
         print("待补中文说明: " + ", ".join(pending_zh))
+
+    for extra in EXTRA_APPS:
+        if extra["bundleIdentifier"] not in by_bundle:
+            apps.append(json.loads(json.dumps(extra)))
+            by_bundle[extra["bundleIdentifier"]] = apps[-1]
+            changed = True
+            print(f"新增应用: {extra['name']}")
 
     # 1.5 同步 Aix00026 的 GitHub 收藏
     if sync_starred(apps, by_bundle):

@@ -33,7 +33,10 @@
     -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px);
     padding:calc(env(safe-area-inset-top) + 14px) 16px 12px;
     border-bottom:1px solid var(--border);
+    transition:margin-top .28s ease; will-change:margin-top;
   }
+  /* 下滑翻列表时顶部收起让开，上滑/回顶部再显示 */
+  header.header-hidden{margin-top:calc(-1 * var(--header-h, 240px))}
   .title-row{display:flex; align-items:center; gap:12px}
   .source-icon{width:52px; height:52px; border-radius:50%; object-fit:cover; flex:none; border:1px solid var(--border)}
   h1{margin:0; font-size:26px; line-height:1.2; letter-spacing:.2px}
@@ -114,10 +117,11 @@
   }
   .download:active{opacity:.75}
   nav.index{
-    position:fixed; right:1px; top:40dvh;
+    position:fixed; right:1px; top:30dvh;
+    /* 底部留出标签栏高度，Z 和 # 全部在标签栏上方可见 */
+    bottom:calc(env(safe-area-inset-bottom) + 86px);
     z-index:30; width:20px;
     display:flex; flex-direction:column; align-items:center; justify-content:center;
-    height:min(430px, calc(60dvh - 28px));
     user-select:none; -webkit-user-select:none;
     touch-action:none; -webkit-touch-callout:none;
   }
@@ -382,11 +386,29 @@
   var indexEl = document.getElementById("index");
   var searchEl = document.getElementById("search");
   var mainEl = document.querySelector("main");
+  var headerEl = document.querySelector("header");
   var apps = [];
   var unlocked = false; // 网页卡激活后才有下载链接
   var indexButtons = {};
   var currentTab = "apps";
   var appsScrollY = 0;
+  // 顶部自动收起：下滑翻列表时让开，上滑或回顶部再显示
+  var headerHidden = false;
+  var lastScrollY = 0;
+  var scrollAcc = 0;
+  function measureHeader(){
+    if (!headerHidden && headerEl.offsetHeight)
+      document.documentElement.style.setProperty("--header-h", headerEl.offsetHeight + "px");
+  }
+  function setHeaderHidden(hidden){
+    if (hidden && document.activeElement === searchEl) hidden = false;
+    if (hidden === headerHidden) return;
+    if (hidden) measureHeader();
+    headerHidden = hidden;
+    headerEl.classList.toggle("header-hidden", hidden);
+  }
+  window.addEventListener("resize", measureHeader);
+  searchEl.addEventListener("focus", function(){ setHeaderHidden(false); });
   function showTab(name){
     if (currentTab === "apps") appsScrollY = mainEl.scrollTop;
     currentTab = name;
@@ -401,6 +423,10 @@
     document.body.style.paddingRight = name === "apps" ? "" : "0";
     if (name === "certificate" && typeof loadSigners === "function") loadSigners();
     mainEl.scrollTop = name === "apps" ? appsScrollY : 0;
+    setHeaderHidden(false);
+    measureHeader();
+    lastScrollY = mainEl.scrollTop;
+    scrollAcc = 0;
     if (name === "apps") updateActive();
   }
   document.querySelectorAll("#tabbar button").forEach(function(b){
@@ -498,6 +524,8 @@
     scrubbing = false;
     scrubLetter = null;
     document.documentElement.style.scrollBehavior = "";
+    lastScrollY = mainEl.scrollTop;
+    if (mainEl.scrollTop > 120) setHeaderHidden(true);
     updateActive();
   }
   indexEl.addEventListener("pointerup", endScrub);
@@ -590,11 +618,26 @@
     });
   }
   mainEl.addEventListener("scroll", function(){
+    var y = mainEl.scrollTop;
+    var dy = y - lastScrollY;
+    lastScrollY = y;
+    if (currentTab === "apps" && !scrubbing){
+      if (y <= 40){
+        scrollAcc = 0;
+        setHeaderHidden(false);
+      } else if (dy !== 0){
+        if ((dy > 0) !== (scrollAcc > 0)) scrollAcc = 0;
+        scrollAcc += dy;
+        if (scrollAcc > 60 && y > 120){ setHeaderHidden(true); scrollAcc = 0; }
+        else if (scrollAcc < -40){ setHeaderHidden(false); scrollAcc = 0; }
+      }
+    }
     if (!ticking){
       ticking = true;
       requestAnimationFrame(function(){ updateActive(); ticking = false; });
     }
   }, {passive:true});
+  measureHeader();
 
   searchEl.addEventListener("input", render);
 

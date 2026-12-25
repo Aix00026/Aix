@@ -256,44 +256,47 @@
   <div id="list"></div>
  </div>
  <div class="page" id="page-activate" hidden>
-  <div class="page-head"><h2>激活</h2><p>获取设备ID、输入卡密绑定本机、拿专属源地址，都在这里。</p></div>
+  <div class="page-head"><h2>激活</h2><p>获取设备ID（只装一次描述文件）、填设备ID+卡密验证、拿专属源地址，都在这里。</p></div>
   <div class="gate" id="gate">
     <div class="gate-msg" id="gate-msg"></div>
     <div class="gate-card" id="source-panel" hidden>
       <h3>你的专属源地址</h3>
-      <p>把下面地址添加到签名软件即可。地址与本机绑定、30 天有效，到期回本页用原设备重新绑定续发；分享给别人用会被冻结。</p>
+      <p>把下面地址添加到签名软件即可。地址与本机绑定、30 天有效，到期回本页填设备ID+源卡点验证即可续发，不用再装描述文件；分享给别人用会被冻结。</p>
       <textarea class="source-url" id="source-url" rows="3" readonly></textarea>
       <p class="device-meta" id="bound-device" hidden></p>
       <div class="gate-row">
         <button class="gate-btn" id="copy-source" type="button">复制源网址</button>
-        <button class="gate-btn plain" id="renew-source" type="button">重新绑定续期</button>
+        <button class="gate-btn plain" id="renew-source" type="button">验证续期（不用装描述文件）</button>
       </div>
     </div>
 
     <div class="gate-card" id="device-card">
-      <h3>获取我的设备ID</h3>
-      <p>还没买卡密？先拿设备ID：点下面按钮下载描述文件，去「设置」顶部点已下载的描述文件安装（显示未验证是正常的，点安装并输入锁屏密码），装完自动跳回本页显示你的设备ID。把这个ID发给卖家购买卡密，卡密就绑这台设备。请在 Safari 打开本页操作。</p>
-      <div id="device-result" hidden>
-        <textarea class="device-id" id="device-id" rows="2" readonly></textarea>
+      <h3>第一步：设备ID（描述文件只装这一次）</h3>
+      <p>描述文件只用来第一次获取设备ID：点下面按钮下载，去「设置」顶部点已下载的描述文件安装（显示未验证是正常的，点安装并输入锁屏密码），装完自动跳回本页，设备ID会自动填到下面并记住。之后激活不用再装描述文件，填设备ID+卡密点验证就行。买卡前把这个ID发给卖家，卡密就绑这台设备。请在 Safari 打开本页操作。</p>
+      <div id="device-result">
+        <label for="device-id-input" style="display:block;margin-bottom:6px;font-weight:600">你的设备ID</label>
+        <input class="key-input" id="device-id-input" type="text" placeholder="获取后自动填入，也可以手动粘贴"
+               autocomplete="off" autocapitalize="characters" spellcheck="false">
+        <textarea class="device-id" id="device-id" rows="2" readonly hidden></textarea>
         <p class="device-meta" id="device-meta"></p>
         <button class="gate-btn" id="copy-device" type="button">复制设备ID</button>
-        <p style="margin-top:10px">复制后发给卖家即可。设备ID只显示给你本人，不会存到服务器。</p>
+        <p style="margin-top:10px">复制后发给卖家购买即可；已有卡密的直接在下面填卡验证，不用再装描述文件。</p>
       </div>
       <a class="gate-btn" id="get-device" href="https://rbenfaykuxukjcojbves.supabase.co/functions/v1/aix-bind?action=show-profile">下载描述文件获取设备ID</a>
     </div>
     <div class="gate-card" id="web-card">
       <h3>网页卡 · 激活下载</h3>
-      <p>输入网页卡（AIXW- 开头），绑定本机后解锁下载。网页卡不能添加源，添加源需源卡。每张卡只绑一台设备。</p>
+      <p>第二步：确认上方设备ID已填好，再输入网页卡（AIXW- 开头）点验证，直接校验卡密和设备ID，不用再装描述文件。通过即解锁下载。网页卡不能添加源；每张卡只绑一台设备。</p>
       <input class="key-input" id="web-key" type="text" placeholder="AIXW-XXXX-XXXX-XXXX"
              autocomplete="off" autocapitalize="characters" spellcheck="false">
-      <button class="gate-btn" id="bind-web" type="button">绑定本机激活下载</button>
+      <button class="gate-btn" id="bind-web" type="button">验证卡密激活下载</button>
     </div>
     <div class="gate-card" id="source-card">
       <h3>源卡 · 拿专属源地址</h3>
-      <p>输入源卡（AIXS- 开头），绑定本机后发放专属源地址。源卡不能解锁网页下载。绑定需在 Safari 打开本页，安装描述文件时按提示操作（会显示未验证，点安装并输入锁屏密码）。</p>
+      <p>第二步：确认上方设备ID已填好，再输入源卡（AIXS- 开头）点验证，直接校验卡密和设备ID，不用再装描述文件。通过即发放专属源地址。源卡不能解锁网页下载；每张卡只绑一台设备。</p>
       <input class="key-input" id="source-key" type="text" placeholder="AIXS-XXXX-XXXX-XXXX"
              autocomplete="off" autocapitalize="characters" spellcheck="false">
-      <button class="gate-btn" id="bind-source" type="button">绑定本机拿源地址</button>
+      <button class="gate-btn" id="bind-source" type="button">验证卡密拿源地址</button>
     </div>
   </div>
  </div>
@@ -301,29 +304,28 @@
   <div class="page-head"><h2>教程</h2><p>描述文件怎么装、没有证书怎么免费签名，照着一步步来。</p></div>
   <div class="doc" id="tutorial-doc">
     <h3>描述文件安装教程</h3>
-    <p>获取设备ID和绑卡都要装一次描述文件，跟着下面做，一分钟搞定。</p>
-    <h4>绑卡（有卡密时）</h4>
+    <p>描述文件只装一次，用来获取设备ID；之后验证卡密不用再装。</p>
+    <h4>第一步：获取设备ID（只装这一次描述文件）</h4>
     <ol>
-      <li>用 <b>Safari</b> 打开本页（别用微信内置浏览器）。</li>
-      <li>在网页卡或源卡输入框填卡密，点「绑定本机」按钮。</li>
-      <li>弹出下载提示时点<b>「允许」</b>下载描述文件。</li>
-      <li>打开手机<b>「设置」</b>，顶部会出现「已下载描述文件」，点进去。</li>
+      <li>用 <b>Safari</b> 打开本页（别用微信内置浏览器），到「激活」页点「下载描述文件获取设备ID」。</li>
+      <li>弹出下载提示时点<b>「允许」</b>，打开手机<b>「设置」</b>，顶部点「已下载描述文件」。</li>
       <li>点右上角<b>「安装」</b>，输入锁屏密码，再点一次安装确认。</li>
-      <li>装完自动跳回本页：网页卡直接看列表，源卡显示你的专属源地址。</li>
+      <li>装完自动跳回本页，设备ID自动填好并记住。买卡前点复制发给卖家。</li>
     </ol>
-    <h4>获取设备ID（买卡前）</h4>
+    <h4>第二步：验证卡密（不用再装描述文件）</h4>
     <ol>
-      <li>Safari 打开本页，点「下载描述文件获取设备ID」。</li>
-      <li>同样去「设置」顶部安装，输锁屏密码。</li>
-      <li>自动跳回本页显示设备ID，点复制发给卖家即可。</li>
+      <li>确认「激活」页上方设备ID已填好（没填就先做第一步，或手动粘贴）。</li>
+      <li>在网页卡或源卡输入框填卡密，点「验证卡密」按钮。</li>
+      <li>系统直接校验卡密和设备ID：网页卡通过即解锁下载，源卡通过即显示专属源地址。</li>
+      <li>到期续期也一样：填设备ID+原卡点验证即可，不用重装描述文件。</li>
     </ol>
     <h4>常见问题</h4>
     <ul>
       <li><b>显示红色「未验证」</b>：正常现象，描述文件没签名都这样，点安装就行。它只读取设备ID，不装 VPN、不装证书、不限制手机，装完不留驻。</li>
       <li><b>点按钮没反应/下载不了</b>：多半是用了微信或其它 App 内置浏览器，复制网址到 Safari 打开再试。</li>
-      <li><b>装完没跳回网页</b>：手动切回 Safari 刷新本页；还不行就重新点一次绑定。</li>
+      <li><b>装完没跳回网页</b>：手动切回 Safari 刷新本页；还不行就重新获取一次设备ID。设备ID拿到后，验证卡密不用再装。</li>
       <li><b>设置里找不到已下载描述文件</b>：描述文件下载后 8 分钟内要安装，过期就回本页重新下载。</li>
-      <li><b>提示卡已绑定其他设备</b>：一张卡只绑一台，换手机联系管理员解绑。</li>
+      <li><b>提示设备ID对不上/已绑定其他设备</b>：先确认填的是买卡时那台设备的ID；一张卡只绑一台，换手机联系管理员解绑。</li>
     </ul>
   </div>
 <div class="doc" id="signers-doc">
@@ -556,7 +558,7 @@
     });
     listEl.querySelectorAll(".activate-download").forEach(function(btn){
       btn.addEventListener("click", function(){
-        gateMsg("下载需要先激活：先获取设备ID发给卖家购买网页卡（或双卡），拿到卡密后输入绑定本机即可解锁下载。已有卡密直接在下面输入。价格在「购买」页。", false);
+        gateMsg("下载需要先激活：先获取设备ID发给卖家购买网页卡（或双卡），拿到卡密后填设备ID+卡密点验证即可解锁下载，不用再装描述文件。价格在「购买」页。", false);
         showTab("activate");
       });
     });
@@ -612,12 +614,7 @@
           "<p>清单加载失败，刷新本页再试。官方仓库：AltStore / SideStore / Feather / Ksign（GitHub 搜索同名）。</p>";
       });
   }
-  document.getElementById("close-signers").addEventListener("click", function(){
-    signersMask.hidden = true;
-  });
-  signersMask.addEventListener("click", function(e){
-    if (e.target === signersMask) signersMask.hidden = true;
-  });
+  // 教程页整页展开，无弹窗需关闭
 
   // ---------- 购买动态飘条（后端真实发卡记录，脱敏） ----------
   function agoText(iso){
@@ -668,10 +665,14 @@
       key_disabled: "卡密已作废，联系管理员",
       key_expired: "卡密已到期，联系管理员续期",
       key_frozen: "卡密因异常分享已被冻结，联系管理员核查",
-      not_bound: "还没绑定本机，先点绑定",
-      missing_token: "还没绑定本机，先点绑定",
-      invalid_token: "凭证已失效，重新绑定本机",
-      token_expired: "已到期，用原设备重新绑定续发"
+      not_bound: "还没绑定本机，先填设备ID+卡密点验证",
+      missing_udid: "先填设备ID：点上方获取设备ID，装一次描述文件拿到后会自动填好",
+      bad_udid: "设备ID格式不对，重新获取一次再粘贴",
+      device_mismatch: "这张卡已绑定其他设备，设备ID对不上；换手机联系管理员解绑",
+      conflict: "这张卡已绑定其他设备，设备ID对不上；换手机联系管理员解绑",
+      missing_token: "还没验证，先填设备ID+卡密点验证",
+      invalid_token: "凭证已失效，填设备ID+卡密重新验证",
+      token_expired: "已到期，填设备ID+原卡点验证续发"
     };
     return map[code] || (e && e.message) || "网络出错，刷新一下试试";
   }
@@ -727,14 +728,28 @@
 
   function showDevice(id, product, version){
     var box = document.getElementById("device-result");
-    if (!id){ box.hidden = true; return; }
     box.hidden = false;
-    document.getElementById("device-id").value = id;
+    document.getElementById("device-id").value = id || "";
+    var input = document.getElementById("device-id-input");
+    if (id) input.value = id;
+    else if (!input.value) input.value = read("aix-device-id");
     var meta = [product, version ? ("iOS " + version) : ""].filter(Boolean).join(" · ");
     document.getElementById("device-meta").textContent = meta;
     document.getElementById("get-device").textContent = "重新获取设备ID";
   }
 
+  function deviceIdInput(){
+    var v = (document.getElementById("device-id-input").value || "").trim().toUpperCase();
+    if (v) store("aix-device-id", v);
+    return v;
+  }
+  document.getElementById("device-id-input").addEventListener("input", function(){
+    var v = this.value.trim().toUpperCase();
+    if (/^[0-9A-F-]{25,40}$/.test(v)) store("aix-device-id", v);
+    document.getElementById("device-id").value = v;
+  });
+
+  // 直验：设备ID（描述文件只拿一次）+ 卡密，不再装描述文件
   function startBind(key, type, btn){
     key = (key || "").trim().toUpperCase();
     var prefix = type === "web" ? "AIXW-" : "AIXS-";
@@ -749,33 +764,43 @@
       gateMsg("卡密格式不对，应为 " + prefix + "XXXX-XXXX-XXXX", true);
       return;
     }
-    var pendingToken = read("aix-pending-token");
-    if (pendingToken && read("aix-pending-type") === type){
-      // 绑卡跳回后重输卡密配对：直接存凭证，不重复走描述文件
-      if (type === "web"){ store("aix-web-key", key); store("aix-wt", pendingToken); }
-      else { store("aix-source-key", key); store("aix-st", pendingToken); }
-      drop("aix-pending-token"); drop("aix-pending-type"); drop("aix-pending-key");
-      if (hasWeb()) loadList();
-      else { showGate(); showTab("activate"); gateMsg("配对成功，专属源地址在下面。", false); }
+    var udid = deviceIdInput();
+    if (!udid){
+      gateMsg("先填设备ID：点上方「下载描述文件获取设备ID」装一次拿到后会自动填好，之后验证不用再装。", true);
+      document.getElementById("device-card").scrollIntoView({block:"start"});
       return;
     }
+    if (!/^[0-9A-F-]{25,40}$/.test(udid)){
+      gateMsg("设备ID格式不对，重新获取一次再粘贴。", true);
+      return;
+    }
+    var oldText = btn.textContent;
     btn.disabled = true;
-    btn.textContent = "正在准备绑定…";
-    store("aix-pending-key", key);
-    store("aix-pending-type", type);
-    fetch(BIND_EP + "?action=start", {
+    btn.textContent = "正在验证…";
+    fetch(BIND_EP + "?action=verify", {
       method: "POST", cache: "no-store",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ key: key })
+      body: JSON.stringify({ key: key, udid: udid })
     }).then(function(r){
       return r.json().then(function(d){ if (!r.ok) throw d; return d; });
     }).then(function(d){
-      gateMsg("描述文件开始下载：去「设置」顶部点已下载的描述文件，点安装并输入锁屏密码。", false);
-      location.href = d.profile_url;
+      store("aix-device-id", udid);
+      showDevice(udid, read("aix-device-product"), read("aix-device-version"));
+      if (type === "web"){
+        store("aix-web-key", key); store("aix-wt", d.wt || d.token || "");
+        gateMsg("验证通过，正在解锁下载…", false);
+        loadList();
+      } else {
+        store("aix-source-key", key); store("aix-st", d.st || d.token || "");
+        showGate(); showTab("activate");
+        gateMsg("验证通过，专属源地址在下面，复制添加到签名软件即可。", false);
+        document.getElementById("source-panel").scrollIntoView({block:"start"});
+      }
     }).catch(function(e){
-      btn.disabled = false;
-      btn.textContent = type === "web" ? "绑定本机激活下载" : "绑定本机拿源地址";
       gateMsg(errText(e), true);
+    }).then(function(){
+      btn.disabled = false;
+      btn.textContent = oldText;
     });
   }
 
@@ -790,7 +815,7 @@
   });
   document.getElementById("logout").addEventListener("click", function(){
     if (!unlocked){
-      gateMsg("获取设备ID购买，或输入已有卡密绑定激活。价格在「购买」页。", false);
+      gateMsg("先获取设备ID（只装一次描述文件），之后填设备ID+卡密验证激活。价格在「购买」页。", false);
       showTab("activate");
       return;
     }
@@ -832,7 +857,7 @@
     copyText(sourceUrl(), this);
   });
   document.getElementById("copy-device").addEventListener("click", function(){
-    copyText(document.getElementById("device-id").value, this);
+    copyText((document.getElementById("device-id-input").value || document.getElementById("device-id").value).trim().toUpperCase(), this);
   });
 
   function loadList(){
@@ -856,7 +881,7 @@
       apps = [];
       showGate();
       showTab("activate");
-      gateMsg(errText(e) + "。重新点「绑定本机激活下载」即可，预览可继续看。", true);
+      gateMsg(errText(e) + "。填好设备ID+网页卡重新点「验证卡密激活下载」即可，预览可继续看。", true);
     });
   }
 
@@ -879,7 +904,7 @@
     if (!bound && deviceId){
       history.replaceState(null, "", location.pathname);
       showGate(); showTab("activate");
-      gateMsg("这是你的设备ID，复制后发给卖家购买卡密。", false);
+      gateMsg("设备ID已自动填好并记住：复制发给卖家购买，或直接在下面填卡密验证（不用再装描述文件）。", false);
       return;
     }
     if (bound){

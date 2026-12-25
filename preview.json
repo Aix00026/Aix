@@ -848,6 +848,24 @@
       ]
     },
     {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "subtitle": "原生 SwiftUI 音乐客户端",
+      "localizedDescription": "Coda：面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，好的音乐没有围墙，界面清爽流畅。",
+      "iconURL": "https://github.com/Wow-CaiCai.png",
+      "tintColor": "#0A84FF",
+      "category": "music",
+      "versions": [
+        {
+          "version": "0.1.7",
+          "date": "2026-12-14T03:56:52Z",
+          "size": 11253583,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Code App",
       "bundleIdentifier": "thebaselab.VS-Code",
       "developerName": "thebaselab",
@@ -1118,6 +1136,24 @@
           "date": "2026-12-24T15:18:04Z",
           "size": 25280361,
           "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Dramora",
+      "bundleIdentifier": "com.guomu.huangguo",
+      "developerName": "DearLicy",
+      "subtitle": "果幕：红果短剧第三方客户端",
+      "localizedDescription": "果幕（Dramora）：红果短剧第三方 Flutter 客户端，支持 iOS、远程公告、离线缓存与网页预览，刷短剧更方便。",
+      "iconURL": "https://github.com/DearLicy.png",
+      "tintColor": "#0A84FF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4.40",
+          "date": "2026-12-14T19:10:15Z",
+          "size": 11206171,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -4175,6 +4211,24 @@
       ]
     },
     {
+      "name": "SideKite",
+      "bundleIdentifier": "com.zhosix.sidekite",
+      "developerName": "zhosix",
+      "subtitle": "全能美观高效的 iOS 端签名工具",
+      "localizedDescription": "SideKite：一款全能、美观、高效的 iOS 端签名工具，在手机上签名安装 IPA、管理证书与源。",
+      "iconURL": "https://github.com/zhosix.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.1",
+          "date": "2026-12-23T09:08:20Z",
+          "size": 64217163,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "SideStore",
       "bundleIdentifier": "com.SideStore.SideStore",
       "developerName": "SideStore Team",
@@ -4790,6 +4844,42 @@
       ]
     },
     {
+      "name": "WBDuoGlass",
+      "bundleIdentifier": "com.example.wbduoglass",
+      "developerName": "QQ1828848182",
+      "subtitle": "在 iPhone 上开关微博液态玻璃界面",
+      "localizedDescription": "微博玻璃开关：在 iPhone 上直接开关微博的液态玻璃灰度实验，不注入、不重签微博、不需要越狱，改的是微博本地实验缓存。",
+      "iconURL": "https://github.com/QQ1828848182.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-06T16:52:12Z",
+          "size": 225369,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "WCDuoGlass",
+      "bundleIdentifier": "com.example.wcduoglass",
+      "developerName": "PIE-xu",
+      "subtitle": "在直板机上打开微信液态玻璃界面",
+      "localizedDescription": "微信玻璃开关：在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面，不注入、不重签、不越狱。",
+      "iconURL": "https://github.com/PIE-xu.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-07T13:01:58Z",
+          "size": 677731,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "WCLab",
       "bundleIdentifier": "com.huami.wclab",
       "developerName": "huami1314",
@@ -5005,6 +5095,24 @@
           "date": "2026-12-16T15:01:43Z",
           "size": 15361147,
           "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "3106",
+      "bundleIdentifier": "com.qingtang.3106",
+      "developerName": "QuinnTangO",
+      "subtitle": "无越狱 iOS 容器管理工具",
+      "localizedDescription": "3106：无越狱的 iOS 容器管理工具，可浏览应用数据、管理补丁、清理垃圾、换壁纸与拨号主题，简体中文界面。",
+      "iconURL": "https://raw.githubusercontent.com/QuinnTangO/3106/main/docs/images/app-icon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.2.13",
+          "date": "2026-12-24T10:01:36Z",
+          "size": 8962339,
+          "minOSVersion": "16.0"
         }
       ]
     },

@@ -190,6 +190,105 @@ def update_signers():
     print(f"已写入 {SIGNERS_PATH}")
 
 
+# ---------- 同步 Aix00026 的 GitHub 收藏 ----------
+STARRED_USER = "Aix00026"
+STARRED_SKIP_PAT = re.compile(r"(补丁|增强版|ultimate|patched|mod版|crack|破解|解锁)", re.I)
+
+
+def _ipa_bundle_id(url, size):
+    """下载 IPA 读 Info.plist 拿 bundleId/版本（上限 200MB，失败返回 None）。"""
+    import io
+    import plistlib
+    import zipfile
+    if size and size > 200 * 1024 * 1024:
+        return None
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "aix-updater"})
+        with urllib.request.urlopen(req, timeout=120) as resp:
+            data = resp.read()
+        z = zipfile.ZipFile(io.BytesIO(data))
+        plists = [n for n in z.namelist()
+                  if n.count("/") == 2 and n.endswith(".app/Info.plist")]
+        if not plists:
+            return None
+        info = plistlib.loads(z.read(plists[0]))
+        if not info.get("CFBundleIdentifier"):
+            return None
+        return {
+            "bundleIdentifier": info["CFBundleIdentifier"],
+            "version": str(info.get("CFBundleShortVersionString") or "1.0"),
+            "minOSVersion": str(info.get("MinimumOSVersion") or "15.0"),
+        }
+    except Exception as e:  # noqa: BLE001
+        print(f"读 IPA 失败 {url}: {e}", file=sys.stderr)
+        return None
+
+
+def sync_starred(apps, by_bundle):
+    """查 Aix00026 收藏：开源 iOS 应用且正式 release 有 IPA 的自动加入，无 IPA 跳过。"""
+    try:
+        starred = fetch_json(
+            f"https://api.github.com/users/{STARRED_USER}/starred?per_page=100")
+    except Exception as e:  # noqa: BLE001
+        print(f"拉取收藏失败，跳过: {e}", file=sys.stderr)
+        return 0
+    have_repos = set()
+    for a in apps:
+        dl = (a.get("versions") or [{}])[0].get("downloadURL", "") or a.get("downloadURL", "")
+        repo = parse_repo(dl)
+        if repo:
+            have_repos.add(f"{repo[0]}/{repo[1]}".lower())
+    added = 0
+    for r in starred:
+        full = r.get("full_name") or ""
+        if full.lower() in have_repos or r.get("fork"):
+            continue
+        desc = (r.get("description") or "").strip()
+        if STARRED_SKIP_PAT.search(full + " " + desc) or BLOCK_PAT.search(r.get("name", "")):
+            print(f"收藏跳过（改版/补丁类）: {full}")
+            continue
+        try:
+            rel = fetch_json(f"https://api.github.com/repos/{full}/releases/latest")
+        except Exception:  # noqa: BLE001
+            print(f"收藏跳过（无正式 release）: {full}")
+            continue
+        ipas = [a for a in rel.get("assets", [])
+                if a["name"].lower().endswith(".ipa")]
+        if not ipas:
+            print(f"收藏跳过（release 无 IPA）: {full}")
+            continue
+        asset = pick_ipa(rel["assets"], "") or ipas[0]
+        meta = _ipa_bundle_id(asset["browser_download_url"], asset.get("size", 0))
+        if not meta or meta["bundleIdentifier"] in by_bundle:
+            print(f"收藏跳过（bundleId 不可核实或已收录）: {full}")
+            continue
+        name = r.get("name") or full.split("/")[-1]
+        subtitle = (desc[:40] if desc else f"{name} 开源 iOS 应用")
+        app = {
+            "name": name,
+            "bundleIdentifier": meta["bundleIdentifier"],
+            "developerName": full.split("/")[0],
+            "subtitle": subtitle,
+            "localizedDescription": desc or f"{name}：开源 iOS 应用，来自 GitHub 收藏自动同步，详情见仓库 {full}。",
+            "iconURL": f"https://github.com/{full.split('/')[0]}.png",
+            "tintColor": "#0A84FF",
+            "category": "utilities",
+            "versions": [{
+                "version": meta["version"],
+                "date": rel.get("published_at") or "2026-01-01T00:00:00Z",
+                "downloadURL": asset["browser_download_url"],
+                "size": asset.get("size", 0),
+                "minOSVersion": meta["minOSVersion"],
+            }],
+        }
+        apps.append(app)
+        by_bundle[meta["bundleIdentifier"]] = app
+        have_repos.add(full.lower())
+        added += 1
+        print(f"收藏新增: {name} ({full})")
+    return added
+
+
 def main():
     with open(SOURCE_PATH, encoding="utf-8") as f:
         source = json.load(f)
@@ -258,6 +357,10 @@ def main():
                     print(f"上游刷新: {name}")
     if pending_zh:
         print("待补中文说明: " + ", ".join(pending_zh))
+
+    # 1.5 同步 Aix00026 的 GitHub 收藏
+    if sync_starred(apps, by_bundle):
+        changed = True
 
     # 2. 逐个查 GitHub 最新 release
     for app in apps:

@@ -227,7 +227,11 @@
       inset 1.5px 0 0 rgba(255,255,255,.55),inset -1.5px 0 0 rgba(255,255,255,.55),
       inset 0 0 18px rgba(255,255,255,.10);
     touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;
-    transition:transform .35s cubic-bezier(.32,1.35,.36,1)}
+    opacity:1;will-change:transform,opacity;
+    transition:transform .45s cubic-bezier(.32,.72,.24,1),opacity .32s ease}
+  /* 下滑翻列表时胶囊带动画往下隐藏，上滑一点/回顶部/切页再滑回 */
+  .tabbar.tabbar-hidden{transform:translateY(calc(100% + env(safe-area-inset-bottom) + 28px)) scale(.96);
+    opacity:0;pointer-events:none}
   .tabbar::before{content:"";position:absolute;inset:1px;border-radius:inherit;pointer-events:none;z-index:0;
     background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,.06) 38%,rgba(255,255,255,0) 58%),
       linear-gradient(115deg,rgba(255,255,255,.30),rgba(255,255,255,0) 42%)}
@@ -454,8 +458,16 @@
     headerHidden = hidden;
     headerEl.classList.toggle("header-hidden", hidden);
   }
+  // 底部液态玻璃胶囊：下滑动画往下隐藏，上滑一点就动画出现
+  var tabbarHidden = false;
+  var tabScrollAcc = 0;
+  function setTabbarHidden(hidden){
+    if (hidden === tabbarHidden) return;
+    tabbarHidden = hidden;
+    document.getElementById("tabbar").classList.toggle("tabbar-hidden", hidden);
+  }
   window.addEventListener("resize", measureHeader);
-  searchEl.addEventListener("focus", function(){ setHeaderHidden(false); });
+  searchEl.addEventListener("focus", function(){ setHeaderHidden(false); setTabbarHidden(false); });
   function showTab(name){
     if (currentTab === "apps") appsScrollY = mainEl.scrollTop;
     currentTab = name;
@@ -472,9 +484,11 @@
     if (name === "certificate" && typeof loadSigners === "function") loadSigners();
     mainEl.scrollTop = name === "apps" ? appsScrollY : 0;
     setHeaderHidden(false);
+    setTabbarHidden(false);
     measureHeader();
     lastScrollY = mainEl.scrollTop;
     scrollAcc = 0;
+    tabScrollAcc = 0;
     if (name === "apps") updateActive();
   }
   // 液态玻璃滑块：点按切换，手指拖动跟随、松手吸附最近页
@@ -632,7 +646,9 @@
     scrubLetter = null;
     document.documentElement.style.scrollBehavior = "";
     lastScrollY = mainEl.scrollTop;
-    if (mainEl.scrollTop > 120) setHeaderHidden(true);
+    if (mainEl.scrollTop > 120){ setHeaderHidden(true); setTabbarHidden(true); }
+    else setTabbarHidden(false);
+    tabScrollAcc = 0;
     updateActive();
   }
   indexEl.addEventListener("pointerup", endScrub);
@@ -731,12 +747,19 @@
     if (currentTab === "apps" && !scrubbing){
       if (y <= 40){
         scrollAcc = 0;
+        tabScrollAcc = 0;
         setHeaderHidden(false);
+        setTabbarHidden(false);
       } else if (dy !== 0){
         if ((dy > 0) !== (scrollAcc > 0)) scrollAcc = 0;
         scrollAcc += dy;
         if (scrollAcc > 60 && y > 120){ setHeaderHidden(true); scrollAcc = 0; }
         else if (scrollAcc < -40){ setHeaderHidden(false); scrollAcc = 0; }
+        // 胶囊单独计：下滑一段隐藏，上滑一点（约18px）就出现
+        if ((dy > 0) !== (tabScrollAcc > 0)) tabScrollAcc = 0;
+        tabScrollAcc += dy;
+        if (tabScrollAcc > 50 && y > 120){ setTabbarHidden(true); tabScrollAcc = 0; }
+        else if (tabScrollAcc < -18){ setTabbarHidden(false); tabScrollAcc = 0; }
       }
     }
     if (!ticking){

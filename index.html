@@ -21,14 +21,15 @@
     }
   }
   *{box-sizing:border-box; -webkit-tap-highlight-color:transparent; touch-action:manipulation}
-  html{scroll-behavior:smooth}
+  html,body{height:100%}
   body{
     margin:0; background:var(--bg); color:var(--text);
     font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;
     padding-right:24px;
+    display:flex; flex-direction:column; height:100dvh; overflow:hidden;
   }
   header{
-    position:sticky; top:0; z-index:20; background:var(--header);
+    flex:none; position:relative; z-index:20; background:var(--header);
     -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px);
     padding:calc(env(safe-area-inset-top) + 14px) 16px 12px;
     border-bottom:1px solid var(--border);
@@ -50,10 +51,12 @@
     padding:10px 14px; font-size:15px; font-weight:600;
   }
   .copy:active{opacity:.75}
-  main{max-width:760px; margin:0 auto; padding:6px 14px calc(env(safe-area-inset-bottom) + 36px)}
+  main{flex:1; min-height:0; width:100%; max-width:760px; margin:0 auto;
+    overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
+    padding:6px 14px calc(env(safe-area-inset-bottom) + 110px)}
   .status{color:var(--muted); font-size:13px; padding:12px 2px 2px; line-height:1.6}
   .status.error{color:#ff453a}
-  section{scroll-margin-top:148px}
+  section{scroll-margin-top:6px}
   h2{
     margin:22px 2px 8px; font-size:19px; line-height:1;
   }
@@ -208,7 +211,7 @@
   .modal li{margin-bottom:4px}
   .modal b{color:var(--text)}
   [hidden]{display:none !important}
-  body{padding-bottom:calc(env(safe-area-inset-bottom) + 76px)}
+  body{padding-bottom:0}
   .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;
     background:var(--header);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
     border-top:1px solid var(--border);padding:6px 8px calc(env(safe-area-inset-bottom) + 6px)}
@@ -239,10 +242,10 @@
     <img class="source-icon" src="icon.jpg" alt="Aix 图标">
     <h1>Aix</h1>
   </div>
-  <p class="sub">开源 iOS 应用 · 中文简介 · 每日自动更新<br>239 个应用免费预览，点下载或添加源时再激活。</p>
+  <p class="sub">开源 iOS 应用 · 中文简介 · 每日自动更新<br><span class="app-count">…</span> 个应用免费预览，点下载或添加源时再激活。</p>
   <div id="apps-head">
   <div class="ticker" id="ticker" aria-label="购买动态">
-    <div class="ticker-track" id="ticker-track"><span>239 个开源应用 · 中文简介 · 每日自动更新 · 一卡一机</span></div>
+    <div class="ticker-track" id="ticker-track"><span><span class="app-count">…</span> 个开源应用 · 中文简介 · 每日自动更新 · 一卡一机</span></div>
   </div>
   <div class="tools" id="tools">
     <input class="search" id="search" type="search" placeholder="搜索应用名或用途" autocomplete="off">
@@ -335,7 +338,7 @@
   <div class="gate">
     <div class="gate-card" id="price-card">
       <h3>卡密价格</h3>
-      <p>239 个开源应用、中文简介、每日自动更新。预览免费看，网页卡激活后下载，源卡添加源到签名软件，<b>双卡不互通</b>；每张卡只绑一台设备，换设备需联系管理员。证书自备，不含破解应用，卖的是整理与更新维护。</p>
+      <p><span class="app-count">…</span> 个开源应用、中文简介、每日自动更新。预览免费看，网页卡激活后下载，源卡添加源到签名软件，<b>双卡不互通</b>；每张卡只绑一台设备，换设备需联系管理员。证书自备，不含破解应用，卖的是整理与更新维护。</p>
       <div class="price-grid">
         <div class="price-item"><div class="p-name">网页天卡</div><div class="p-val">¥3</div></div>
         <div class="price-item"><div class="p-name">网页月卡</div><div class="p-val">¥9.9</div></div>
@@ -378,13 +381,14 @@
   var statusEl = document.getElementById("status");
   var indexEl = document.getElementById("index");
   var searchEl = document.getElementById("search");
+  var mainEl = document.querySelector("main");
   var apps = [];
   var unlocked = false; // 网页卡激活后才有下载链接
   var indexButtons = {};
   var currentTab = "apps";
   var appsScrollY = 0;
   function showTab(name){
-    if (currentTab === "apps") appsScrollY = window.scrollY;
+    if (currentTab === "apps") appsScrollY = mainEl.scrollTop;
     currentTab = name;
     ["apps","activate","certificate","buy"].forEach(function(t){
       document.getElementById("page-" + t).hidden = t !== name;
@@ -396,7 +400,7 @@
     indexEl.hidden = name !== "apps";
     document.body.style.paddingRight = name === "apps" ? "" : "0";
     if (name === "certificate" && typeof loadSigners === "function") loadSigners();
-    window.scrollTo(0, name === "apps" ? appsScrollY : 0);
+    mainEl.scrollTop = name === "apps" ? appsScrollY : 0;
     if (name === "apps") updateActive();
   }
   document.querySelectorAll("#tabbar button").forEach(function(b){
@@ -544,6 +548,7 @@
       html += "</div></section>";
     });
 
+    document.querySelectorAll(".app-count").forEach(function(el){ el.textContent = apps.length; });
     listEl.innerHTML = html || '<div class="status">没找到这个应用，换个关键词试试。</div>';
     statusEl.className = "status";
     statusEl.textContent = (q
@@ -577,14 +582,14 @@
     var current = null;
     var sections = listEl.querySelectorAll("section");
     sections.forEach(function(sec){
-      if (sec.getBoundingClientRect().top <= 170) current = sec.dataset.letter;
+      if (sec.getBoundingClientRect().top <= mainEl.getBoundingClientRect().top + 40) current = sec.dataset.letter;
     });
     if (!current && sections.length) current = sections[0].dataset.letter;
     LETTERS.forEach(function(letter){
       indexButtons[letter].classList.toggle("active", letter === current);
     });
   }
-  window.addEventListener("scroll", function(){
+  mainEl.addEventListener("scroll", function(){
     if (!ticking){
       ticking = true;
       requestAnimationFrame(function(){ updateActive(); ticking = false; });

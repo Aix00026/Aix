@@ -620,25 +620,14 @@
   }
   // 证书页整页展开，无弹窗需关闭
 
-  // ---------- 购买动态飘条（后端真实发卡记录，脱敏） ----------
-  function agoText(iso){
-    var t = new Date(iso).getTime();
-    if (!t) return "";
-    var mins = Math.max(0, Math.floor((Date.now() - t) / 60000));
-    if (mins < 1) return "刚刚";
-    if (mins < 60) return mins + "分钟前";
-    var hours = Math.floor(mins / 60);
-    if (hours < 24) return hours + "小时前";
-    return Math.floor(hours / 24) + "天前";
-  }
+  // ---------- 购买动态飘条（后端真实发卡记录，脱敏，不显示时间） ----------
   fetch(WEB_EP + "?action=recent-sales", { cache: "no-store" })
     .then(function(r){ return r.json(); })
     .then(function(d){
       var sales = (d && d.sales) || [];
       if (!sales.length) return; // 无真实记录时保留默认真实文案
       var html = sales.map(function(s){
-        return "<span><b>" + esc(s.device || "设备****") + "</b> 已购买 " + esc(s.product) +
-               (agoText(s.created_at) ? " · " + agoText(s.created_at) : "") + "</span>";
+        return "<span><b>" + esc(s.device || "设备****") + "</b> 已购买 " + esc(s.product) + "</span>";
       }).join("");
       document.getElementById("ticker-track").innerHTML = html;
     })

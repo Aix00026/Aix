@@ -43,6 +43,9 @@ UPSTREAM_SOURCES = [
      {"CupO-X", "Helix", "PicaComic", "Placard", "Venera Prime", "Venera-SSR",
       "VeneraX", "Vesper"}, set()),
     ("https://raw.githubusercontent.com/aloosely/bluebox/main/source.json", {"Bluebox"}, set()),
+    # vaeann 源混有改版/成人/无许可证条目，只收逐个核实许可证+正式release的
+    ("https://raw.githubusercontent.com/vaeann/AltSource/main/apps-all.json",
+     {'Pinna', 'Livebox', 'AetherPS4', '盒签', 'EchoKeep', 'AltBridge', 'NS Connect', 'XMGO', 'Tamio', 'Lyric Float', 'Enji', 'Radar', '屏幕翻译', 'TiebaArc', 'Lyrenne', 'StarScout', '再漫画X', 'Plozz', 'Harbor', 'OpenCode', 'DarkSpeed', 'iPlay5', 'Bangumi', 'Roost', 'PiPixiv', 'Songloft', 'Prisim', 'VelaIPA', 'Shazarr', 'MTune', '拾云 Shiyun', 'Spektra Cam', 'Kite Maps', '净窗', 'FlyEQ', 'OmniDive', 'DF Download Manager', 'Proxly', 'EvictLib', '墨阅', 'iosdm', 'PiliPod', 'TailRemote', 'EirenYu', 'Klover', 'BattLab', 'RoyM音乐', 'Tether', 'Spanani Store', '仪表投屏 DashCast', 'AltLoad', 'CyIME', '媒体魔盒', 'Aloha', 'Pilah', 'Chogumi', 'Local Typeless', 'Phonebox for iOS', 'iLoader X', 'Polaris', '知简', 'Blazify', 'HuaSideload', '乌龙', 'Skerry', 'Sonalis', '小特盒子', 'Appwright', 'iDesk', '天使动漫 TSDM', 'Bookself', 'NinebotMirror', 'Signer', 'Lily', 'LumiTV', 'Uaena Music', 'Pexiov'}, set()),
 ]
 # 新增应用中文简介（上游英文/泛称时覆盖）
 ZH_INTRO = {

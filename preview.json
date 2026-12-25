@@ -69,6 +69,24 @@
       ]
     },
     {
+      "name": "AetherPS4",
+      "bundleIdentifier": "com.aether.ps4ios",
+      "developerName": "Leviidev",
+      "subtitle": "PS4 模拟器",
+      "localizedDescription": "面向 iOS 与 iPadOS 的 PlayStation 4 模拟器，包含独立应用与模拟器内核，可直接在设备上启动 PS4 游戏。",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/AetherPS4/main/AetherPS4-iOS/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#7430D3",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-09-12T02:48:11Z",
+          "size": 34208394,
+          "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
       "name": "Aidoku",
       "bundleIdentifier": "app.aidoku.Aidoku",
       "developerName": "Skitty",
@@ -132,6 +150,60 @@
           "date": "2026-10-04T12:22:53Z",
           "size": 4638147,
           "minOSVersion": "27.0"
+        }
+      ]
+    },
+    {
+      "name": "Aloha",
+      "bundleIdentifier": "com.aloha.music",
+      "developerName": "iSkyJIE",
+      "subtitle": "插件化音乐播放器",
+      "localizedDescription": "iOS 音乐播放器：插件化音源解析，支持洛雪自定义源、网盘与服务器、桌面小组件。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/iSkyJIE.png?size=256",
+      "tintColor": "#D65428",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.26.1222",
+          "date": "2026-12-22T22:49:43Z",
+          "size": 16583840,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "AltBridge",
+      "bundleIdentifier": "app.altbridge.client",
+      "developerName": "iLuxb",
+      "subtitle": "发行转应用源工具",
+      "localizedDescription": "把 GitHub Release 自动转成 AltStore/SideStore 应用源的 iOS 管理客户端，需配合自建 Docker 服务端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/iLuxb.png?size=256",
+      "tintColor": "#4732BD",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.12.9",
+          "date": "2026-12-22T05:55:30Z",
+          "size": 1438398,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "本机装侧载工具",
+      "localizedDescription": "在 iPhone 本机直接安装 AltStore、SideStore 等侧载工具的开源应用，不用电脑配合。需 iOS 17.4 及以上。",
+      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/site/assets/icon.png",
+      "tintColor": "#CD6927",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2026-12-22T17:13:29Z",
+          "size": 17084938,
+          "minOSVersion": "17.4"
         }
       ]
     },
@@ -365,6 +437,24 @@
       ]
     },
     {
+      "name": "Appwright",
+      "bundleIdentifier": "studio.blackpaw.appwright",
+      "developerName": "blackpaw-studio",
+      "subtitle": "手机上开发应用",
+      "localizedDescription": "在 iPhone 上构建 SwiftUI 应用，可选 AI 智能体辅助，经 SideStore 等侧载安装。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/blackpaw-studio.png?size=256",
+      "tintColor": "#32C2D2",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-21T02:00:14Z",
+          "size": 63934941,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Aria",
       "bundleIdentifier": "com.poppingmoon.aria",
       "developerName": "poppingmoon",
@@ -479,6 +569,42 @@
           "date": "2023-03-16T20:43:47Z",
           "size": 1532047,
           "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Bangumi",
+      "bundleIdentifier": "tv.bangumi.czy0729",
+      "developerName": "czy0729",
+      "subtitle": "番组计划第三方客户端",
+      "localizedDescription": "Bangumi（番组计划 bgm.tv）的第三方 iOS 客户端：追番、收藏、评分、吐槽，动画、书籍、音乐、游戏条目一站管理，中文界面。未签名 IPA，需自签安装。",
+      "iconURL": "https://raw.githubusercontent.com/czy0729/Bangumi/master/src/assets/images/foreground.png",
+      "tintColor": "#7A2DD1",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "8.42.4",
+          "date": "2026-12-02T13:24:49Z",
+          "size": 30154735,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "BattLab",
+      "bundleIdentifier": "com.huami.battlab",
+      "developerName": "huami1314",
+      "subtitle": "电池底层遥测体检",
+      "localizedDescription": "手机端电池底层遥测体检：纯只读分析系统日志，看电池健康与底层数据。huami1314 出品，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/BattLab/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#3467C5",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "date": "2026-12-16T08:41:41Z",
+          "size": 269082,
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -600,6 +726,24 @@
       ]
     },
     {
+      "name": "Blazify",
+      "bundleIdentifier": "com.rajendra.blazifyplayer",
+      "developerName": "rajendra7169",
+      "subtitle": "开源音乐播放器",
+      "localizedDescription": "免费开源的 SwiftUI 音乐播放器：串流播放、本地音乐、同步歌词与均衡器，无广告无追踪。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/rajendra7169/blazify-ios/master/Sources/Resources/blaze_logo.png",
+      "tintColor": "#C22D43",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "date": "2026-12-13T15:02:41Z",
+          "size": 8574724,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "BlindRSS",
       "bundleIdentifier": "org.serrebidev.BlindRSS",
       "developerName": "serrebidev",
@@ -660,6 +804,24 @@
           "version": "1.0.7",
           "date": "2023-01-01",
           "size": 857669
+        }
+      ]
+    },
+    {
+      "name": "Bookself",
+      "bundleIdentifier": "com.leo.bookself",
+      "developerName": "dkleo11",
+      "subtitle": "自建书库阅读器",
+      "localizedDescription": "自建阅读器客户端：本地书库、SMB 家庭服务器、EPUB/PDF 阅读，界面复刻 Apple 图书，零遥测。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dkleo11/Bookself/main/docs/icon.png",
+      "tintColor": "#2AD48A",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2026-12-19T02:06:34Z",
+          "size": 44795214,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -790,6 +952,24 @@
           "date": "2026-11-22T21:26:03Z",
           "size": 32818095,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Chogumi",
+      "bundleIdentifier": "io.github.touhougo.chogumi",
+      "developerName": "TouhouGO",
+      "subtitle": "Bangumi 第三方",
+      "localizedDescription": "Bangumi（bgm.tv）第三方 iOS 客户端（非官方，需 iOS 26，预发布版）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/TouhouGO.png?size=256",
+      "tintColor": "#2AAAB5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.2.7",
+          "date": "2026-12-23T01:12:08Z",
+          "size": 46313184,
+          "minOSVersion": "26.0"
         }
       ]
     },
@@ -984,6 +1164,24 @@
       ]
     },
     {
+      "name": "CyIME",
+      "bundleIdentifier": "com.cyletix.cyime.ios",
+      "developerName": "Varusteki",
+      "subtitle": "Rime 输入法移植版",
+      "localizedDescription": "CyIME 的 iOS 移植版，主应用加键盘扩展、复用 librime 引擎。当前为早期 M0 版，功能还不完整。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Varusteki.png?size=256",
+      "tintColor": "#CC2C5A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-22T10:01:14Z",
+          "size": 1202671,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "D2R Mobile",
       "bundleIdentifier": "org.d2rmobile.app",
       "developerName": "d2r-mobile",
@@ -1004,6 +1202,24 @@
           "date": "2026-10-13T01:28:21Z",
           "size": 4435542,
           "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "DarkSpeed",
+      "bundleIdentifier": "com.huami.darkspeed",
+      "developerName": "huami1314",
+      "subtitle": "状态栏网速悬浮显示",
+      "localizedDescription": "网速悬浮窗：在状态栏区域实时显示上传下载速度，可调位置、大小、单位，支持锁屏显示与帧率文字。实验性底层实现，需用有效证书签名安装，免费 ID 可能权限不足，兼容性看机型与系统版本。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/DarkSpeed/main/Resources/icon.png",
+      "tintColor": "#74CD27",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-08-08T10:01:04Z",
+          "size": 951557,
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -1082,6 +1298,24 @@
           "date": "2026-10-22T09:00:00-04:00",
           "size": 207457043,
           "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "DF Download Manager",
+      "bundleIdentifier": "com.c12n.dfdm",
+      "developerName": "c12n",
+      "subtitle": "多连接下载管理器",
+      "localizedDescription": "AB Download Manager 的 iOS 分叉：多连接分段下载、队列分类、内置浏览器抓下载，支持 Telegram 等下载。第三方开源项目。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/c12n/DFDownloadManager-iOS/main/DFDM/AppIcon1024.png",
+      "tintColor": "#22BD8C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-21T22:40:18Z",
+          "size": 796341,
+          "minOSVersion": "18.4"
         }
       ]
     },
@@ -1311,6 +1545,24 @@
       ]
     },
     {
+      "name": "EchoKeep",
+      "bundleIdentifier": "com.personal.echokeep",
+      "developerName": "tony-wang1992",
+      "subtitle": "全天候后台录音转文字",
+      "localizedDescription": "极低功耗全天候 iOS 后台录音工具，支持只保留说话去空白、离线转文字与 AI 友好导出。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/tony-wang1992/EchoKeep/main/docs/assets/AppIcon.png",
+      "tintColor": "#CBA829",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-21T07:45:54Z",
+          "size": 1953072,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "EhPanda",
       "bundleIdentifier": "app.ehpanda",
       "developerName": "EhPanda-Team",
@@ -1334,6 +1586,24 @@
           "date": "2026-11-30T09:08:57Z",
           "size": 21045449,
           "minOSVersion": "27.0"
+        }
+      ]
+    },
+    {
+      "name": "EirenYu",
+      "bundleIdentifier": "io.github.brainer00.eirenyu",
+      "developerName": "Brainer-00",
+      "subtitle": "MangaBaka 漫画",
+      "localizedDescription": "MangaBaka 非官方客户端（开源）：管理漫画书库、追踪阅读进度，发现漫画、条漫与轻小说。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Brainer-00/EirenYu/main/assets/branding/eirenyu/app_icon_1024.png",
+      "tintColor": "#CE3B71",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-12T21:30:34Z",
+          "size": 15545059,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -1374,6 +1644,24 @@
           "date": "2026-12-21T22:14:05Z",
           "size": 184254322,
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Enji",
+      "bundleIdentifier": "com.mcdfsteve.enji",
+      "developerName": "MCDFsteve",
+      "subtitle": "网易云音乐第三方",
+      "localizedDescription": "网易云音乐第三方客户端（非官方）：小巧顺手，本地歌曲自动配歌词与封面，支持 iPhone/iPad。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/MCDFsteve/Enji/main/assets/icon/enji.png",
+      "tintColor": "#C7512D",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.7.4",
+          "date": "2026-12-22T16:19:54Z",
+          "size": 15680730,
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -1436,6 +1724,24 @@
           "date": "2026-11-11T14:19:37Z",
           "size": 7683406,
           "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "EvictLib",
+      "bundleIdentifier": "com.joffroy.evictlib",
+      "developerName": "vassilidev",
+      "subtitle": "清理照片空间",
+      "localizedDescription": "在本机找出占空间最大的照片与视频，压缩 HEVC/HEIC 释放 iCloud 照片空间，免费开源、无订阅。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/vassilidev.png?size=256",
+      "tintColor": "#8232CC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-11-25T17:44:32Z",
+          "size": 1558636,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -1622,6 +1928,24 @@
           "version": "1.0",
           "date": "2026-01-22T00:00:00Z",
           "size": 8292812
+        }
+      ]
+    },
+    {
+      "name": "FlyEQ",
+      "bundleIdentifier": "io.github.janhurn9400.FlyEQ",
+      "developerName": "janhurn9400",
+      "subtitle": "耳机均衡器控制",
+      "localizedDescription": "Airoha AB157x 芯片耳机伴侣：电量、降噪模式与真均衡器调节。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/janhurn9400.png?size=256",
+      "tintColor": "#D52E2E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.9.20",
+          "date": "2026-12-22T13:16:46Z",
+          "size": 7885930,
+          "minOSVersion": "18.0"
         }
       ]
     },
@@ -1813,6 +2137,24 @@
       ]
     },
     {
+      "name": "Harbor",
+      "bundleIdentifier": "io.github.dynnx.harbor",
+      "developerName": "dynnx",
+      "subtitle": "Stremio 影音客户端",
+      "localizedDescription": "iPhone/iPad 影音应用：用自己的 Stremio 插件看电影、剧集、动漫与直播，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dynnx/Harbor-iOS/main/docs/images/icon.png",
+      "tintColor": "#27D72D",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-19T21:56:03Z",
+          "size": 40315725,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "HDmanager",
       "bundleIdentifier": "mumu.pduola.HDManager",
       "developerName": "hseons",
@@ -1952,6 +2294,24 @@
       ]
     },
     {
+      "name": "HuaSideload",
+      "bundleIdentifier": "com.example.huasideload",
+      "developerName": "burak4arslan",
+      "subtitle": "华为手表装表盘",
+      "localizedDescription": "用 iPhone 给华为手表安装自定义表盘、自己的应用和音乐，无需安卓手机。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/burak4arslan.png?size=256",
+      "tintColor": "#C23B32",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.5.4",
+          "date": "2026-12-21T00:42:34Z",
+          "size": 3028854,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Hubblarr",
       "bundleIdentifier": "dev.giraycoskun.hubblarr",
       "developerName": "Giray Coskun",
@@ -2064,6 +2424,24 @@
       ]
     },
     {
+      "name": "iDesk",
+      "bundleIdentifier": "dev.kryvanta.idesk",
+      "developerName": "Kryvanta",
+      "subtitle": "iPhone 桌面模式",
+      "localizedDescription": "给 iPhone/iPad 的桌面模式：可移动窗口、浏览器、文件与小组件，可在外接屏或浏览器里运行 IPA 应用，无需越狱。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Kryvanta/iDesk/main/iDesk/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#552CB3",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T13:17:22Z",
+          "size": 8564574,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "iDOS",
       "bundleIdentifier": "com.litchie.idosgames",
       "developerName": "litchie",
@@ -2115,6 +2493,24 @@
       ]
     },
     {
+      "name": "iLoader X",
+      "bundleIdentifier": "com.iamgasgass.iloaderx",
+      "developerName": "iamgasgass",
+      "subtitle": "本机装侧载工具",
+      "localizedDescription": "本机侧载工具，可在 iOS 27 上全程在手机里安装 SideStore 与 LiveContainer，siboot X 同作者。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/iamgasgass.png?size=256",
+      "tintColor": "#BD5C32",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.6",
+          "date": "2026-12-23T17:33:50Z",
+          "size": 25531745,
+          "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
       "name": "iNDS",
       "bundleIdentifier": "net.nerd.iNDS",
       "developerName": "iNDS Team",
@@ -2133,6 +2529,24 @@
           "version": "1.10.8",
           "date": "2021-03-01T22:39:20Z",
           "size": 8553596
+        }
+      ]
+    },
+    {
+      "name": "iosdm",
+      "bundleIdentifier": "com.iosdm.downloader",
+      "developerName": "amiamii1983",
+      "subtitle": "多线程断点续传下载",
+      "localizedDescription": "轻量原生多线程断点续传下载器，支持磁力、种子、迅雷链和多种海外网盘直链解析，可跟随 Surge、Clash 等代理分流。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/amiamii1983.png?size=256",
+      "tintColor": "#BF2B8B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-11-22T13:39:25Z",
+          "size": 1271014,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -2175,6 +2589,24 @@
           "version": "2.3.5",
           "date": "2026-11-23T15:22:43Z",
           "size": 49971723,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "iPlay5",
+      "bundleIdentifier": "io.github.reefbarman.iplay5",
+      "developerName": "reefbarman",
+      "subtitle": "PS5 远程游玩",
+      "localizedDescription": "PS5 Remote Play 开源客户端（基于 chiaki-ng）：局域网串流 PS5 到 iPhone，支持 DualSense 等手柄、HEVC/HDR、最高 1080p60。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/reefbarman/iPlay5/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#7F2EC0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.14.6",
+          "date": "2026-11-27T07:18:20Z",
+          "size": 6127358,
           "minOSVersion": "17.0"
         }
       ]
@@ -2473,6 +2905,42 @@
       ]
     },
     {
+      "name": "Kite Maps",
+      "bundleIdentifier": "app.kitemaps.ios",
+      "developerName": "MatteoFX1",
+      "subtitle": "开源离线导航",
+      "localizedDescription": "免费开源导航应用：实时路况、测速提醒与离线地图，无需账号、无追踪。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/MatteoFX1/kite-maps/main/docs/icon.png",
+      "tintColor": "#2F44CF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-12-22T15:36:59Z",
+          "size": 26047998,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Klover",
+      "bundleIdentifier": "com.AnRomanianGuy.FOSS.Clover",
+      "developerName": "AnRomanianGuy",
+      "subtitle": "Kavita 阅读客户端",
+      "localizedDescription": "原生 iOS Kavita 客户端：读漫画、EPUB 与 PDF，支持离线下载。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/AnRomanianGuy/Klover-Kavita-IOS/main/Klover/Assets.xcassets/IconMark.imageset/IconMark.png",
+      "tintColor": "#AFB62F",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T23:26:06Z",
+          "size": 9370050,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "KMusic",
       "bundleIdentifier": "com.macxk.KMusic",
       "developerName": "Mac-XK",
@@ -2623,6 +3091,24 @@
       ]
     },
     {
+      "name": "Lily",
+      "bundleIdentifier": "local.lily.ios",
+      "developerName": "Visxoz",
+      "subtitle": "YT Music 客户端",
+      "localizedDescription": "原生 SwiftUI 的 YouTube Music 第三方客户端（非官方、非改版注入）：无缝播放、逐字歌词、离线下载、均衡器与睡眠定时。需 iOS 26.0 及以上。",
+      "iconURL": "https://raw.githubusercontent.com/Visxoz/Lily-ios/main/docs/icon.png",
+      "tintColor": "#2AD49B",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-22T21:29:16Z",
+          "size": 15115297,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "LinuxRunner",
       "bundleIdentifier": "dev.linuxrunner.app",
       "developerName": "Leminos",
@@ -2668,6 +3154,24 @@
       ]
     },
     {
+      "name": "Livebox",
+      "bundleIdentifier": "NNSAD.Livebox",
+      "developerName": "noneedtobesad7-sketch",
+      "subtitle": "LC 应用管理",
+      "localizedDescription": "在 LiveContainer 里管理侧载应用：商店源、GitHub 绑定与外链三种更新来源，下载、更新检查、IPA 归档与更新前快照。未签名 IPA，需 iOS 17.6 及以上。",
+      "iconURL": "https://raw.githubusercontent.com/noneedtobesad7-sketch/Livebox/main/screenshots/livebox_icon.png",
+      "tintColor": "#C0702A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.9.6",
+          "date": "2026-12-19T17:49:26Z",
+          "size": 3165113,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "LiveContainer+SideStore",
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer Team",
@@ -2708,6 +3212,24 @@
           "version": "1.1",
           "date": "2025-08-10T15:14:00-07:00",
           "size": 643000
+        }
+      ]
+    },
+    {
+      "name": "Local Typeless",
+      "bundleIdentifier": "com.localtypeless.app",
+      "developerName": "hyc1743",
+      "subtitle": "本地语音输入整理",
+      "localizedDescription": "全本地运行的语音输入与口语整理工具，基于 Qwen3 语音识别与文本整理模型在神经引擎离线推理，带自定义键盘。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/hyc1743/local-typeless/main/App/LocalTypeless/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#31BE31",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "date": "2026-12-23T02:41:58Z",
+          "size": 1749800,
+          "minOSVersion": "27.0"
         }
       ]
     },
@@ -2796,6 +3318,60 @@
           "date": "2026-12-18T17:32:23Z",
           "size": 16043440,
           "minOSVersion": "18.6"
+        }
+      ]
+    },
+    {
+      "name": "LumiTV",
+      "bundleIdentifier": "com.liuying.ios",
+      "developerName": "m17y",
+      "subtitle": "影音聚合与直播",
+      "localizedDescription": "跨平台影音聚合客户端，基于 PandaTv 二次开发，含影视、短剧、电视直播与弹幕。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/m17y/LumiTV/main/resources/app-icon.png",
+      "tintColor": "#8E35CE",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.2.21",
+          "date": "2026-12-24T09:55:49Z",
+          "size": 4751421,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Lyrenne",
+      "bundleIdentifier": "com.lyrenne.ipad",
+      "developerName": "Doctordefector",
+      "subtitle": "iPad音乐播放器",
+      "localizedDescription": "Lyrenne 的 iPad 移植版，YouTube Music 第三方播放器，可登录自己的账号看推荐、歌单与资料库，非官方应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Doctordefector.png?size=256",
+      "tintColor": "#BD22BB",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "date": "2026-12-24T22:07:08Z",
+          "size": 1575638,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Lyric Float",
+      "bundleIdentifier": "app.lyricfloat.remote",
+      "developerName": "TristanSibug",
+      "subtitle": "同步歌词悬浮窗",
+      "localizedDescription": "为 iPhone 显示 Spotify 同步歌词，支持画中画与锁屏实时活动。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/TristanSibug.png?size=256",
+      "tintColor": "#2ABD22",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-24T04:00:12Z",
+          "size": 2529249,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -3141,6 +3717,24 @@
       ]
     },
     {
+      "name": "MTune",
+      "bundleIdentifier": "cn.mtune.ios.sideload",
+      "developerName": "WeiDongTang",
+      "subtitle": "NAS 与第三方音源播放",
+      "localizedDescription": "可自托管的 iOS 音乐播放器：连接群晖 / 飞牛 NAS 与 OpenSubsonic 服务，支持第三方音源、下载管理与 CarPlay。基于 Beans-Music 修改的第三方项目。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/WeiDongTang/MTune-iOS/main/Beans/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#69D42F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.1.1",
+          "date": "2026-12-21T13:30:28Z",
+          "size": 11013820,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "MusicDL",
       "bundleIdentifier": "com.guohuiyuan.musicdl",
       "developerName": "guohuiyuan",
@@ -3225,6 +3819,42 @@
       ]
     },
     {
+      "name": "NinebotMirror",
+      "bundleIdentifier": "com.zyfzsi.ninebotmirror",
+      "developerName": "caihm98",
+      "subtitle": "九号仪表投屏",
+      "localizedDescription": "把手机屏幕投到九号电动车仪表，避开原车小组件并显示车辆信息。非官方开源项目，与九号公司无关联。未签名 IPA，需签名后安装。",
+      "iconURL": "https://avatars.githubusercontent.com/u/363941119?v=4?size=256",
+      "tintColor": "#7AC827",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-18T02:39:45Z",
+          "size": 8745558,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "NS Connect",
+      "bundleIdentifier": "com.mistj.nodeseek",
+      "developerName": "tyrad",
+      "subtitle": "NodeSeek 第三方客户端",
+      "localizedDescription": "NodeSeek 论坛的非官方 iOS 客户端。第三方项目，与 NodeSeek 官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/tyrad.png?size=256",
+      "tintColor": "#BD32B4",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.11.1",
+          "date": "2026-12-24T10:14:02Z",
+          "size": 17108145,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "NusaNX",
       "bundleIdentifier": "com.nusanx.studio",
       "developerName": "optimalabsistem",
@@ -3291,6 +3921,24 @@
       ]
     },
     {
+      "name": "OmniDive",
+      "bundleIdentifier": "io.github.dragonemprorx90.omnidive",
+      "developerName": "dragonemprorx90",
+      "subtitle": "语音控制手机",
+      "localizedDescription": "用语音控制 iPhone，基于 Stardive 的修改版，面向 iOS 18。第三方改版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dragonemprorx90/omnidive/main/vendor/iCTRL/iCTRLApp/Assets.xcassets/AppIcon.appiconset/icon_1024x1024.png",
+      "tintColor": "#CB2E55",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-24T03:53:01Z",
+          "size": 12017855,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Onion Browser",
       "bundleIdentifier": "com.miketigas.OnionBrowser",
       "developerName": "Mike Tigas",
@@ -3349,6 +3997,24 @@
           "date": "2026-12-13T16:22:29Z",
           "size": 12223656,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "OpenCode",
+      "bundleIdentifier": "ai.opencode.mobilecode",
+      "developerName": "sumitansu",
+      "subtitle": "OpenCode iOS 客户端",
+      "localizedDescription": "OpenCode 原生 SwiftUI iOS 客户端（第三方自动构建发行版）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/sumitansu.png?size=256",
+      "tintColor": "#CB3D7F",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "0.582.2",
+          "date": "2026-12-25T03:05:31Z",
+          "size": 32737313,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -3472,6 +4138,42 @@
       ]
     },
     {
+      "name": "Pexiov",
+      "bundleIdentifier": "com.nexio.pixiv.ios",
+      "developerName": "Akina114",
+      "subtitle": "Pixiv 第三方客户端",
+      "localizedDescription": "非官方 Pixiv 排行 / 推荐 / 搜索 / 收藏 / 小说客户端，Pexiov 的原生 iOS 复刻版。第三方开源项目，与 Pixiv 官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Akina114/Pexiov-iOS/main/assets/app-icon.png",
+      "tintColor": "#AD2BB4",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-24T10:08:29Z",
+          "size": 2827113,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Phonebox for iOS",
+      "bundleIdentifier": "net.oxog.phonebox.ios",
+      "developerName": "boyjeffrey95698-lgtm",
+      "subtitle": "桌面信息面板第三方构建",
+      "localizedDescription": "Phonebox 桌面信息面板的 iOS 第三方构建版，把旧设备变成桌面信息面板，内置绝区零主题，非上游官方发行。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/boyjeffrey95698-lgtm.png?size=256",
+      "tintColor": "#3BB42B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.7",
+          "date": "2026-12-23T18:45:09Z",
+          "size": 6880634,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Photos Backup",
       "bundleIdentifier": "com.g8row.photosbackup",
       "developerName": "g8row",
@@ -3536,6 +4238,24 @@
       ]
     },
     {
+      "name": "Pilah",
+      "bundleIdentifier": "id.leebsite.pilah",
+      "developerName": "LeebSite",
+      "subtitle": "滑动清理相册",
+      "localizedDescription": "开源 iOS 相册清理应用，左右滑动整理照片，免费侧载、全程离线。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/LeebSite.png?size=256",
+      "tintColor": "#82CC28",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "0.5.0",
+          "date": "2026-12-20T22:13:29Z",
+          "size": 15336906,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "PiliNara",
       "bundleIdentifier": "com.example.pilinara",
       "developerName": "Starfallan",
@@ -3581,6 +4301,60 @@
           "date": "2026-11-14T08:11:53Z",
           "size": 25053075,
           "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "PiliPod",
+      "bundleIdentifier": "cn.bptpw.PiliPod",
+      "developerName": "BPTPW",
+      "subtitle": "哔哩哔哩第三方",
+      "localizedDescription": "哔哩哔哩第三方客户端（非官方，Swift 开发，需 iOS 26）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/BPTPW/PiliPod/main/PiliPod/AppIcon.icon/Assets/%E4%BA%AE%E8%89%B2icon.png",
+      "tintColor": "#CFA22F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-15T15:08:17Z",
+          "size": 8930181,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Pinna",
+      "bundleIdentifier": "io.github.zasaonsk.pinna",
+      "developerName": "ZASAonSK",
+      "subtitle": "Galaxy Buds 控制",
+      "localizedDescription": "在 iPhone 上控制三星 Galaxy Buds：降噪、通透与自适应模式、均衡器、手势、灯光与电量。非官方开源，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/ZASAonSK/Pinna/main/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#2EB2A0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.12.2.1",
+          "date": "2026-12-15T20:21:45Z",
+          "size": 1788514,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "PiPixiv",
+      "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
+      "developerName": "darriousliu",
+      "subtitle": "Pixiv 第三方",
+      "localizedDescription": "Pixiv 第三方客户端（非官方，开源跨平台）：插画、漫画、动图与小说，支持 AI 翻译、多账号与免代理直连。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/darriousliu/PiPixiv/master/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+      "tintColor": "#31B12F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.9.2",
+          "date": "2026-12-20T07:38:24Z",
+          "size": 24707986,
+          "minOSVersion": "18.0"
         }
       ]
     },
@@ -3698,6 +4472,24 @@
       ]
     },
     {
+      "name": "Plozz",
+      "bundleIdentifier": "com.thatcube.Plozz.selfbuild",
+      "developerName": "brandomoore",
+      "subtitle": "免费开源媒体播放器",
+      "localizedDescription": "免费开源媒体播放器，支持 iPhone/iPad/Mac/Apple TV，此为 iOS 自编译包。未签名 IPA，需签名后安装。",
+      "iconURL": "https://avatars.githubusercontent.com/u/16313090?v=4?size=256",
+      "tintColor": "#70B927",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "079.4",
+          "date": "2026-12-21T04:09:50Z",
+          "size": 96480835,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Pocket8",
       "bundleIdentifier": "com.jevon.pocket8",
       "developerName": "Jevon Lipsey",
@@ -3736,6 +4528,24 @@
       ]
     },
     {
+      "name": "Polaris",
+      "bundleIdentifier": "app.polaris.ios",
+      "developerName": "capbeard",
+      "subtitle": "开源应用与侧载雷达",
+      "localizedDescription": "开源应用与侧载雷达，聚合 GitHub 上的开源 iOS 应用与可侧载项目，方便发现和追踪新应用与新版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/capbeard.png?size=256",
+      "tintColor": "#33C18A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-25T06:19:12Z",
+          "size": 8460224,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "PPSSPP",
       "bundleIdentifier": "org.ppsspp.ppsspp-free",
       "developerName": "hrydgard",
@@ -3750,6 +4560,24 @@
           "version": "2.0.2",
           "date": "2026-12-22T18:07:30Z",
           "size": 20556282
+        }
+      ]
+    },
+    {
+      "name": "Prisim",
+      "bundleIdentifier": "com.alzaden.prisim",
+      "developerName": "Alzaden",
+      "subtitle": "隐私浏览器",
+      "localizedDescription": "iOS 隐私浏览器：Safari 风格界面，内置十万级广告拦截规则，支持 WebExtensions（iOS 18.4+）与任务管理。液态玻璃版，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Alzaden/PrisimBrowser/main/Prisim/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#83BD32",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.5.1",
+          "date": "2026-12-25T01:26:24Z",
+          "size": 5586600,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -3787,6 +4615,24 @@
           "date": "2026-12-24T22:17:55Z",
           "size": 827447590,
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Proxly",
+      "bundleIdentifier": "top.canmoqiu.proxly",
+      "developerName": "CanMoqiu",
+      "subtitle": "软路由代理管理客户端",
+      "localizedDescription": "Android / iOS 软路由代理管理客户端：查看 OpenClash、Nikki、Mihomo 等控制器状态，切换代理、管理规则与连接。应用不含代理内核、不提供节点。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/CanMoqiu/Proxly/main/assets/app_icon.png",
+      "tintColor": "#C32CAC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "26.14.0",
+          "date": "2026-12-21T17:04:25Z",
+          "size": 22959297,
+          "minOSVersion": "18.0"
         }
       ]
     },
@@ -3858,6 +4704,24 @@
           "date": "2026-07-23T18:28:15Z",
           "size": 4777720,
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Radar",
+      "bundleIdentifier": "com.releaseradar.ios",
+      "developerName": "zrtnb6",
+      "subtitle": "GitHub 发行更新雷达",
+      "localizedDescription": "盯 GitHub 仓库发行更新并推送通知，可直接下载 IPA 资产方便侧载。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/zrtnb6.png?size=256",
+      "tintColor": "#BD226B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-21T05:14:42Z",
+          "size": 668320,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -4111,6 +4975,42 @@
       ]
     },
     {
+      "name": "Roost",
+      "bundleIdentifier": "yes.computer.roost",
+      "developerName": "yescomputer",
+      "subtitle": "X 第三方客户端",
+      "localizedDescription": "原生 iOS/iPadOS Twitter/X 第三方客户端，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://avatars.githubusercontent.com/u/61700481?v=4?size=256",
+      "tintColor": "#892DB7",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "date": "2026-12-24T12:37:30Z",
+          "size": 24790724,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "RoyM音乐",
+      "bundleIdentifier": "com.roym.music",
+      "developerName": "roysion",
+      "subtitle": "多音源原生音乐播放器",
+      "localizedDescription": "面向 iOS 17+ 的原生 SwiftUI 音乐播放器，多音源自动选路、原生硬解。第三方开源项目，与各音乐平台官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/roysion/RoyM-Music/main/RoyMMusic/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#B427D7",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-23T09:09:16Z",
+          "size": 15586841,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Rush Hours",
       "bundleIdentifier": "com.rushhours.app",
       "developerName": "ekomlenovic",
@@ -4263,6 +5163,24 @@
       ]
     },
     {
+      "name": "Shazarr",
+      "bundleIdentifier": "com.shazarr.app",
+      "developerName": "cstaelen",
+      "subtitle": "开源听歌识曲",
+      "localizedDescription": "开源听歌识曲应用（Shazam 替代），跨平台，iOS 为未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/cstaelen.png?size=256",
+      "tintColor": "#D25232",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.3.10",
+          "date": "2026-12-01T22:46:08Z",
+          "size": 1529091,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Shirox",
       "bundleIdentifier": "com.shirox.app",
       "developerName": "xibrox",
@@ -4346,6 +5264,24 @@
       ]
     },
     {
+      "name": "Signer",
+      "bundleIdentifier": "com.llamajose.signer",
+      "developerName": "llamajose",
+      "subtitle": "本机 IPA 签名工具",
+      "localizedDescription": "本机 iOS 应用签名工具：用 Apple ID 或自己的 .p12 证书在 iPhone 上签名并安装 IPA。预发布版，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/llamajose/signer/main/app/Signer/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#2AC0A9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-12-20T23:14:15Z",
+          "size": 9590711,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Silverphase",
       "bundleIdentifier": "com.silverphase.editor",
       "developerName": "akinal5765-byte",
@@ -4392,6 +5328,24 @@
       ]
     },
     {
+      "name": "Skerry",
+      "bundleIdentifier": "io.awe0.skerry",
+      "developerName": "awe0io",
+      "subtitle": "CF 第三方客户端",
+      "localizedDescription": "Cloudflare 的第三方原生 iOS 客户端，液态玻璃界面。第三方开源项目，与 Cloudflare 官方无关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/awe0io.png?size=256",
+      "tintColor": "#2735B9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "date": "2026-12-24T08:13:29Z",
+          "size": 898305,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "SkyEmu",
       "bundleIdentifier": "SkyEmu",
       "developerName": "Skyler Saleh",
@@ -4405,6 +5359,42 @@
           "version": "5",
           "date": "2026-02-12T00:00:00Z",
           "size": 17545453
+        }
+      ]
+    },
+    {
+      "name": "Sonalis",
+      "bundleIdentifier": "io.github.giulio177.sonalis",
+      "developerName": "giulio177",
+      "subtitle": "Jellyfin 音乐客户端",
+      "localizedDescription": "Sonalis 的 iOS 客户端，浏览、播放与离线下载自建 Jellyfin 音乐库。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/giulio177/sonalis-ios/main/assets/icon.png",
+      "tintColor": "#CD31CA",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.14",
+          "date": "2026-12-23T01:51:36Z",
+          "size": 18236434,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Songloft",
+      "bundleIdentifier": "com.songloft.songloftFlutter",
+      "developerName": "songloft-org",
+      "subtitle": "插件化免费音乐播放器",
+      "localizedDescription": "插件化、无广告的免费音乐播放器 Flutter 版（第三方开源项目）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/songloft-org.png?size=256",
+      "tintColor": "#AD25CE",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.13.16",
+          "date": "2026-12-20T11:40:41Z",
+          "size": 31683475,
+          "minOSVersion": "13.0"
         }
       ]
     },
@@ -4423,6 +5413,42 @@
           "date": "2026-12-24T00:00:00Z",
           "size": 6008791,
           "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Spanani Store",
+      "bundleIdentifier": "de.spanani.store",
+      "developerName": "spananide",
+      "subtitle": "本机侧载商店",
+      "localizedDescription": "基于 SideStore 的本机侧载商店：用免费 Apple ID 安装与续签应用，初次设置后无需电脑。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/spananide/spanani-store/develop/Branding/AppIcon-1024.png",
+      "tintColor": "#4BC22D",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.15.0",
+          "date": "2026-12-16T23:47:58Z",
+          "size": 36560926,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Spektra Cam",
+      "bundleIdentifier": "io.github.hlyu3.spektracam",
+      "developerName": "HLyu3",
+      "subtitle": "胶片相机与暗房",
+      "localizedDescription": "iPhone / iPad 胶片相机与暗房，基于 SpektraLab 胶片物理引擎。开源第三方项目。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/HLyu3/SpektraCam/main/docs/icon.png",
+      "tintColor": "#33D594",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "2.2.4",
+          "date": "2026-12-21T14:46:51Z",
+          "size": 26889066,
+          "minOSVersion": "18.0"
         }
       ]
     },
@@ -4467,6 +5493,24 @@
           "date": "2026-06-05T05:10:46Z",
           "size": 34853093,
           "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "StarScout",
+      "bundleIdentifier": "app.starscout.ios",
+      "developerName": "sudq666",
+      "subtitle": "发现 GitHub 开源应用",
+      "localizedDescription": "发现并浏览 GitHub 开源应用的 iOS 客户端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/sudq666.png?size=256",
+      "tintColor": "#2BD896",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2026-12-25T03:17:56Z",
+          "size": 4333612,
+          "minOSVersion": "15.6"
         }
       ]
     },
@@ -4639,6 +5683,42 @@
       ]
     },
     {
+      "name": "TailRemote",
+      "bundleIdentifier": "com.roysion.tailremote",
+      "developerName": "roysion",
+      "subtitle": "TailRemote iOS 客户端",
+      "localizedDescription": "TailRemote 的 iOS 客户端：扫码/设备码配对、局域网自动发现与在线状态。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/roysion/tailremote-ios/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#62CF2F",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-16T16:51:05Z",
+          "size": 789514,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Tamio",
+      "bundleIdentifier": "sb.moe.tamio",
+      "developerName": "wedfkewn",
+      "subtitle": "原生 SSH 客户端",
+      "localizedDescription": "原生 SSH 客户端与服务器运维面板：终端、实时监控、SFTP，支持 iOS/iPadOS。自构建发行版，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/wedfkewn/tamio-app/main/Application/TamioMobile/TamioMobile/Application/Assets.xcassets/TamioLogo.imageset/TamioLogo.png",
+      "tintColor": "#2EBBB2",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.11.0",
+          "date": "2026-12-19T03:54:14Z",
+          "size": 38790905,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "TDrive",
       "bundleIdentifier": "com.jeetraj.tdrive",
       "developerName": "ndgthuan",
@@ -4659,6 +5739,24 @@
           "date": "2026-11-02T07:08:10Z",
           "size": 36249723,
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Tether",
+      "bundleIdentifier": "com.vsvirskyi.phoneshare",
+      "developerName": "viktor-svirsky",
+      "subtitle": "手机流量共享",
+      "localizedDescription": "把 iPhone 的移动数据经 WireGuard 分享给电脑、平板等设备，走手机流量而非热点流量。需 iOS 26，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#2EB22E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.17.0",
+          "date": "2026-12-25T03:34:08Z",
+          "size": 5671965,
+          "minOSVersion": "26.0"
         }
       ]
     },
@@ -4714,6 +5812,24 @@
           "date": "2026-12-22T17:45:39Z",
           "size": 36424620,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "TiebaArc",
+      "bundleIdentifier": "com.tieba.arc",
+      "developerName": "Tesget512",
+      "subtitle": "贴吧第三方客户端",
+      "localizedDescription": "百度贴吧 iOS/iPadOS 原生第三方客户端（非官方，SwiftUI+UIKit）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Tesget512/TiebaArc/main/assets/branding/source/tiebaarc-reference.png",
+      "tintColor": "#37D1B8",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-22T23:55:06Z",
+          "size": 9683251,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -4806,6 +5922,24 @@
       ]
     },
     {
+      "name": "Uaena Music",
+      "bundleIdentifier": "app.uaena.music",
+      "developerName": "IU19930516YPF",
+      "subtitle": "原生音乐客户端",
+      "localizedDescription": "原生 SwiftUI 音乐客户端，封面流、逐字歌词与封面取色播放页，适配 iPhone 与 iPad。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/IU19930516YPF.png?size=256",
+      "tintColor": "#3244CC",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.6.27",
+          "date": "2026-12-14T19:53:23Z",
+          "size": 23653820,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Unbill",
       "bundleIdentifier": "computer.unbill.apple",
       "developerName": "Unbill contributors",
@@ -4889,6 +6023,24 @@
           "version": "1.6.7",
           "date": "2025-02-28T12:00:00+04:00",
           "size": 20863158
+        }
+      ]
+    },
+    {
+      "name": "VelaIPA",
+      "bundleIdentifier": "com.qiusan.velaipa",
+      "developerName": "qiusan108",
+      "subtitle": "IPA 下载识别工具",
+      "localizedDescription": "识别 OTA 清单、itms-services 链接、直链 IPA 与 TestFlight 入口的下载工具；不是签名或破解工具。未签名 IPA，需签名后安装。",
+      "iconURL": "https://avatars.githubusercontent.com/u/192176075?v=4?size=256",
+      "tintColor": "#CE30C1",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.19",
+          "date": "2026-09-20T12:08:12Z",
+          "size": 356142,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -5219,6 +6371,24 @@
       ]
     },
     {
+      "name": "XMGO",
+      "bundleIdentifier": "com.xmgo.player",
+      "developerName": "juzinailao",
+      "subtitle": "喜马拉雅听书客户端",
+      "localizedDescription": "第三方喜马拉雅听书客户端：推荐、榜单、分类、搜索专辑与主播，书架收藏与收听历史，跳过广告直接听书。Flutter 独立客户端，中文界面。",
+      "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/assets/branding/xmgo.png",
+      "tintColor": "#D45C35",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "date": "2026-12-23T02:31:24Z",
+          "size": 29114638,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Yattee",
       "bundleIdentifier": "stream.yattee.app",
       "developerName": "yattee",
@@ -5326,6 +6496,132 @@
       ]
     },
     {
+      "name": "乌龙",
+      "bundleIdentifier": "oolong.client",
+      "developerName": "lengroo",
+      "subtitle": "贴吧第三方客户端",
+      "localizedDescription": "第三方百度贴吧客户端，SwiftUI 移植版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/lengroo/oolong-ios/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#27CD64",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-09T03:46:21Z",
+          "size": 2017753,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "仪表投屏 DashCast",
+      "bundleIdentifier": "local.tds.carkit",
+      "developerName": "shaoqilan",
+      "subtitle": "豪爵仪表投屏",
+      "localizedDescription": "面向豪爵兼容仪表的 iPhone CarPlay 投屏实验项目，支持亿连协议与按键学习。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/shaoqilan.png?size=256",
+      "tintColor": "#A323BC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-14T03:07:55Z",
+          "size": 3789781,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "再漫画X",
+      "bundleIdentifier": "io.github.funkeyyou.zaix",
+      "developerName": "funkeyyou",
+      "subtitle": "再漫画第三方",
+      "localizedDescription": "再漫画（zaimanhua.com）第三方客户端（非官方）：漫画与轻小说阅读，支持 AI 搜索。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/funkeyyou/zaimanhua/zaimanhua/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#2FCABD",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.6.1",
+          "date": "2026-11-17T08:58:09Z",
+          "size": 27540045,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "净窗",
+      "bundleIdentifier": "com.jingchuang.ios",
+      "developerName": "susbcd2007",
+      "subtitle": "防泄漏 SOCKS5 代理",
+      "localizedDescription": "防泄漏 SOCKS5 代理客户端，此为 iOS 完整版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/susbcd2007/jingchuang/main/ios/JingChuangApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#D2329A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-17T11:35:13Z",
+          "size": 1445974,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "墨阅",
+      "bundleIdentifier": "com.moyue.inkreader",
+      "developerName": "Waymon11",
+      "subtitle": "自建服务器阅读器",
+      "localizedDescription": "连接自建服务器的阅读客户端，支持热更新与离线缓存，不内置书源。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Waymon11/InkReader-ios/main/InkReader/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#B629AB",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.1",
+          "date": "2026-12-15T07:47:51Z",
+          "size": 475411,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "天使动漫 TSDM",
+      "bundleIdentifier": "com.tsdm.tsdmClient",
+      "developerName": "Carinoasd",
+      "subtitle": "天使动漫论坛客户端",
+      "localizedDescription": "天使动漫论坛客户端（Discuz! X5 适配版），Flutter 跨平台。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Carinoasd.png?size=256",
+      "tintColor": "#315CC7",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.70.0",
+          "date": "2026-12-20T20:06:37Z",
+          "size": 31531894,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "媒体魔盒",
+      "bundleIdentifier": "com.local.phototofolder.app",
+      "developerName": "zhu101111",
+      "subtitle": "本地离线媒体管家",
+      "localizedDescription": "iOS 原生离线媒体管家：相册导出、文件夹同步、链接嗅探下载、本地视频播放与转码。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/zhu101111.png?size=256",
+      "tintColor": "#50D033",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "3.21.0",
+          "date": "2026-12-16T11:46:42Z",
+          "size": 15458083,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "小浣熊阅读",
       "bundleIdentifier": "com.epiboly.legado",
       "developerName": "Aminark",
@@ -5345,6 +6641,96 @@
           "date": "2026-12-25T06:28:01Z",
           "size": 33189162,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "小特盒子",
+      "bundleIdentifier": "cn.yige5d.xt",
+      "developerName": "yige5d",
+      "subtitle": "小特盒子固件刷写",
+      "localizedDescription": "小特盒子 2.0 iOS 固件刷写客户端：SwiftUI + BLE + OTA，可自行编译签名。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/yige5d.png?size=256",
+      "tintColor": "#D9303B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-24T18:41:12Z",
+          "size": 1518596,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "屏幕翻译",
+      "bundleIdentifier": "com.wuru.screentranslator",
+      "developerName": "wuru960429-art",
+      "subtitle": "实时屏幕翻译",
+      "localizedDescription": "iPhone 实时屏幕翻译，ReplayKit 广播扩展 + 画中画镜像 + Vision OCR + 翻译，基于开源项目精简改造，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/wuru960429-art.png?size=256",
+      "tintColor": "#A02BB4",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.3",
+          "date": "2026-12-20T10:14:16Z",
+          "size": 31287896,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "拾云 Shiyun",
+      "bundleIdentifier": "com.shiyun.app",
+      "developerName": "KissMeml",
+      "subtitle": "网盘分享链接解析",
+      "localizedDescription": "跨平台网盘分享链接解析与高速下载客户端，基于 YunGet 二次开发。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/KissMeml.png?size=256",
+      "tintColor": "#4BCD37",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-25T06:11:53Z",
+          "size": 9085603,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "盒签",
+      "bundleIdentifier": "cn.heybox.checkin",
+      "developerName": "dzt4y8b8mm-rgb",
+      "subtitle": "小黑盒每日签到",
+      "localizedDescription": "小黑盒、哔哩哔哩、米游社每日签到工具，纯本地运行、凭据存本机钥匙串，支持多账号与快捷指令定时执行。由 Android 版移植，代码由 AI 生成、作者真机验证。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/dzt4y8b8mm-rgb.png?size=256",
+      "tintColor": "#7835C9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.18.2",
+          "date": "2026-12-25T05:42:01Z",
+          "size": 1981235,
+          "minOSVersion": "16.1"
+        }
+      ]
+    },
+    {
+      "name": "知简",
+      "bundleIdentifier": "com.ggjff.zhijian",
+      "developerName": "ggjff",
+      "subtitle": "知乎第三方客户端",
+      "localizedDescription": "SwiftUI 原生知乎第三方客户端，需 iOS 18.4+。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/zhijian/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024-dark.png",
+      "tintColor": "#2AC034",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.1.41",
+          "date": "2026-12-18T13:18:39Z",
+          "size": 1486498,
+          "minOSVersion": "18.4"
         }
       ]
     },

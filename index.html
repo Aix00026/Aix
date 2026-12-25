@@ -33,6 +33,8 @@
     padding:calc(env(safe-area-inset-top) + 14px) 16px 12px;
     border-bottom:1px solid var(--border);
   }
+  .title-row{display:flex; align-items:center; gap:12px}
+  .source-icon{width:52px; height:52px; border-radius:50%; object-fit:cover; flex:none; border:1px solid var(--border)}
   h1{margin:0; font-size:26px; line-height:1.2; letter-spacing:.2px}
   .sub{margin:5px 0 12px; color:var(--muted); font-size:13px; line-height:1.5}
   .tools{display:flex; gap:8px}
@@ -122,7 +124,10 @@
 </head>
 <body>
 <header>
-  <h1>叶一恒的源</h1>
+  <div class="title-row">
+    <img class="source-icon" src="icon.jpg" alt="叶一恒的源图标">
+    <h1>叶一恒的源</h1>
+  </div>
   <p class="sub">开源 iOS 应用 · 中文简介 · 每日自动更新<br>点右边字母快速找软件，点应用看说明和下载。</p>
   <div class="tools">
     <input class="search" id="search" type="search" placeholder="搜索应用名或用途" autocomplete="off">
@@ -140,7 +145,7 @@
 <script>
 (function(){
   "use strict";
-  var SOURCE_URL = "https://raw.githubusercontent.com/Aix00026/aix-source/main/source.json";
+  var SOURCE_URL = "https://raw.githubusercontent.com/Aix00026/Aix/main/source.json";
   var LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ#".split("");
   var listEl = document.getElementById("list");
   var statusEl = document.getElementById("status");

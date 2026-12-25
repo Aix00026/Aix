@@ -5,13 +5,13 @@
 ## 源网址
 
 ```
-https://raw.githubusercontent.com/Aix00026/aix-source/main/source.json
+https://raw.githubusercontent.com/Aix00026/Aix/main/source.json
 ```
 
 ## 网页版浏览
 
 ```
-https://aix00026.github.io/aix-source/
+https://aix00026.github.io/Aix/
 ```
 
 网页版可以按右侧竖排 A-Z 索引快速找软件，也能搜索应用名或用途，点应用看中文说明和下载 IPA，顶部还有「复制源网址」按钮。页面直接读取同仓库的 `source.json`，每日更新后自动同步。

@@ -14,6 +14,7 @@ import sys
 import urllib.request
 
 SOURCE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "source.json")
+SOURCE_ICON_URL = "https://raw.githubusercontent.com/Aix00026/Aix/main/icon.jpg"
 # 每日合并的免费开源源：(网址, 只收这些应用名或 None=全收, 额外屏蔽名)
 UPSTREAM_SOURCES = [
     ("https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json", None, set()),
@@ -51,7 +52,7 @@ def sort_key(app):
 
 
 def fetch_json(url):
-    headers = {"User-Agent": "aix-source-updater", "Accept": "application/vnd.github+json"}
+    headers = {"User-Agent": "aix-updater", "Accept": "application/vnd.github+json"}
     token = os.environ.get("GITHUB_TOKEN")
     if token and "api.github.com" in url:
         headers["Authorization"] = f"Bearer {token}"
@@ -95,9 +96,14 @@ def version_from_tag(tag):
 def main():
     with open(SOURCE_PATH, encoding="utf-8") as f:
         source = json.load(f)
+    if source.get("iconURL") != SOURCE_ICON_URL:
+        source["iconURL"] = SOURCE_ICON_URL
+        changed_icon = True
+    else:
+        changed_icon = False
     apps = source["apps"]
     by_bundle = {a["bundleIdentifier"]: a for a in apps}
-    changed = False
+    changed = changed_icon
 
     # 1. 合并各上游源新应用 / 刷新已有条目（保留已有中文说明）
     have_names = {re.sub(r"[^a-z0-9\u4e00-\u9fff]", "", a["name"].lower()) for a in apps}

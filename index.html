@@ -25,7 +25,7 @@
   body{
     margin:0; background:var(--bg); color:var(--text);
     font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;
-    padding-right:30px;
+    padding-right:24px;
   }
   header{
     position:sticky; top:0; z-index:20; background:var(--header);
@@ -110,21 +110,23 @@
   }
   .download:active{opacity:.75}
   nav.index{
-    position:fixed; right:2px; top:calc(50% + 82px); transform:translateY(-50%);
-    z-index:30; width:26px;
+    position:fixed; right:1px; top:calc(50% + 82px); transform:translateY(-50%);
+    z-index:30; width:20px;
     display:flex; flex-direction:column; align-items:center; justify-content:center;
-    height:min(560px, calc(100dvh - 196px));
+    height:min(460px, calc(100dvh - 220px));
     user-select:none; -webkit-user-select:none;
+    touch-action:none; -webkit-touch-callout:none;
   }
   nav.index button{
     border:0; background:none; color:var(--index); cursor:pointer;
-    flex:1 1 0; min-height:0; width:26px; padding:0;
+    flex:1 1 0; min-height:0; width:20px; padding:0;
     display:flex; align-items:center; justify-content:center;
-    font-size:11px; line-height:1.25;
+    font-size:9.5px; line-height:1.15;
     font-weight:600; font-family:inherit;
+    pointer-events:none;
   }
-  nav.index button.active{color:var(--accent); transform:scale(1.25)}
-  nav.index button:disabled{opacity:.28; cursor:default}
+  nav.index button.active{color:var(--accent); transform:scale(1.3)}
+  nav.index button.disabled{opacity:.28}
   @media (min-width:760px){
     body{padding-right:0}
     nav.index{right:max(8px, calc(50% - 420px))}
@@ -137,7 +139,7 @@
     <img class="source-icon" src="icon.jpg" alt="Aix 图标">
     <h1>Aix</h1>
   </div>
-  <p class="sub">开源 iOS 应用 · 中文简介 · 每日自动更新<br>点右边字母快速找软件，点应用看说明和下载。</p>
+  <p class="sub">开源 iOS 应用 · 中文简介 · 每日自动更新<br>按住右边字母上下滑动快速找软件，点应用看说明和下载。</p>
   <div class="tools">
     <input class="search" id="search" type="search" placeholder="搜索应用名或用途" autocomplete="off">
     <button class="copy" id="copy" type="button">复制源网址</button>
@@ -176,20 +178,66 @@
     return (app.versions && app.versions[0]) || {};
   }
 
-  // 右侧竖排索引
+  // 右侧竖排索引：点按跳转 + 按住上下拖动 scrub（像 iOS 通讯录）
+  var scrubbing = false;
+  var scrubLetter = null;
   LETTERS.forEach(function(letter){
     var b = document.createElement("button");
     b.type = "button";
     b.textContent = letter;
-    b.disabled = true;
+    b.className = "disabled";
     b.setAttribute("aria-label", "跳到 " + letter);
-    b.addEventListener("click", function(){
-      var sec = document.getElementById("group-" + (letter === "#" ? "hash" : letter));
-      if (sec) sec.scrollIntoView({behavior:"smooth", block:"start"});
-    });
+    b.tabIndex = -1;
     indexEl.appendChild(b);
     indexButtons[letter] = b;
   });
+  function jumpTo(letter){
+    // 灰字母（无应用）拖到时跳最近的可用字母
+    var idx = LETTERS.indexOf(letter);
+    var target = null;
+    for (var d = 0; d < LETTERS.length && !target; d++){
+      var down = LETTERS[idx + d], up = LETTERS[idx - d];
+      if (down && !indexButtons[down].classList.contains("disabled")) target = down;
+      else if (up && !indexButtons[up].classList.contains("disabled")) target = up;
+    }
+    if (!target || target === scrubLetter) return;
+    scrubLetter = target;
+    LETTERS.forEach(function(l){
+      indexButtons[l].classList.toggle("active", l === target);
+    });
+    var sec = document.getElementById("group-" + (target === "#" ? "hash" : target));
+    if (sec) sec.scrollIntoView({behavior:"auto", block:"start"});
+  }
+  function scrubAt(clientY){
+    var rect = indexEl.getBoundingClientRect();
+    var ratio = (clientY - rect.top) / rect.height;
+    var idx = Math.floor(ratio * LETTERS.length);
+    idx = Math.max(0, Math.min(LETTERS.length - 1, idx));
+    jumpTo(LETTERS[idx]);
+  }
+  indexEl.addEventListener("pointerdown", function(e){
+    e.preventDefault();
+    scrubbing = true;
+    scrubLetter = null;
+    document.documentElement.style.scrollBehavior = "auto";
+    try { indexEl.setPointerCapture(e.pointerId); } catch(err){}
+    scrubAt(e.clientY);
+  });
+  indexEl.addEventListener("pointermove", function(e){
+    if (!scrubbing) return;
+    e.preventDefault();
+    scrubAt(e.clientY);
+  });
+  function endScrub(){
+    if (!scrubbing) return;
+    scrubbing = false;
+    scrubLetter = null;
+    document.documentElement.style.scrollBehavior = "";
+    updateActive();
+  }
+  indexEl.addEventListener("pointerup", endScrub);
+  indexEl.addEventListener("pointercancel", endScrub);
+  indexEl.addEventListener("contextmenu", function(e){ e.preventDefault(); });
 
   function render(){
     var q = searchEl.value.trim().toLowerCase();
@@ -207,7 +255,7 @@
     var html = "";
     LETTERS.forEach(function(letter){
       var items = groups[letter];
-      indexButtons[letter].disabled = !items;
+      indexButtons[letter].classList.toggle("disabled", !items);
       if (!items) return;
       html += '<section id="group-' + (letter === "#" ? "hash" : letter) +
               '" data-letter="' + letter + '"><h2>' + letter + '</h2><div class="group">';
@@ -255,6 +303,7 @@
   // 滚动时高亮当前分组字母
   var ticking = false;
   function updateActive(){
+    if (scrubbing) return;
     var current = null;
     var sections = listEl.querySelectorAll("section");
     sections.forEach(function(sec){

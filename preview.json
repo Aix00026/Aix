@@ -129,6 +129,24 @@
       ]
     },
     {
+      "name": "Air",
+      "bundleIdentifier": "com.air-devs.air",
+      "developerName": "herbrine8403",
+      "subtitle": "Minecraft Java启动器",
+      "localizedDescription": "Air 是开源 iOS Minecraft Java 版启动器，基于 Amethyst 重制，需正版账号。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.air-devs.air.png",
+      "tintColor": "#7da4fc",
+      "category": "games",
+      "versions": [
+        {
+          "version": "5.1.0",
+          "date": "2026-10-01T01:38:02Z",
+          "size": 244024897,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "AirBeep",
       "bundleIdentifier": "com.linkpass888.airbeep",
       "developerName": "LinkPass888",
@@ -211,6 +229,54 @@
           "date": "2026-10-04T12:22:53Z",
           "size": 4638147,
           "minOSVersion": "27.0"
+        }
+      ]
+    },
+    {
+      "name": "Airclone",
+      "bundleIdentifier": "com.gigaionllc.airclone",
+      "developerName": "GigaionLLC",
+      "subtitle": "多网盘文件管理",
+      "localizedDescription": "Airclone 是开源多云盘文件管理器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.gigaionllc.airclone.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/GigaionLLC/Airclone@main/docs/screenshots/android-files.png",
+        "https://cdn.jsdelivr.net/gh/GigaionLLC/Airclone@main/docs/screenshots/android-browser.png",
+        "https://cdn.jsdelivr.net/gh/GigaionLLC/Airclone@main/docs/screenshots/android-backup-wizard.png"
+      ],
+      "tintColor": "#2072c7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-25T04:00:34Z",
+          "size": 46965761,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "AirDash",
+      "bundleIdentifier": "com.airdash.ios",
+      "developerName": "zlimteck",
+      "subtitle": "AirVPN仪表盘",
+      "localizedDescription": "AirDash 是开源 AirVPN 非官方仪表盘应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.airdash.ios.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/zlimteck/AirDash@main/assets/screenshot-login.png",
+        "https://cdn.jsdelivr.net/gh/zlimteck/AirDash@main/assets/screenshot-network.png",
+        "https://cdn.jsdelivr.net/gh/zlimteck/AirDash@main/assets/screenshot-dashboard.png",
+        "https://cdn.jsdelivr.net/gh/zlimteck/AirDash@main/assets/screenshot-server-detail.png",
+        "https://cdn.jsdelivr.net/gh/zlimteck/AirDash@main/assets/screenshot-connect.png"
+      ],
+      "tintColor": "#3865df",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.16",
+          "date": "2026-11-03T14:28:27Z",
+          "size": 5673374,
+          "minOSVersion": "26.0"
         }
       ]
     },
@@ -332,6 +398,42 @@
       ]
     },
     {
+      "name": "Ampersand",
+      "bundleIdentifier": "moe.ampersand.track.sideload",
+      "developerName": "NyaomiDEV",
+      "subtitle": "健康记录应用",
+      "localizedDescription": "Ampersand 是开源健康记录应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/moe.ampersand.track.sideload.png",
+      "tintColor": "#3b82f6",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-07-14T10:37:50Z",
+          "size": 35258183,
+          "minOSVersion": "18.6"
+        }
+      ]
+    },
+    {
+      "name": "An1me Tracker",
+      "bundleIdentifier": "io.github.thomasthanos.An1me-Tracker",
+      "developerName": "thomasthanos",
+      "subtitle": "追番进度记录",
+      "localizedDescription": "An1me Tracker 是开源追番工具，记住看到第几集。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.thomasthanos.An1me-Tracker.png",
+      "tintColor": "#72b6d6",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "8.4.2",
+          "date": "2026-12-09T19:06:28Z",
+          "size": 8248096,
+          "minOSVersion": "26.2"
+        }
+      ]
+    },
+    {
       "name": "Andarium",
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
@@ -401,6 +503,29 @@
       ]
     },
     {
+      "name": "AniHyou",
+      "bundleIdentifier": "com.axiel7.AniHyou",
+      "developerName": "RipeStore",
+      "subtitle": "AniList客户端",
+      "localizedDescription": "AniHyou 是开源 AniList 非官方客户端。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.axiel7.AniHyou.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/RipeStore/AniHyou-iOS@main/screenshots/screenshot_01.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/AniHyou-iOS@main/screenshots/screenshot_02.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/AniHyou-iOS@main/screenshots/screenshot_03.webp"
+      ],
+      "tintColor": "#7389fe",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.7",
+          "date": "2026-08-19T16:33:49Z",
+          "size": 17676366,
+          "minOSVersion": "18.1"
+        }
+      ]
+    },
+    {
       "name": "AnimeFlow",
       "bundleIdentifier": "com.ligg.animeflow",
       "developerName": "openAnimeFlow",
@@ -462,6 +587,29 @@
           "date": "2026-11-18T14:44:06Z",
           "size": 48615556,
           "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Anker",
+      "bundleIdentifier": "com.emirgn.anker",
+      "developerName": "emiregg",
+      "subtitle": "德语间隔记忆卡",
+      "localizedDescription": "Anker 是开源间隔重复闪卡应用，专为学德语。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.emirgn.anker.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/emiregg/anker@main/docs/screenshots/android-today-v3.png",
+        "https://cdn.jsdelivr.net/gh/emiregg/anker@main/docs/screenshots/android-study-v2.png",
+        "https://cdn.jsdelivr.net/gh/emiregg/anker@main/docs/screenshots/android-otto-v3.png"
+      ],
+      "tintColor": "#af95eb",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.7.0",
+          "date": "2026-10-18T07:30:15Z",
+          "size": 1678860,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -688,6 +836,29 @@
       ]
     },
     {
+      "name": "Arrmate",
+      "bundleIdentifier": "br.com.lucasliet.arrmate",
+      "developerName": "lucasliet",
+      "subtitle": "Radarr/Sonarr伴侣",
+      "localizedDescription": "Arrmate 是开源伴侣应用，管理自有 Radarr 与 Sonarr 实例。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/br.com.lucasliet.arrmate.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/lucasliet/arrmate@main/assets/screenshots/movies.png",
+        "https://cdn.jsdelivr.net/gh/lucasliet/arrmate@main/assets/screenshots/series_details.png",
+        "https://cdn.jsdelivr.net/gh/lucasliet/arrmate@main/assets/screenshots/calendar.png"
+      ],
+      "tintColor": "#1c72c4",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.11.1",
+          "date": "2026-11-25T12:33:41Z",
+          "size": 22091361,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Asspp",
       "bundleIdentifier": "wiki.qaq.Asspp",
       "developerName": "Lakr233",
@@ -711,6 +882,48 @@
       ]
     },
     {
+      "name": "ATBA",
+      "bundleIdentifier": "com.torbox.atba",
+      "developerName": "93Pd9s8Jt",
+      "subtitle": "TorBox客户端",
+      "localizedDescription": "ATBA 是开源跨平台 TorBox 客户端，支持串流。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.torbox.atba.png",
+      "screenshotURLs": [
+        "https://github.com/user-attachments/assets/8c885631-9e5e-49c4-8ee1-0d6210bd8721"
+      ],
+      "tintColor": "#208124",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.12.1",
+          "date": "2026-10-28T18:30:50Z",
+          "size": 22831099,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "atolla",
+      "bundleIdentifier": "com.tx3stn.atolla",
+      "developerName": "tx3stn",
+      "subtitle": "Jellyfin音乐播放器",
+      "localizedDescription": "atolla 是开源 Jellyfin 音乐播放器，支持离线。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.tx3stn.atolla.png",
+      "screenshotURLs": [
+        "https://github.com/user-attachments/assets/2870f9c5-3d15-4bc3-8468-87637f34966b"
+      ],
+      "tintColor": "#0c9d8a",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.17.0",
+          "date": "2026-12-24T00:12:40Z",
+          "size": 8018632,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Audion",
       "bundleIdentifier": "com.audionplayer.audion",
       "developerName": "dupitydumb",
@@ -724,6 +937,24 @@
           "version": "1.6.4-10",
           "date": "2026-12-23T00:00:00Z",
           "size": 15056254
+        }
+      ]
+    },
+    {
+      "name": "Aventuras",
+      "bundleIdentifier": "com.karelian.aventura",
+      "developerName": "AventurasTeam",
+      "subtitle": "AI文字冒险前端",
+      "localizedDescription": "Aventuras 是开源大模型文字冒险游戏前端。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.karelian.aventura.png",
+      "tintColor": "#3d78bc",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.7.13",
+          "date": "2026-11-16T23:43:27Z",
+          "size": 17837588,
+          "minOSVersion": "26.0"
         }
       ]
     },
@@ -841,6 +1072,31 @@
           "date": "2026-09-06T12:41:32Z",
           "size": 8761833,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "BetterAttend",
+      "bundleIdentifier": "au.ingo.betterattend",
+      "developerName": "ingoau",
+      "subtitle": "Hack Club签到客户端",
+      "localizedDescription": "BetterAttend 是开源 Hack Club Attend 原生客户端，离线优先。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/au.ingo.betterattend.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/ingoau/better-attend@main/docs/screenshots/home-light.png",
+        "https://cdn.jsdelivr.net/gh/ingoau/better-attend@main/docs/screenshots/scan-light.png",
+        "https://cdn.jsdelivr.net/gh/ingoau/better-attend@main/docs/screenshots/people-light.png",
+        "https://cdn.jsdelivr.net/gh/ingoau/better-attend@main/docs/screenshots/participant-light.png",
+        "https://cdn.jsdelivr.net/gh/ingoau/better-attend@main/docs/screenshots/travel-light.png"
+      ],
+      "tintColor": "#f05466",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.9.0",
+          "date": "2026-11-07T02:07:03Z",
+          "size": 3101522,
+          "minOSVersion": "18.0"
         }
       ]
     },
@@ -1095,6 +1351,24 @@
       ]
     },
     {
+      "name": "BrownBear",
+      "bundleIdentifier": "com.brownbear.app",
+      "developerName": "DudeAint",
+      "subtitle": "支持用户脚本的浏览器",
+      "localizedDescription": "BrownBear 是开源 iOS 浏览器，支持 ScriptCat 级用户脚本。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.brownbear.app.png",
+      "tintColor": "#3b82f6",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-24T14:51:20Z",
+          "size": 7484766,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "ByeTunes",
       "bundleIdentifier": "com.EduAlexxis.MusicManager",
       "developerName": "EduAlexxis",
@@ -1132,6 +1406,30 @@
           "version": "1.2.9",
           "date": "2026-12-23T19:46:18Z",
           "size": 7701283,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "CamGrid",
+      "bundleIdentifier": "io.github.vandosketch.camgrid",
+      "developerName": "Vando-sketch",
+      "subtitle": "摄像头监控墙",
+      "localizedDescription": "CamGrid 是开源摄像头监控墙应用，支持 go2rtc。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.vandosketch.camgrid.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Vando-sketch/CamGrid@main/docs/images/real-grid.png",
+        "https://cdn.jsdelivr.net/gh/Vando-sketch/CamGrid@main/docs/images/real-fullscreen.png",
+        "https://cdn.jsdelivr.net/gh/Vando-sketch/CamGrid@main/docs/images/real-view-editor.png",
+        "https://cdn.jsdelivr.net/gh/Vando-sketch/CamGrid@main/docs/images/real-import.png"
+      ],
+      "tintColor": "#446fa9",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-10-22T11:18:36Z",
+          "size": 36698433,
           "minOSVersion": "15.0"
         }
       ]
@@ -1265,6 +1563,31 @@
       ]
     },
     {
+      "name": "Chromasmith",
+      "bundleIdentifier": "com.tareq.chromasmith",
+      "developerName": "TareqAmeer",
+      "subtitle": "离线胶片照片编辑",
+      "localizedDescription": "Chromasmith 是开源离线照片编辑器，133 种胶片风格。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.tareq.chromasmith.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/TareqAmeer/Chroma-App@main/site/assets/story/main6-1600.webp",
+        "https://cdn.jsdelivr.net/gh/TareqAmeer/Chroma-App@main/site/assets/story/main1-1600.webp",
+        "https://cdn.jsdelivr.net/gh/TareqAmeer/Chroma-App@main/site/assets/story/main2-1600.webp",
+        "https://cdn.jsdelivr.net/gh/TareqAmeer/Chroma-App@main/site/assets/story/main3-1600.webp",
+        "https://cdn.jsdelivr.net/gh/TareqAmeer/Chroma-App@main/site/assets/story/main4-1600.webp"
+      ],
+      "tintColor": "#e4492d",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.2.11",
+          "date": "2026-10-07T14:21:11Z",
+          "size": 41579319,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "cilicili",
       "bundleIdentifier": "com.rayc.cilicili",
       "developerName": "Rone89",
@@ -1374,6 +1697,27 @@
       ]
     },
     {
+      "name": "Concat",
+      "bundleIdentifier": "app.concat.editor",
+      "developerName": "jub0t",
+      "subtitle": "开源视频剪辑应用",
+      "localizedDescription": "Concat 是开源视频剪辑应用，CapCut 替代品。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/app.concat.editor.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/jub0t/Concat@main/assets/editor.png"
+      ],
+      "tintColor": "#0669fd",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "0.2.12",
+          "date": "2026-11-19T21:15:44Z",
+          "size": 95808584,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Conduit",
       "bundleIdentifier": "app.cogwheel.conduit",
       "developerName": "cogwheel0",
@@ -1475,6 +1819,49 @@
       ]
     },
     {
+      "name": "CrisperWeaver",
+      "bundleIdentifier": "com.crispstrobe.crisperweaver",
+      "developerName": "CrispStrobe",
+      "subtitle": "设备端语音识别合成",
+      "localizedDescription": "CrisperWeaver 是开源设备端语音识别加文字转语音工具。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.crispstrobe.crisperweaver.png",
+      "tintColor": "#4b75c2",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-15T05:55:01Z",
+          "size": 25616541,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Cuda",
+      "bundleIdentifier": "com.veikkaheiskanen.Cuda",
+      "developerName": "veikkaheiskanen",
+      "subtitle": "液态玻璃音乐播放器",
+      "localizedDescription": "Cuda 是开源音乐播放器，液态玻璃风格界面。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.veikkaheiskanen.Cuda.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/veikkaheiskanen/Cuda@main/docs/images/cuda-native-home.png",
+        "https://cdn.jsdelivr.net/gh/veikkaheiskanen/Cuda@main/docs/images/cuda-native-shelf.png",
+        "https://cdn.jsdelivr.net/gh/veikkaheiskanen/Cuda@main/docs/images/cuda-native-player.png",
+        "https://cdn.jsdelivr.net/gh/veikkaheiskanen/Cuda@main/docs/images/cuda-native-promo-shelf.png",
+        "https://cdn.jsdelivr.net/gh/veikkaheiskanen/Cuda@main/docs/images/cuda-native-promo-player.png"
+      ],
+      "tintColor": "#30bd94",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.1.4",
+          "date": "2026-10-12T08:11:06Z",
+          "size": 3788113,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "CupO-X",
       "bundleIdentifier": "com.cupo.x",
       "developerName": "kbykb",
@@ -1489,6 +1876,31 @@
           "date": "2026-12-24",
           "size": 17035032,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Cupola",
+      "bundleIdentifier": "com.matthwlabs.cupola",
+      "developerName": "matthw-labs",
+      "subtitle": "自托管媒体栈管理",
+      "localizedDescription": "Cupola 是开源自托管媒体栈管理应用，整合 Seerr/Radarr/Sonarr 等。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.matthwlabs.cupola.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/matthw-labs/cupola@main/screenshots/home.png",
+        "https://cdn.jsdelivr.net/gh/matthw-labs/cupola@main/screenshots/title.png",
+        "https://cdn.jsdelivr.net/gh/matthw-labs/cupola@main/screenshots/activity.png",
+        "https://cdn.jsdelivr.net/gh/matthw-labs/cupola@main/screenshots/stack.png",
+        "https://cdn.jsdelivr.net/gh/matthw-labs/cupola@main/screenshots/sonarr.png"
+      ],
+      "tintColor": "#7997d4",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-12-10T21:47:26Z",
+          "size": 27086366,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -1705,6 +2117,31 @@
       ]
     },
     {
+      "name": "Decantra",
+      "bundleIdentifier": "uk.gleissner.decantra",
+      "developerName": "chrisgleissner",
+      "subtitle": "瓶子分类益智游戏",
+      "localizedDescription": "Decantra 是开源瓶子分类益智游戏。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/uk.gleissner.decantra.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/chrisgleissner/decantra@main/doc/play-store-assets/screenshots/phone/screenshot-03-level-01.png",
+        "https://cdn.jsdelivr.net/gh/chrisgleissner/decantra@main/doc/play-store-assets/screenshots/phone/screenshot-08-level-10.png",
+        "https://cdn.jsdelivr.net/gh/chrisgleissner/decantra@main/doc/play-store-assets/screenshots/phone/screenshot-04-level-12.png",
+        "https://cdn.jsdelivr.net/gh/chrisgleissner/decantra@main/doc/play-store-assets/screenshots/phone/screenshot-09-level-20.png",
+        "https://cdn.jsdelivr.net/gh/chrisgleissner/decantra@main/doc/play-store-assets/screenshots/phone/screenshot-05-level-24.png"
+      ],
+      "tintColor": "#3b82f6",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.5.3",
+          "date": "2026-08-30T18:43:14Z",
+          "size": 20293907,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Delta",
       "bundleIdentifier": "com.rileytestut.Delta",
       "developerName": "Riley Testut",
@@ -1867,6 +2304,55 @@
       ]
     },
     {
+      "name": "Dream Catcher",
+      "bundleIdentifier": "com.waleedrizwan.DreamCatcher",
+      "developerName": "waleedrizwan",
+      "subtitle": "鼾声记录应用",
+      "localizedDescription": "Dream Catcher 是开源免费鼾声追踪应用，注重隐私。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.waleedrizwan.DreamCatcher.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/waleedrizwan/DreamCatcher@main/docs/screenshots/1-home.png",
+        "https://cdn.jsdelivr.net/gh/waleedrizwan/DreamCatcher@main/docs/screenshots/2-report.png",
+        "https://cdn.jsdelivr.net/gh/waleedrizwan/DreamCatcher@main/docs/screenshots/3-report-detail.png",
+        "https://cdn.jsdelivr.net/gh/waleedrizwan/DreamCatcher@main/docs/screenshots/4-history.png",
+        "https://cdn.jsdelivr.net/gh/waleedrizwan/DreamCatcher@main/docs/screenshots/5-trends.png"
+      ],
+      "tintColor": "#6f63b8",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-10-07T21:20:33Z",
+          "size": 16215561,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "DreamPlayer",
+      "bundleIdentifier": "com.dreamplayer.app",
+      "developerName": "RipeStore",
+      "subtitle": "跨平台视频播放器",
+      "localizedDescription": "DreamPlayer 是开源跨平台视频播放器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.dreamplayer.app.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/RipeStore/dreamplayerbuilder@main/screenshots/screenshot_01.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/dreamplayerbuilder@main/screenshots/screenshot_02.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/dreamplayerbuilder@main/screenshots/screenshot_03.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/dreamplayerbuilder@main/screenshots/screenshot_04.webp"
+      ],
+      "tintColor": "#3e70be",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.5.0",
+          "date": "2026-09-28T19:12:02Z",
+          "size": 21025893,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "DSH Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
@@ -1882,6 +2368,29 @@
           "date": "2026-12-22T17:28:23Z",
           "size": 171934776,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "DSH Tether",
+      "bundleIdentifier": "cc.zexa.dshtether",
+      "developerName": "zexadev",
+      "subtitle": "DeepSeek Harness远程端",
+      "localizedDescription": "DSH Tether 是开源远程访问应用，手机连接 DeepSeek Harness。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/cc.zexa.dshtether.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/zexadev/dsh-tether@main/assets/phone-cellular.png",
+        "https://cdn.jsdelivr.net/gh/zexadev/dsh-tether@main/assets/phone-sidebar-drawer.png",
+        "https://cdn.jsdelivr.net/gh/zexadev/dsh-tether@main/assets/phone-settings.png"
+      ],
+      "tintColor": "#4abc30",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.3",
+          "date": "2026-12-15T10:28:03Z",
+          "size": 7045467,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -1931,6 +2440,31 @@
           "date": "2026-06-30T12:21:27Z",
           "size": 20345841,
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Dungeon Master Tool",
+      "bundleIdentifier": "com.elymsyr.dungeonMasterTool",
+      "developerName": "elymsyr",
+      "subtitle": "桌游主持工具",
+      "localizedDescription": "Dungeon Master Tool 是开源跑团主持工具，多平台可用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.elymsyr.dungeonMasterTool.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/elymsyr/dungeon-master-tool@main/media/session.webp",
+        "https://cdn.jsdelivr.net/gh/elymsyr/dungeon-master-tool@main/media/worlds.webp",
+        "https://cdn.jsdelivr.net/gh/elymsyr/dungeon-master-tool@main/media/map.webp",
+        "https://cdn.jsdelivr.net/gh/elymsyr/dungeon-master-tool@main/media/character.webp",
+        "https://cdn.jsdelivr.net/gh/elymsyr/dungeon-master-tool@main/media/packages.webp"
+      ],
+      "tintColor": "#a44ead",
+      "category": "other",
+      "versions": [
+        {
+          "version": "20.0.1",
+          "date": "2026-12-16T07:09:16Z",
+          "size": 88371171,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -2540,6 +3074,24 @@
       ]
     },
     {
+      "name": "Flux",
+      "bundleIdentifier": "org.omarchy.flux.ios",
+      "developerName": "bjarneo",
+      "subtitle": "电脑手机互联应用",
+      "localizedDescription": "Flux 是开源应用，连接 Omarchy 电脑与手机，同步文件剪贴板通知。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/org.omarchy.flux.ios.png",
+      "tintColor": "#5c73c1",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.22.0",
+          "date": "2026-12-24T15:51:03Z",
+          "size": 10643471,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "FluxDO",
       "bundleIdentifier": "com.github.lingyan000.fluxdo",
       "developerName": "Lingyan000",
@@ -2613,6 +3165,48 @@
       ]
     },
     {
+      "name": "Foxlations",
+      "bundleIdentifier": "com.foxlations.mangaReader",
+      "developerName": "Foxlations",
+      "subtitle": "漫画小说阅读器",
+      "localizedDescription": "Foxlations 是开源漫画、小说与视频阅读应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.foxlations.mangaReader.png",
+      "tintColor": "#f0965a",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2026-10-15T05:35:18Z",
+          "size": 300086595,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
+      "name": "freepiv",
+      "bundleIdentifier": "io.github.normalllll.freepiv",
+      "developerName": "normalllll",
+      "subtitle": "Pixiv第三方客户端",
+      "localizedDescription": "freepiv 是开源跨平台 Pixiv 第三方客户端。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.normalllll.freepiv.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/normalllll/freepiv@main/screenshots/mobile/img0.webp",
+        "https://cdn.jsdelivr.net/gh/normalllll/freepiv@main/screenshots/mobile/img1.webp",
+        "https://cdn.jsdelivr.net/gh/normalllll/freepiv@main/screenshots/mobile/img2.webp",
+        "https://cdn.jsdelivr.net/gh/normalllll/freepiv@main/screenshots/mobile/img3.webp"
+      ],
+      "tintColor": "#f27caf",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-03T11:30:12Z",
+          "size": 21948161,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Fushi",
       "bundleIdentifier": "app.fushi.reader",
       "developerName": "hajisensai",
@@ -2628,6 +3222,24 @@
           "date": "2026-11-28",
           "size": 104927362,
           "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "gase",
+      "bundleIdentifier": "io.github.bthuner.gase",
+      "developerName": "bthuner",
+      "subtitle": "世嘉MD模拟器",
+      "localizedDescription": "gase 是开源 Sega Mega Drive/Genesis 模拟器，需自备正版游戏文件。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.bthuner.gase.png",
+      "tintColor": "#d08155",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.3.1",
+          "date": "2026-10-11T22:35:33Z",
+          "size": 850975,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -2744,6 +3356,27 @@
       ]
     },
     {
+      "name": "Gevun",
+      "bundleIdentifier": "app.gevun.music",
+      "developerName": "DjangoCustard225",
+      "subtitle": "Navidrome音乐客户端",
+      "localizedDescription": "Gevun 是开源 Navidrome 自托管音乐客户端。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/app.gevun.music.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/DjangoCustard225/Gevun@main/docs/screenshots/gevun-wide.png"
+      ],
+      "tintColor": "#f58b5c",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.6",
+          "date": "2026-12-12T12:03:07Z",
+          "size": 5718127,
+          "minOSVersion": "27.0"
+        }
+      ]
+    },
+    {
       "name": "Ghost Remote",
       "bundleIdentifier": "wiki.qaq.GhostRemote",
       "developerName": "OwnGoal Studio",
@@ -2781,6 +3414,24 @@
           "date": "2026-10-09T18:58:41Z",
           "size": 5993793,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "GitWriter",
+      "bundleIdentifier": "dev.jotalac.git-writer",
+      "developerName": "jotalac",
+      "subtitle": "Git同步Markdown笔记",
+      "localizedDescription": "GitWriter 是开源极简 Markdown 笔记应用，Git 同步。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/dev.jotalac.git-writer.png",
+      "tintColor": "#c76444",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.2.6",
+          "date": "2026-12-19T16:49:28Z",
+          "size": 35586279,
+          "minOSVersion": "18.2"
         }
       ]
     },
@@ -3356,6 +4007,24 @@
       ]
     },
     {
+      "name": "IKEMEN Go",
+      "bundleIdentifier": "com.ikemen.go",
+      "developerName": "usedoperative-sudo",
+      "subtitle": "格斗游戏引擎",
+      "localizedDescription": "IKEMEN Go 是开源 M.U.G.E.N. 格斗引擎 iOS 移植。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.ikemen.go.png",
+      "tintColor": "#239aec",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-11-19T15:57:18Z",
+          "size": 70446601,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "iLoader X",
       "bundleIdentifier": "com.iamgasgass.iloaderx",
       "developerName": "iamgasgass",
@@ -3558,6 +4227,30 @@
       ]
     },
     {
+      "name": "Ito",
+      "bundleIdentifier": "moe.itoapp.ito",
+      "developerName": "AtiinLabs",
+      "subtitle": "漫画动漫小说阅读器",
+      "localizedDescription": "Ito 是开源漫画、动漫与小说阅读应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/moe.itoapp.ito.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/AtiinLabs/Ito@main/assets/screenshots/library.png",
+        "https://cdn.jsdelivr.net/gh/AtiinLabs/Ito@main/assets/screenshots/details.png",
+        "https://cdn.jsdelivr.net/gh/AtiinLabs/Ito@main/assets/screenshots/reader.png",
+        "https://cdn.jsdelivr.net/gh/AtiinLabs/Ito@main/assets/screenshots/novel.png"
+      ],
+      "tintColor": "#64bd9e",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.12.2",
+          "date": "2026-12-23T08:31:28Z",
+          "size": 19719574,
+          "minOSVersion": "15.4"
+        }
+      ]
+    },
+    {
       "name": "iTorrent",
       "bundleIdentifier": "com.xitrix.iTorrent2",
       "developerName": "XITRIX",
@@ -3750,6 +4443,48 @@
       ]
     },
     {
+      "name": "Kant",
+      "bundleIdentifier": "com.kant.messenger",
+      "developerName": "CecuTheMag",
+      "subtitle": "端到端加密聊天",
+      "localizedDescription": "Kant 是开源端到端加密即时通讯，无需手机号。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.kant.messenger.png",
+      "tintColor": "#48b8cc",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.7.4",
+          "date": "2026-12-04T16:53:37Z",
+          "size": 2525275,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Kavi",
+      "bundleIdentifier": "com.raton.flashcards",
+      "developerName": "RipeStore",
+      "subtitle": "离线闪卡应用",
+      "localizedDescription": "Kavi 是开源原生离线闪卡学习应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.raton.flashcards.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/RipeStore/flashcardsbuilder@main/screenshots/screenshot_01.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/flashcardsbuilder@main/screenshots/screenshot_02.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/flashcardsbuilder@main/screenshots/screenshot_03.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/flashcardsbuilder@main/screenshots/screenshot_04.webp"
+      ],
+      "tintColor": "#38c195",
+      "category": "other",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-09-14T08:57:34Z",
+          "size": 7051768,
+          "minOSVersion": "27.0"
+        }
+      ]
+    },
+    {
       "name": "Kazumi",
       "bundleIdentifier": "com.example.kazumi",
       "developerName": "Predidit",
@@ -3853,6 +4588,24 @@
       ]
     },
     {
+      "name": "KittenTTS",
+      "bundleIdentifier": "com.cookie9843.KittenTTS2App",
+      "developerName": "Cookie9843",
+      "subtitle": "本地文字转语音",
+      "localizedDescription": "KittenTTS 是开源离线文字转语音应用，模型下载后可在 iPhone/iPad 本地合成语音。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/placeholder.png",
+      "tintColor": "#6156e2",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-10-11T02:57:03Z",
+          "size": 10427588,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Klover",
       "bundleIdentifier": "com.AnRomanianGuy.FOSS.Clover",
       "developerName": "AnRomanianGuy",
@@ -3951,6 +4704,31 @@
       ]
     },
     {
+      "name": "Kryptos",
+      "bundleIdentifier": "com.kryptos.app",
+      "developerName": "swisslite",
+      "subtitle": "聊天加密键盘",
+      "localizedDescription": "Kryptos 是开源加密工具，在任意聊天软件里用键盘加密、屏幕解密，Signal协议离线运行。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.kryptos.app.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/swisslite/Kryptos@main/assets/readme/1.jpg",
+        "https://cdn.jsdelivr.net/gh/swisslite/Kryptos@main/assets/readme/2.jpg",
+        "https://cdn.jsdelivr.net/gh/swisslite/Kryptos@main/assets/readme/3.jpg",
+        "https://cdn.jsdelivr.net/gh/swisslite/Kryptos@main/assets/readme/4.jpg",
+        "https://cdn.jsdelivr.net/gh/swisslite/Kryptos@main/assets/readme/5.jpg"
+      ],
+      "tintColor": "#90a1ee",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.0",
+          "date": "2026-12-16T22:49:53Z",
+          "size": 30767108,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Ksign",
       "bundleIdentifier": "nya.asami.ksign",
       "developerName": "Nyasami",
@@ -3992,6 +4770,98 @@
       ]
     },
     {
+      "name": "LANreader",
+      "bundleIdentifier": "com.jif.LANreader.3",
+      "developerName": "Doraemoe",
+      "subtitle": "LANraragi漫画阅读器",
+      "localizedDescription": "LANreader 是开源 LANraragi 自托管漫画阅读器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.jif.LANreader.3.png",
+      "screenshotURLs": [
+        "https://github.com/user-attachments/assets/e2a77035-e221-4f6c-8331-769ec88fc467",
+        "https://github.com/user-attachments/assets/bb114a8b-8e1f-4afe-807f-e148c5d2fe07",
+        "https://github.com/user-attachments/assets/024223ab-b9d3-4dab-885e-6f17c277f191",
+        "https://github.com/user-attachments/assets/fa027b1a-9569-4f3d-8466-388e155ba809",
+        "https://github.com/user-attachments/assets/a15492ab-2103-4e30-a44e-7d7c73b0ab46"
+      ],
+      "tintColor": "#79a9ca",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.11.10",
+          "date": "2026-12-24T02:26:49Z",
+          "size": 12434523,
+          "minOSVersion": "17.2"
+        }
+      ]
+    },
+    {
+      "name": "Lantern",
+      "bundleIdentifier": "org.getlantern.lantern",
+      "developerName": "getlantern",
+      "subtitle": "开源VPN应用",
+      "localizedDescription": "Lantern 是开源 VPN 应用，注重速度与隐私。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/org.getlantern.lantern.png",
+      "tintColor": "#14b3b4",
+      "category": "other",
+      "versions": [
+        {
+          "version": "11.0.1",
+          "date": "2026-12-17T21:10:11Z",
+          "size": 92688162,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
+      "name": "LastStats",
+      "bundleIdentifier": "com.sanobld.laststats",
+      "developerName": "SanoBld",
+      "subtitle": "听歌统计应用",
+      "localizedDescription": "LastStats 是开源 Last.fm/ListenBrainz 听歌统计与回顾应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.sanobld.laststats.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/SanoBld/LastStats@master/docs/screenshots/dashboard.png",
+        "https://cdn.jsdelivr.net/gh/SanoBld/LastStats@master/docs/screenshots/rankings.png",
+        "https://cdn.jsdelivr.net/gh/SanoBld/LastStats@master/docs/screenshots/history.png",
+        "https://cdn.jsdelivr.net/gh/SanoBld/LastStats@master/docs/screenshots/weekly_recap.png",
+        "https://cdn.jsdelivr.net/gh/SanoBld/LastStats@master/docs/screenshots/artist_detail.png"
+      ],
+      "tintColor": "#e91e1e",
+      "category": "other",
+      "versions": [
+        {
+          "version": "5.1.0",
+          "date": "2026-12-24T00:40:25Z",
+          "size": 26877800,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "LatentJam",
+      "bundleIdentifier": "io.github.nikitasud.latentjam.kmp",
+      "developerName": "Nikita-sud",
+      "subtitle": "本地音乐播放器",
+      "localizedDescription": "LatentJam 是开源本地音乐播放器，理解你的曲库风格。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.nikitasud.latentjam.kmp.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Nikita-sud/latentjam@main/docs/media/player.png",
+        "https://cdn.jsdelivr.net/gh/Nikita-sud/latentjam@main/docs/media/for-you.png",
+        "https://cdn.jsdelivr.net/gh/Nikita-sud/latentjam@main/docs/media/lyrics.png",
+        "https://cdn.jsdelivr.net/gh/Nikita-sud/latentjam@main/docs/media/playlists.png"
+      ],
+      "tintColor": "#4a6eb6",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.9.9",
+          "date": "2026-12-20T19:28:09Z",
+          "size": 46349315,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "LBox",
       "bundleIdentifier": "Lolendor.LBox",
       "developerName": "Lolendor",
@@ -4007,6 +4877,73 @@
           "date": "2025-12-08T02:44:20Z",
           "size": 614768,
           "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
+      "name": "LecCheck",
+      "bundleIdentifier": "com.leccheck.app",
+      "developerName": "Emanuel4100",
+      "subtitle": "课程出勤记录",
+      "localizedDescription": "LecCheck 是开源课程/实验出勤记录应用，离线优先。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.leccheck.app.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Emanuel4100/LecCheck2@main/app/test_screenshots/goldens/en_light_today.png",
+        "https://cdn.jsdelivr.net/gh/Emanuel4100/LecCheck2@main/app/test_screenshots/goldens/en_light_week.png",
+        "https://cdn.jsdelivr.net/gh/Emanuel4100/LecCheck2@main/app/test_screenshots/goldens/en_light_stats.png",
+        "https://cdn.jsdelivr.net/gh/Emanuel4100/LecCheck2@main/app/test_screenshots/goldens/he_dark_today.png"
+      ],
+      "tintColor": "#5a6dd3",
+      "category": "other",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2026-12-22T23:02:07Z",
+          "size": 11913646,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "LensLink",
+      "bundleIdentifier": "com.exaltedpixels.LensLinkCamera",
+      "developerName": "MyNamesEMurray",
+      "subtitle": "OBS手机摄像头",
+      "localizedDescription": "LensLink 是开源工具，把 iOS 相机通过 Wi-Fi/USB 接入 OBS Studio。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.exaltedpixels.LensLinkCamera.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/MyNamesEMurray/LensLink@main/assets/screen-fit-transform.png"
+      ],
+      "tintColor": "#6798fb",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.18.0",
+          "date": "2026-11-29T01:58:23Z",
+          "size": 7121643,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "LFssh",
+      "bundleIdentifier": "com.llloooggg.letsflutssh",
+      "developerName": "Llloooggg",
+      "subtitle": "SSH终端文件管理",
+      "localizedDescription": "LFssh 是开源 SSH 终端与 SFTP 文件管理器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.llloooggg.letsflutssh.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Llloooggg/LetsFLUTssh@main/docs/screenshots/LetsFLUTssh_terminal.png",
+        "https://cdn.jsdelivr.net/gh/Llloooggg/LetsFLUTssh@main/docs/screenshots/LetsFLUTssh_files.png"
+      ],
+      "tintColor": "#3d72b2",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "8.5.1",
+          "date": "2026-07-25T04:43:42Z",
+          "size": 26552015,
+          "minOSVersion": "13.0"
         }
       ]
     },
@@ -4108,6 +5045,30 @@
           "date": "2026-12-24T20:08:44Z",
           "size": 31406007,
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Linkwarden",
+      "bundleIdentifier": "app.linkwarden",
+      "developerName": "RipeStore",
+      "subtitle": "自托管书签管理",
+      "localizedDescription": "Linkwarden 是开源自托管书签管理器客户端，收藏标注网页。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/app.linkwarden.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/RipeStore/linkwarden@main/screenshots/screenshot_01.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/linkwarden@main/screenshots/screenshot_02.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/linkwarden@main/screenshots/screenshot_03.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/linkwarden@main/screenshots/screenshot_04.webp"
+      ],
+      "tintColor": "#1b7db9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.16.3",
+          "date": "2026-09-10T04:20:44Z",
+          "size": 18977804,
+          "minOSVersion": "15.1"
         }
       ]
     },
@@ -4421,6 +5382,31 @@
       ]
     },
     {
+      "name": "Maestro Mobile",
+      "bundleIdentifier": "dev.maestromobile.app",
+      "developerName": "netcookies",
+      "subtitle": "AI会话跟随应用",
+      "localizedDescription": "Maestro Mobile 是开源应用，手机上跟随 Pi 会话推进工作。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/dev.maestromobile.app.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/netcookies/pi-maestro-app-party@main/docs/images/screenshots/ios-launched.png",
+        "https://cdn.jsdelivr.net/gh/netcookies/pi-maestro-app-party@main/docs/images/screenshots/ios-sessions.png",
+        "https://cdn.jsdelivr.net/gh/netcookies/pi-maestro-app-party@main/docs/images/screenshots/ios-chat.png",
+        "https://cdn.jsdelivr.net/gh/netcookies/pi-maestro-app-party@main/docs/images/screenshots/ios-execution-drawer.png",
+        "https://cdn.jsdelivr.net/gh/netcookies/pi-maestro-app-party@main/docs/images/screenshots/ios-launch-session.png"
+      ],
+      "tintColor": "#937744",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.20.9",
+          "date": "2026-11-17T16:06:25Z",
+          "size": 9660176,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "MAME4iOS",
       "bundleIdentifier": "com.example.mame4ios",
       "developerName": "yoshisuga",
@@ -4479,6 +5465,31 @@
           "version": "0.8.20",
           "date": "2026-12-23",
           "size": 66187006,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Masterpiece",
+      "bundleIdentifier": "org.masterpiece.player",
+      "developerName": "bonninr",
+      "subtitle": "管风琴采样播放器",
+      "localizedDescription": "Masterpiece 是开源管风琴采样播放器，兼容 Hauptwerk 等音色库。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/org.masterpiece.player.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/bonninr/masterpiece@main/screenshots/Lipiny.jpg",
+        "https://cdn.jsdelivr.net/gh/bonninr/masterpiece@main/screenshots/MelcerChamberMusicHall.jpg",
+        "https://cdn.jsdelivr.net/gh/bonninr/masterpiece@main/screenshots/Azzio.jpg",
+        "https://cdn.jsdelivr.net/gh/bonninr/masterpiece@main/screenshots/CracowStJohnCantius.jpg",
+        "https://cdn.jsdelivr.net/gh/bonninr/masterpiece@main/screenshots/DlugaKoscielna.jpg"
+      ],
+      "tintColor": "#916838",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.11.0",
+          "date": "2026-12-17T00:41:14Z",
+          "size": 11189561,
           "minOSVersion": "15.0"
         }
       ]
@@ -4610,6 +5621,30 @@
       ]
     },
     {
+      "name": "Meowstache",
+      "bundleIdentifier": "io.github.gccammelli.meowstache",
+      "developerName": "gccammelli",
+      "subtitle": "猫砂盆控制应用",
+      "localizedDescription": "Meowstache 是开源 Litter-Robot 4 控制应用，数据留在自己手里。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.gccammelli.meowstache.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/gccammelli/meowstache@main/docs/home.png",
+        "https://cdn.jsdelivr.net/gh/gccammelli/meowstache@main/docs/insights.png",
+        "https://cdn.jsdelivr.net/gh/gccammelli/meowstache@main/docs/history-year.png",
+        "https://cdn.jsdelivr.net/gh/gccammelli/meowstache@main/docs/pet-alerts.png"
+      ],
+      "tintColor": "#4b9cfb",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.2.3",
+          "date": "2026-12-19T11:28:33Z",
+          "size": 15150211,
+          "minOSVersion": "14.1"
+        }
+      ]
+    },
+    {
       "name": "MetricMeasurement",
       "bundleIdentifier": "com.research.metricmeasurement-poc",
       "developerName": "abooodix0",
@@ -4729,6 +5764,77 @@
           "date": "2026-12-24T11:20:16Z",
           "size": 34537557,
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "mLabeler",
+      "bundleIdentifier": "pw.msan.mlabeler",
+      "developerName": "Megageorgio",
+      "subtitle": "歌声标注编辑器",
+      "localizedDescription": "mLabeler 是开源歌声标注编辑器，编辑音素音符音高。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/pw.msan.mlabeler.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Megageorgio/mlabeler@main/docs/screenshot.png"
+      ],
+      "tintColor": "#57c52d",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.1.3",
+          "date": "2026-11-03T03:41:47Z",
+          "size": 23671141,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Modu",
+      "bundleIdentifier": "com.modu.reader",
+      "developerName": "sobranie2406",
+      "subtitle": "电子书PDF阅读器",
+      "localizedDescription": "Modu 是开源跨平台电子书与 PDF 阅读器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.modu.reader.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/sobranie2406/modureader@main/docs/images/showcase/v1.3.0/reading-en.webp",
+        "https://cdn.jsdelivr.net/gh/sobranie2406/modureader@main/docs/images/showcase/v1.3.0/ocr-en.webp",
+        "https://cdn.jsdelivr.net/gh/sobranie2406/modureader@main/docs/images/showcase/v1.3.0/parallel-en.webp",
+        "https://cdn.jsdelivr.net/gh/sobranie2406/modureader@main/docs/images/showcase/v1.3.0/pdf-themes-en.webp",
+        "https://cdn.jsdelivr.net/gh/sobranie2406/modureader@main/docs/images/showcase/v1.3.0/unified-query-en.webp"
+      ],
+      "tintColor": "#32a393",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.3.17",
+          "date": "2026-12-23T14:34:50Z",
+          "size": 59583798,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Monolith",
+      "bundleIdentifier": "dev.naveed-gung.monolith",
+      "developerName": "naveed-gung",
+      "subtitle": "离线音乐播放器",
+      "localizedDescription": "Monolith 是开源离线优先本地音乐播放器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/dev.naveed-gung.monolith.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/naveed-gung/Monolith@main/docs/screenshots/library.png",
+        "https://cdn.jsdelivr.net/gh/naveed-gung/Monolith@main/docs/screenshots/songs.png",
+        "https://cdn.jsdelivr.net/gh/naveed-gung/Monolith@main/docs/screenshots/player.png",
+        "https://cdn.jsdelivr.net/gh/naveed-gung/Monolith@main/docs/screenshots/downloads.png",
+        "https://cdn.jsdelivr.net/gh/naveed-gung/Monolith@main/docs/screenshots/search.png"
+      ],
+      "tintColor": "#e04454",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.5.3",
+          "date": "2026-11-22T14:12:59Z",
+          "size": 11258609,
+          "minOSVersion": "16.4"
         }
       ]
     },
@@ -4950,6 +6056,56 @@
       ]
     },
     {
+      "name": "Namma Wallet",
+      "bundleIdentifier": "com.nammaflutter.nammawallet",
+      "developerName": "Namma-Flutter",
+      "subtitle": "开源钱包应用",
+      "localizedDescription": "Namma Wallet 是开源 Flutter 钱包管理应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.nammaflutter.nammawallet.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Namma-Flutter/namma_wallet@main/assets/screenshots/home.png",
+        "https://cdn.jsdelivr.net/gh/Namma-Flutter/namma_wallet@main/assets/screenshots/all_tickets.png",
+        "https://cdn.jsdelivr.net/gh/Namma-Flutter/namma_wallet@main/assets/screenshots/ticket_view.png",
+        "https://cdn.jsdelivr.net/gh/Namma-Flutter/namma_wallet@main/assets/screenshots/import.png",
+        "https://cdn.jsdelivr.net/gh/Namma-Flutter/namma_wallet@main/assets/screenshots/calendar.png"
+      ],
+      "tintColor": "#4ca8ba",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.0.8",
+          "date": "2026-10-06T13:22:45Z",
+          "size": 51744517,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
+      "name": "Naviamp",
+      "bundleIdentifier": "app.naviamp.ios",
+      "developerName": "goosepod",
+      "subtitle": "多端音乐播放器",
+      "localizedDescription": "Naviamp 是开源多端音乐播放应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/app.naviamp.ios.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/goosepod/naviamp@main/readme-assets/screenshots/compact-now-playing.png",
+        "https://cdn.jsdelivr.net/gh/goosepod/naviamp@main/readme-assets/screenshots/mobile-queue.png",
+        "https://cdn.jsdelivr.net/gh/goosepod/naviamp@main/readme-assets/screenshots/playlists.png",
+        "https://cdn.jsdelivr.net/gh/goosepod/naviamp@main/readme-assets/screenshots/library-artists.png",
+        "https://cdn.jsdelivr.net/gh/goosepod/naviamp@main/readme-assets/screenshots/search.png"
+      ],
+      "tintColor": "#037ecf",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.13.4",
+          "date": "2026-12-15T21:36:49Z",
+          "size": 24062684,
+          "minOSVersion": "17.2"
+        }
+      ]
+    },
+    {
       "name": "Navic",
       "bundleIdentifier": "paige.Navic",
       "developerName": "ssalggnikool",
@@ -5012,6 +6168,31 @@
       ]
     },
     {
+      "name": "Nightfall Sleep",
+      "bundleIdentifier": "com.zanwingmak.nightfalltv",
+      "developerName": "ZanwingMak",
+      "subtitle": "助眠白噪音应用",
+      "localizedDescription": "Nightfall Sleep 是开源助眠应用，白噪音与自然声音。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/placeholder.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/ZanwingMak/NightfallTV@main/docs/screens/library.png",
+        "https://cdn.jsdelivr.net/gh/ZanwingMak/NightfallTV@main/docs/screens/aurora.png",
+        "https://cdn.jsdelivr.net/gh/ZanwingMak/NightfallTV@main/docs/screens/dunes.png",
+        "https://cdn.jsdelivr.net/gh/ZanwingMak/NightfallTV@main/docs/screens/sound-controls.png",
+        "https://cdn.jsdelivr.net/gh/ZanwingMak/NightfallTV@main/docs/screens/new-soundscapes.png"
+      ],
+      "tintColor": "#6156e2",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-10-16T17:29:20Z",
+          "size": 194906803,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "NinebotMirror",
       "bundleIdentifier": "com.zyfzsi.ninebotmirror",
       "developerName": "caihm98",
@@ -5063,6 +6244,68 @@
           "date": "2026-12-21",
           "size": 28645526,
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "NOOP",
+      "bundleIdentifier": "com.noopapp.noop",
+      "developerName": "ryanbr",
+      "subtitle": "WHOOP离线伴侣",
+      "localizedDescription": "NOOP 是开源 WHOOP 手环离线伴侣应用，数据本地保存。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.noopapp.noop.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/ryanbr/noop@main/docs/assets/shot-ios-today.png",
+        "https://cdn.jsdelivr.net/gh/ryanbr/noop@main/docs/assets/shot-android-today.png",
+        "https://cdn.jsdelivr.net/gh/ryanbr/noop@main/docs/assets/shot-android-trend.png"
+      ],
+      "tintColor": "#05d18c",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "12.1.0",
+          "date": "2026-10-25T18:24:37Z",
+          "size": 21938257,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "nori",
+      "bundleIdentifier": "dev.nori.music",
+      "developerName": "norifm",
+      "subtitle": "音乐播放器",
+      "localizedDescription": "nori 是开源音乐播放器，播本地文件或 Navidrome/Subsonic 服务器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/dev.nori.music.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/norifm/nori@master/docs/screenshots/rainbow-goblins-album-page.png"
+      ],
+      "tintColor": "#0284c7",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.3.7",
+          "date": "2026-12-20T23:46:10Z",
+          "size": 9861720,
+          "minOSVersion": "12.2"
+        }
+      ]
+    },
+    {
+      "name": "Notes:",
+      "bundleIdentifier": "app.notes.Notes",
+      "developerName": "trail-b1az3r",
+      "subtitle": "带Git同步的笔记",
+      "localizedDescription": "Notes: 是开源笔记应用，Apple Notes 风格界面加 GitHub 版本同步。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/placeholder.png",
+      "tintColor": "#6156e2",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-10-14T23:11:16Z",
+          "size": 572960,
+          "minOSVersion": "26.0"
         }
       ]
     },
@@ -5145,6 +6388,27 @@
       ]
     },
     {
+      "name": "Offdesk",
+      "bundleIdentifier": "dev.offdesk.ios",
+      "developerName": "zalify",
+      "subtitle": "自托管AI团队",
+      "localizedDescription": "Offdesk 是开源自托管工具，在自己电脑上运行 AI 智能体团队。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/dev.offdesk.ios.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/zalify/offdesk@main/site/public/_site/shots/results-en.webp"
+      ],
+      "tintColor": "#3b82f6",
+      "category": "other",
+      "versions": [
+        {
+          "version": "2026.1224.0",
+          "date": "2026-12-24T10:27:04Z",
+          "size": 11064277,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "OldOS",
       "bundleIdentifier": "com.zurac.OldOS",
       "developerName": "zzanehip",
@@ -5165,6 +6429,31 @@
           "version": "1.0",
           "date": "2021-11-23T19:01:37Z",
           "size": 88173533
+        }
+      ]
+    },
+    {
+      "name": "Omni for pyLoad",
+      "bundleIdentifier": "com.downloader.omniForPyload",
+      "developerName": "Sab44",
+      "subtitle": "pyLoad下载管理",
+      "localizedDescription": "Omni 是开源应用，管理自有 pyLoad 下载实例。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.downloader.omniForPyload.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Sab44/omni-for-pyload@main/assets/screenshots/overview_light.png",
+        "https://cdn.jsdelivr.net/gh/Sab44/omni-for-pyload@main/assets/screenshots/downloads_light.png",
+        "https://cdn.jsdelivr.net/gh/Sab44/omni-for-pyload@main/assets/screenshots/add_links_light.png",
+        "https://cdn.jsdelivr.net/gh/Sab44/omni-for-pyload@main/assets/screenshots/overview_dark.png",
+        "https://cdn.jsdelivr.net/gh/Sab44/omni-for-pyload@main/assets/screenshots/downloads_dark.png"
+      ],
+      "tintColor": "#3385b5",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-10-19T13:15:24Z",
+          "size": 7922327,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -5281,6 +6570,28 @@
           "version": "1.1.0",
           "date": "2026-12-13T16:22:29Z",
           "size": 12223656,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "OpenAgentd",
+      "bundleIdentifier": "com.openagentd.mobile",
+      "developerName": "lthoangg",
+      "subtitle": "本地编程智能体",
+      "localizedDescription": "OpenAgentd 是开源本地编程智能体应用，可查看每步工具调用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.openagentd.mobile.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/lthoangg/OpenAgentd@main/documents/assets/readme/plan-light.webp",
+        "https://cdn.jsdelivr.net/gh/lthoangg/OpenAgentd@main/documents/assets/readme/subagents-light.webp"
+      ],
+      "tintColor": "#5ba9e4",
+      "category": "other",
+      "versions": [
+        {
+          "version": "3.48.0",
+          "date": "2026-11-06T04:26:31Z",
+          "size": 6111803,
           "minOSVersion": "15.0"
         }
       ]
@@ -5479,6 +6790,30 @@
       ]
     },
     {
+      "name": "Orfeo",
+      "bundleIdentifier": "com.knightabdo.knightmusic",
+      "developerName": "KNIGHTABDO",
+      "subtitle": "Navidrome音乐客户端",
+      "localizedDescription": "Orfeo 是开源原生音乐应用，Navidrome 客户端加串流。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.knightabdo.knightmusic.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/KNIGHTABDO/orfeo@main/docs/screenshots/ipad-home.jpg",
+        "https://cdn.jsdelivr.net/gh/KNIGHTABDO/orfeo@main/docs/screenshots/ipad-album.jpg",
+        "https://cdn.jsdelivr.net/gh/KNIGHTABDO/orfeo@main/docs/screenshots/ipad-player.jpg",
+        "https://cdn.jsdelivr.net/gh/KNIGHTABDO/orfeo@main/docs/screenshots/ipad-queue.jpg"
+      ],
+      "tintColor": "#d81f45",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-23T16:32:40Z",
+          "size": 158353918,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "osu!",
       "bundleIdentifier": "sh.ppy.osulazer",
       "developerName": "ppy Pty Ltd",
@@ -5515,6 +6850,70 @@
           "date": "2026-09-22",
           "size": 10342358,
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "OwLens",
+      "bundleIdentifier": "com.owlens.app",
+      "developerName": "jeetdoesthings",
+      "subtitle": "RAW电影相机",
+      "localizedDescription": "OwLens 是开源原生电影相机，拍摄 Bayer RAW 照片。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.owlens.app.png",
+      "tintColor": "#6058e8",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2026-12-24T05:51:14Z",
+          "size": 1274624,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Ozen",
+      "bundleIdentifier": "com.arbelonson.ozen.Ozen",
+      "developerName": "arbelonson-source",
+      "subtitle": "实时字幕应用",
+      "localizedDescription": "Ozen 是开源免费实时字幕应用，服务听障人群。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.arbelonson.ozen.Ozen.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/arbelonson-source/ozen@master/docs/gallery/captions.png",
+        "https://cdn.jsdelivr.net/gh/arbelonson-source/ozen@master/docs/gallery/captions-light.png",
+        "https://cdn.jsdelivr.net/gh/arbelonson-source/ozen@master/docs/gallery/settings.png",
+        "https://cdn.jsdelivr.net/gh/arbelonson-source/ozen@master/docs/gallery/history.png"
+      ],
+      "tintColor": "#2a7b8c",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.129",
+          "date": "2026-12-03T01:59:40Z",
+          "size": 19932098,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Paper Comic",
+      "bundleIdentifier": "de.wiredframe.comicreader",
+      "developerName": "Wiredframe",
+      "subtitle": "漫画阅读器",
+      "localizedDescription": "Paper Comic 是开源专注阅读的 iOS 漫画阅读器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/de.wiredframe.comicreader.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Wiredframe/paper-comic-reader@main/docs/screenshot.jpg",
+        "https://cdn.jsdelivr.net/gh/Wiredframe/paper-comic-reader@main/docs/screenshot-paper.jpg"
+      ],
+      "tintColor": "#d6bb00",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4.6",
+          "date": "2026-12-04T18:34:48Z",
+          "size": 6646519,
+          "minOSVersion": "26.0"
         }
       ]
     },
@@ -5617,6 +7016,29 @@
       ]
     },
     {
+      "name": "Phoebe",
+      "bundleIdentifier": "com.joetr.phoebe",
+      "developerName": "j-roskopf",
+      "subtitle": "Plex/Jellyfin音乐播放器",
+      "localizedDescription": "Phoebe 是开源音乐播放器，连接 Plex/Jellyfin/Emby。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.joetr.phoebe.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/j-roskopf/Phoebe@main/composeApp/src/screenshotTest/roborazzi/android-phone-home-expanded-dark.png",
+        "https://cdn.jsdelivr.net/gh/j-roskopf/Phoebe@main/composeApp/src/screenshotTest/roborazzi/android-phone-search-light.png",
+        "https://cdn.jsdelivr.net/gh/j-roskopf/Phoebe@main/composeApp/src/screenshotTest/roborazzi/android-phone-player-dark.png"
+      ],
+      "tintColor": "#6d60d3",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2026.1225.0308",
+          "date": "2026-12-25T03:25:56Z",
+          "size": 36119402,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Phonebox for iOS",
       "bundleIdentifier": "net.oxog.phonebox.ios",
       "developerName": "boyjeffrey95698-lgtm",
@@ -5671,6 +7093,42 @@
           "date": "2026-11-22",
           "size": 31853757,
           "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "PicGuard Pro",
+      "bundleIdentifier": "com.kjxbyz.picguard.pro",
+      "developerName": "picguard",
+      "subtitle": "照片签名保护工具",
+      "localizedDescription": "PicGuard 是开源照片签名保护工具。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.kjxbyz.picguard.pro.png",
+      "tintColor": "#2d83c0",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "6.0.1.503",
+          "date": "2026-12-19T05:55:16Z",
+          "size": 33655254,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "PicStrip",
+      "bundleIdentifier": "com.northcutt.PicStrip",
+      "developerName": "northcutted",
+      "subtitle": "照片EXIF清除工具",
+      "localizedDescription": "PicStrip 是开源工具，查看并清除照片 EXIF 隐私信息。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.northcutt.PicStrip.png",
+      "tintColor": "#25a772",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "date": "2026-10-07T00:57:07Z",
+          "size": 11119468,
+          "minOSVersion": "26.0"
         }
       ]
     },
@@ -6085,6 +7543,24 @@
       ]
     },
     {
+      "name": "Pomly",
+      "bundleIdentifier": "com.purvt.pomly",
+      "developerName": "tapariapurv",
+      "subtitle": "番茄专注计时器",
+      "localizedDescription": "Pomly 是开源免费番茄钟专注计时应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.purvt.pomly.png",
+      "tintColor": "#df975c",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-10-16T13:20:25Z",
+          "size": 6507259,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "PortQuarry",
       "bundleIdentifier": "dev.portquarry.ios",
       "developerName": "atomsprout",
@@ -6377,6 +7853,30 @@
       ]
     },
     {
+      "name": "ramus",
+      "bundleIdentifier": "com.ramus.app",
+      "developerName": "1337raspberry",
+      "subtitle": "Plex音乐客户端",
+      "localizedDescription": "ramus 是开源 Plex 音乐客户端，按流派层级浏览。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.ramus.app.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/1337raspberry/ramus@main/docs/screenshots/mobile-library.webp",
+        "https://cdn.jsdelivr.net/gh/1337raspberry/ramus@main/docs/screenshots/mobile-np.webp",
+        "https://cdn.jsdelivr.net/gh/1337raspberry/ramus@main/docs/screenshots/artist.webp",
+        "https://cdn.jsdelivr.net/gh/1337raspberry/ramus@main/docs/screenshots/mobile-np-lyrics.webp"
+      ],
+      "tintColor": "#f3686d",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-10-08T20:48:16Z",
+          "size": 21245702,
+          "minOSVersion": "17.5"
+        }
+      ]
+    },
+    {
       "name": "Readahead",
       "bundleIdentifier": "dev.readahead.app",
       "developerName": "TimurCravtov",
@@ -6553,6 +8053,31 @@
       ]
     },
     {
+      "name": "Reverse Panels",
+      "bundleIdentifier": "com.comicreader.app",
+      "developerName": "josh-eg112",
+      "subtitle": "漫画阅读器",
+      "localizedDescription": "Reverse Panels 是开源原生 iPhone/iPad 漫画阅读器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.comicreader.app.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/josh-eg112/reverse-panels@main/docs/screenshots/1.jpg",
+        "https://cdn.jsdelivr.net/gh/josh-eg112/reverse-panels@main/docs/screenshots/2.jpg",
+        "https://cdn.jsdelivr.net/gh/josh-eg112/reverse-panels@main/docs/screenshots/3.jpg",
+        "https://cdn.jsdelivr.net/gh/josh-eg112/reverse-panels@main/docs/screenshots/4.jpg",
+        "https://cdn.jsdelivr.net/gh/josh-eg112/reverse-panels@main/docs/screenshots/5.jpg"
+      ],
+      "tintColor": "#3b82f6",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-10-08T14:28:13Z",
+          "size": 8711637,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "RewindBox",
       "bundleIdentifier": "com.neogamelab.neostation",
       "developerName": "TarbleFR",
@@ -6641,6 +8166,28 @@
           "date": "2026-12-08T15:01:47Z",
           "size": 1544522042,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Riffhouse",
+      "bundleIdentifier": "com.riffhouse.Riffhouse",
+      "developerName": "Skeeter2600",
+      "subtitle": "音乐串流客户端",
+      "localizedDescription": "Riffhouse 是开源轻量跨平台音乐串流客户端。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.riffhouse.Riffhouse.png",
+      "screenshotURLs": [
+        "https://github.com/user-attachments/assets/218cccad-3a7b-49c4-ba74-fa7db068593e",
+        "https://github.com/user-attachments/assets/b98e078c-ae70-4064-8e35-34978036d64e"
+      ],
+      "tintColor": "#3b82f6",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-10-13T03:08:20Z",
+          "size": 10423101,
+          "minOSVersion": "13.0"
         }
       ]
     },
@@ -6749,6 +8296,27 @@
       ]
     },
     {
+      "name": "Rust DICOM Station",
+      "bundleIdentifier": "io.github.alexprotom.rust-dicom-station",
+      "developerName": "alexprotom",
+      "subtitle": "医学影像查看器",
+      "localizedDescription": "Rust DICOM Station 是开源医学影像 DICOM 查看工具。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.alexprotom.rust-dicom-station.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/alexprotom/rust-dicom-station@main/docs/screenshot_overview.png"
+      ],
+      "tintColor": "#0284c7",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.12.20",
+          "date": "2026-12-23T08:30:40Z",
+          "size": 32553900,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "RyukSign",
       "bundleIdentifier": "ryuk2.anoxclan.com",
       "developerName": "faroukbmiled",
@@ -6848,6 +8416,51 @@
       ]
     },
     {
+      "name": "Screen Remote",
+      "bundleIdentifier": "com.mobile.scrcpy-ios",
+      "developerName": "wsvn53",
+      "subtitle": "安卓远程控制",
+      "localizedDescription": "Screen Remote 是开源 scrcpy 移动移植，远程控制安卓设备。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.mobile.scrcpy-ios.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/wsvn53/scrcpy-mobile@main/screenshots/screenshots.png"
+      ],
+      "tintColor": "#0284c7",
+      "category": "other",
+      "versions": [
+        {
+          "version": "4.6.0",
+          "date": "2026-09-08T17:26:25Z",
+          "size": 30037601,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Scripta",
+      "bundleIdentifier": "io.github.scripta",
+      "developerName": "rizzonicola",
+      "subtitle": "本地Markdown笔记",
+      "localizedDescription": "Scripta 是开源本地优先 Markdown 笔记应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.scripta.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/rizzonicola/Scripta@main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+        "https://cdn.jsdelivr.net/gh/rizzonicola/Scripta@main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+        "https://cdn.jsdelivr.net/gh/rizzonicola/Scripta@main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
+        "https://cdn.jsdelivr.net/gh/rizzonicola/Scripta@main/fastlane/metadata/android/en-US/images/phoneScreenshots/6.png"
+      ],
+      "tintColor": "#28998e",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.3.3",
+          "date": "2026-12-12T11:35:36Z",
+          "size": 16971498,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "ScummVM",
       "bundleIdentifier": "org.scummvm.scummvm",
       "developerName": "ScummVM Team",
@@ -6866,6 +8479,74 @@
           "version": "2.6.0",
           "date": "2022-07-25",
           "size": 92033520
+        }
+      ]
+    },
+    {
+      "name": "Scyphomote",
+      "bundleIdentifier": "com.scyphomote.scyphomote",
+      "developerName": "eiffelbeef",
+      "subtitle": "Jellyfin遥控器",
+      "localizedDescription": "Scyphomote 是开源 Jellyfin 远程控制应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.scyphomote.scyphomote.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/eiffelbeef/scyphomote@main/screenshots/movie_dark.png",
+        "https://cdn.jsdelivr.net/gh/eiffelbeef/scyphomote@main/screenshots/music_light.png",
+        "https://cdn.jsdelivr.net/gh/eiffelbeef/scyphomote@main/screenshots/sessions_dark.png",
+        "https://cdn.jsdelivr.net/gh/eiffelbeef/scyphomote@main/screenshots/remote_dark.png",
+        "https://cdn.jsdelivr.net/gh/eiffelbeef/scyphomote@main/screenshots/library_dark.png"
+      ],
+      "tintColor": "#6a71c5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.21.1",
+          "date": "2026-11-01T23:58:49Z",
+          "size": 9234375,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Seanime",
+      "bundleIdentifier": "app.seanime.tenji",
+      "developerName": "5rahim",
+      "subtitle": "Seanime媒体服务器客户端",
+      "localizedDescription": "Seanime Tenji 是开源客户端，连接自有 Seanime 服务器看番，支持离线。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/app.seanime.tenji.png",
+      "tintColor": "#6c5dd0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-10-31T18:58:14Z",
+          "size": 33505178,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Seekarr",
+      "bundleIdentifier": "com.matthw.1.seekarr",
+      "developerName": "matthw-labs",
+      "subtitle": "媒体栈管理应用",
+      "localizedDescription": "Seekarr 是开源应用，管理自托管媒体服务栈。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.matthw.1.seekarr.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/matthw-labs/seekarr@main/screenshots/services.png",
+        "https://cdn.jsdelivr.net/gh/matthw-labs/seekarr@main/screenshots/services_dark.png",
+        "https://cdn.jsdelivr.net/gh/matthw-labs/seekarr@main/screenshots/services_list.png",
+        "https://cdn.jsdelivr.net/gh/matthw-labs/seekarr@main/screenshots/seerr.png",
+        "https://cdn.jsdelivr.net/gh/matthw-labs/seekarr@main/screenshots/sonarr.png"
+      ],
+      "tintColor": "#1677cb",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.0",
+          "date": "2026-06-20T12:39:55Z",
+          "size": 17118681,
+          "minOSVersion": "13.0"
         }
       ]
     },
@@ -6931,6 +8612,31 @@
           "date": "2026-12-01T22:46:08Z",
           "size": 1529091,
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Shefu",
+      "bundleIdentifier": "fr.orvidia.shefu",
+      "developerName": "lenios",
+      "subtitle": "离线菜谱管理",
+      "localizedDescription": "Shefu 是开源离线菜谱管理应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/fr.orvidia.shefu.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/lenios/shefu@main/fastlane/metadata/android/en-US/images/phoneScreenshots/1-search.png",
+        "https://cdn.jsdelivr.net/gh/lenios/shefu@main/fastlane/metadata/android/en-US/images/phoneScreenshots/2-add_recipe.png",
+        "https://cdn.jsdelivr.net/gh/lenios/shefu@main/fastlane/metadata/android/en-US/images/phoneScreenshots/3-edit_recipe_step.png",
+        "https://cdn.jsdelivr.net/gh/lenios/shefu@main/fastlane/metadata/android/en-US/images/phoneScreenshots/4-display_recipe.png",
+        "https://cdn.jsdelivr.net/gh/lenios/shefu@main/fastlane/metadata/android/en-US/images/phoneScreenshots/5-shopping_list.png"
+      ],
+      "tintColor": "#45b2e8",
+      "category": "other",
+      "versions": [
+        {
+          "version": "4.6.2",
+          "date": "2026-12-02T20:29:41Z",
+          "size": 16161352,
+          "minOSVersion": "15.6"
         }
       ]
     },
@@ -7101,6 +8807,23 @@
       ]
     },
     {
+      "name": "Skein",
+      "bundleIdentifier": "com.ripestore.skein",
+      "developerName": "SwiftyLab",
+      "subtitle": "BT下载客户端",
+      "localizedDescription": "Skein 是开源 SwiftUI BitTorrent 下载客户端。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/placeholder.png",
+      "tintColor": "#6156e2",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-11-19T20:32:28Z",
+          "size": 25085640
+        }
+      ]
+    },
+    {
       "name": "Skerry",
       "bundleIdentifier": "io.awe0.skerry",
       "developerName": "awe0io",
@@ -7150,6 +8873,29 @@
           "date": "2026-12-23T01:51:36Z",
           "size": 18236434,
           "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Sonar",
+      "bundleIdentifier": "cn.bobochang.sonar",
+      "developerName": "can4hou6joeng4",
+      "subtitle": "原生音乐播放器",
+      "localizedDescription": "Sonar 是开源原生音乐播放器，支持 iOS/macOS/Android。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/cn.bobochang.sonar.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/can4hou6joeng4/Sonar@main/assets/previews/ios-main.png",
+        "https://cdn.jsdelivr.net/gh/can4hou6joeng4/Sonar@main/assets/previews/ios-details.png",
+        "https://cdn.jsdelivr.net/gh/can4hou6joeng4/Sonar@main/assets/previews/macos.png"
+      ],
+      "tintColor": "#c96e60",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-22T01:44:56Z",
+          "size": 4342147,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -7259,6 +9005,27 @@
           "date": "2026-08-04T15:56:48Z",
           "size": 3603023,
           "minOSVersion": "26.1"
+        }
+      ]
+    },
+    {
+      "name": "Spor",
+      "bundleIdentifier": "com.spor.mobile",
+      "developerName": "gwj0323",
+      "subtitle": "丹麦公共交通应用",
+      "localizedDescription": "Spor 是开源丹麦公共交通出行应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.spor.mobile.png",
+      "screenshotURLs": [
+        "https://github.com/user-attachments/assets/fbef798e-a80f-4849-870d-b24aa5450f40"
+      ],
+      "tintColor": "#3e74ac",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-12-14T16:44:57Z",
+          "size": 10062514,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -7410,6 +9177,24 @@
       ]
     },
     {
+      "name": "StikPair",
+      "bundleIdentifier": "com.stik.StikPair",
+      "developerName": "StikDebug",
+      "subtitle": "配对文件生成工具",
+      "localizedDescription": "StikPair 是开源 SwiftUI 工具，在设备上生成配对文件。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.stik.StikPair.png",
+      "tintColor": "#31a5fa",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-08-25T22:16:01Z",
+          "size": 7735750,
+          "minOSVersion": "27.0"
+        }
+      ]
+    },
+    {
       "name": "Streamyfin",
       "bundleIdentifier": "com.fredrikburmester.streamyfin",
       "developerName": "streamyfin",
@@ -7445,6 +9230,48 @@
       ]
     },
     {
+      "name": "Surge XT",
+      "bundleIdentifier": "org.vicwomg.surge-xt",
+      "developerName": "vicwomg",
+      "subtitle": "开源合成器",
+      "localizedDescription": "Surge XT 是开源合成器 iOS 移植。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/org.vicwomg.surge-xt.png",
+      "tintColor": "#f78b00",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-11-18T23:27:28Z",
+          "size": 352285501,
+          "minOSVersion": "10.15"
+        }
+      ]
+    },
+    {
+      "name": "Suwatte",
+      "bundleIdentifier": "com.ceres.suwatte",
+      "developerName": "RipeStore",
+      "subtitle": "多源漫画阅读器",
+      "localizedDescription": "Suwatte 是开源一体化漫画阅读器，支持多个内容源。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.ceres.suwatte.png",
+      "screenshotURLs": [
+        "https://user-images.githubusercontent.com/50926838/161845631-86bcbc13-7f70-481c-b9d4-50aad1fb5081.jpeg",
+        "https://user-images.githubusercontent.com/50926838/161845638-13e25bda-0c0f-42b7-aa8c-1cecb6cde1cc.jpeg",
+        "https://user-images.githubusercontent.com/50926838/161845648-421fa1da-d44e-414e-9bed-9584d6972649.jpeg",
+        "https://user-images.githubusercontent.com/50926838/161845652-f4f6dda4-cd7f-4c18-90cf-5110e01ac965.jpeg"
+      ],
+      "tintColor": "#7365c8",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "6.0.1",
+          "date": "2026-08-18T03:34:08Z",
+          "size": 16394180,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Swift C001APK",
       "bundleIdentifier": "app.asxw.s001.ios",
       "developerName": "AsrielXuwu",
@@ -7467,6 +9294,29 @@
           "date": "2026-12-22T02:08:57Z",
           "size": 11329022,
           "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "SwiftyBox",
+      "bundleIdentifier": "me.cranci.SwiftyBox",
+      "developerName": "cranci1",
+      "subtitle": "catbox上传客户端",
+      "localizedDescription": "SwiftyBox 是开源 catbox.moe 文件上传客户端。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/me.cranci.SwiftyBox.png",
+      "screenshotURLs": [
+        "https://www.cranci.me/screenshots/screen1.png",
+        "https://www.cranci.me/screenshots/screen2.png",
+        "https://www.cranci.me/screenshots/screen3.png"
+      ],
+      "tintColor": "#bd8762",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-03-09T14:33:35Z",
+          "size": 1123839,
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -7508,6 +9358,30 @@
           "date": "2026-12-13T01:25:46Z",
           "size": 65666672,
           "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Syncara",
+      "bundleIdentifier": "app.syncara",
+      "developerName": "khaled-0",
+      "subtitle": "歌单同步应用",
+      "localizedDescription": "Syncara 是开源歌单同步应用，离线也能带走歌单。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/app.syncara.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/khaled-0/Syncara@main/docs/screenshots/android_1.png",
+        "https://cdn.jsdelivr.net/gh/khaled-0/Syncara@main/docs/screenshots/android_2.png",
+        "https://cdn.jsdelivr.net/gh/khaled-0/Syncara@main/docs/screenshots/android_3.png",
+        "https://cdn.jsdelivr.net/gh/khaled-0/Syncara@main/docs/screenshots/android_4.png"
+      ],
+      "tintColor": "#c6494a",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.9",
+          "date": "2025-12-31T06:15:21Z",
+          "size": 17724700,
+          "minOSVersion": "13.0"
         }
       ]
     },
@@ -7686,6 +9560,24 @@
       ]
     },
     {
+      "name": "Tethercam",
+      "bundleIdentifier": "org.tethercam.app",
+      "developerName": "duhbinci",
+      "subtitle": "手机当电脑摄像头",
+      "localizedDescription": "Tethercam 是开源工具，USB 连接把 iPhone 当 Windows 高清摄像头。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/org.tethercam.app.png",
+      "tintColor": "#26a25f",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "0.1.19",
+          "date": "2026-11-22T10:51:16Z",
+          "size": 304747,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Thermometer",
       "bundleIdentifier": "com.growpixel.blackbox.store.Thermometer",
       "developerName": "Ryan McLeod",
@@ -7778,6 +9670,24 @@
           "date": "2026-10-10T06:07:37Z",
           "size": 9347637,
           "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Torrent Control",
+      "bundleIdentifier": "com.rebelancap.TorrentControl",
+      "developerName": "rebelancap",
+      "subtitle": "种子链接转发扩展",
+      "localizedDescription": "Torrent Control 是开源 Safari 扩展，把种子/磁力链接发到自有下载服务器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.rebelancap.TorrentControl.png",
+      "tintColor": "#6058e8",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-06-20T06:26:01Z",
+          "size": 565900,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -8019,6 +9929,24 @@
       ]
     },
     {
+      "name": "Velunivo",
+      "bundleIdentifier": "app.velunivo.mobile",
+      "developerName": "Xarber",
+      "subtitle": "电动车导航应用",
+      "localizedDescription": "Velunivo 是开源电动滑板车/电动车导航与速度应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/app.velunivo.mobile.png",
+      "tintColor": "#088572",
+      "category": "other",
+      "versions": [
+        {
+          "version": "2.8.8",
+          "date": "2026-11-08T14:23:39Z",
+          "size": 39357035,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Venera Prime",
       "bundleIdentifier": "com.github.wgh136.venera.prime",
       "developerName": "venera-app",
@@ -8110,6 +10038,66 @@
           "date": "2026-12-23",
           "size": 18092871,
           "minOSVersion": "27.0"
+        }
+      ]
+    },
+    {
+      "name": "Violetta",
+      "bundleIdentifier": "com.project-violet.violetta",
+      "developerName": "Cat-Ling",
+      "subtitle": "Violet漫画服务器客户端",
+      "localizedDescription": "Violetta 是开源 iOS 客户端，连接自有 Violet 漫画服务器阅读。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.project-violet.violetta.png",
+      "tintColor": "#9c42d0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2026-09-11T13:11:53Z",
+          "size": 19924124,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "VNDS",
+      "bundleIdentifier": "me.octonezd.vnds",
+      "developerName": "OctoNezd",
+      "subtitle": "视觉小说播放器",
+      "localizedDescription": "VNDS 是开源 iOS 视觉小说播放器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/me.octonezd.vnds.png",
+      "tintColor": "#fc9608",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.2.1",
+          "date": "2026-07-18T21:02:28Z",
+          "size": 6869294,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "Voxline",
+      "bundleIdentifier": "dev.voxline.ios",
+      "developerName": "yamakze",
+      "subtitle": "字幕转录翻译工具",
+      "localizedDescription": "Voxline 是开源字幕转录、翻译与校对工具。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/dev.voxline.ios.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/yamakze/Voxline@master/docs/screenshots/screenshot-tasks.png",
+        "https://cdn.jsdelivr.net/gh/yamakze/Voxline@master/docs/screenshots/screenshot-config.png",
+        "https://cdn.jsdelivr.net/gh/yamakze/Voxline@master/docs/screenshots/screenshot-proofreading.png",
+        "https://cdn.jsdelivr.net/gh/yamakze/Voxline@master/docs/screenshots/screenshot-burnin.png"
+      ],
+      "tintColor": "#4bb6f9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "date": "2026-12-24T08:21:15Z",
+          "size": 8193662,
+          "minOSVersion": "18.0"
         }
       ]
     },
@@ -8483,6 +10471,31 @@
           "date": "2026-10-31T19:49:13Z",
           "size": 39795855,
           "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Yet Another LuCI App",
+      "bundleIdentifier": "com.nightcode.luci",
+      "developerName": "nightcodex7",
+      "subtitle": "OpenWrt管理应用",
+      "localizedDescription": "Yet Another LuCI App 是开源 OpenWrt LuCI 管理应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.nightcode.luci.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/nightcodex7/yala@main/assets/screenshots/01_openwrt-router-dashboard-light-mode.jpeg",
+        "https://cdn.jsdelivr.net/gh/nightcodex7/yala@main/assets/screenshots/02_openwrt-router-dashboard-dark-mode.jpeg",
+        "https://cdn.jsdelivr.net/gh/nightcodex7/yala@main/assets/screenshots/03_openwrt-connected-clients-device-control.jpeg",
+        "https://cdn.jsdelivr.net/gh/nightcodex7/yala@main/assets/screenshots/04_openwrt-live-bandwidth-monitor-traffic.jpeg",
+        "https://cdn.jsdelivr.net/gh/nightcodex7/yala@main/assets/screenshots/05_openwrt-wifi-wireless-ssid-management.jpeg"
+      ],
+      "tintColor": "#3b82f6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.11.6",
+          "date": "2026-12-11T11:16:09Z",
+          "size": 15732510,
+          "minOSVersion": "15.0"
         }
       ]
     },

@@ -41,7 +41,7 @@
   .search{
     flex:1; min-width:0; border:0; outline:0; border-radius:11px;
     background:var(--chip); color:var(--text);
-    padding:10px 12px; font-size:16px;
+    padding:13px 14px; font-size:16px;
   }
   .search::placeholder{color:var(--muted)}
   .copy{
@@ -245,7 +245,6 @@
   </div>
   <div class="tools" id="tools">
     <input class="search" id="search" type="search" placeholder="搜索应用名或用途" autocomplete="off">
-    <button class="copy" id="copy" type="button" hidden>复制源网址</button>
     <button class="logout" id="logout" type="button">激活</button>
   </div>
   </div>
@@ -262,7 +261,7 @@
     <div class="gate-msg" id="gate-msg"></div>
     <div class="gate-card" id="source-panel" hidden>
       <h3>你的专属源地址</h3>
-      <p>把下面地址添加到签名软件即可。地址与本机绑定、30 天有效，到期回本页填设备ID+源卡点验证即可续发，不用再装描述文件；分享给别人用会被冻结。</p>
+      <p>复制后添加到签名软件。30天有效，分享会被冻结。</p>
       <textarea class="source-url" id="source-url" rows="3" readonly></textarea>
       <p class="device-meta" id="bound-device" hidden></p>
       <div class="gate-row">
@@ -272,8 +271,8 @@
     </div>
 
     <div class="gate-card" id="device-card">
-      <h3>第一步：设备ID（描述文件只装这一次）</h3>
-      <p>描述文件只用来第一次获取设备ID：点下面按钮下载，去「设置」顶部点已下载的描述文件安装（显示未验证是正常的，点安装并输入锁屏密码），装完自动跳回本页，设备ID会自动填到下面并记住。之后激活不用再装描述文件，填设备ID+卡密点验证就行。买卡前把这个ID发给卖家，卡密就绑这台设备。请在 Safari 打开本页操作。</p>
+      <h3>1. 获取设备ID（只装一次）</h3>
+      <p>用 Safari 操作，装完自动填好。</p>
       <div id="device-result">
         <label for="device-id-input" style="display:block;margin-bottom:6px;font-weight:600">你的设备ID</label>
         <input class="key-input" id="device-id-input" type="text" placeholder="获取后自动填入，也可以手动粘贴"
@@ -281,74 +280,53 @@
         <textarea class="device-id" id="device-id" rows="2" readonly hidden></textarea>
         <p class="device-meta" id="device-meta"></p>
         <button class="gate-btn" id="copy-device" type="button">复制设备ID</button>
-        <p style="margin-top:10px">复制后发给卖家购买即可；已有卡密的直接在下面填卡验证，不用再装描述文件。</p>
+        <p style="margin-top:10px">买卡把ID发卖家；有卡直接下面验证。</p>
       </div>
       <a class="gate-btn" id="get-device" href="https://rbenfaykuxukjcojbves.supabase.co/functions/v1/aix-bind?action=show-profile">下载描述文件获取设备ID</a>
     </div>
     <div class="gate-card" id="web-card">
-      <h3>网页卡 · 激活下载</h3>
-      <p>第二步：确认上方设备ID已填好，再输入网页卡（AIXW- 开头）点验证，直接校验卡密和设备ID，不用再装描述文件。通过即解锁下载。网页卡不能添加源；每张卡只绑一台设备。</p>
+      <h3>2. 网页卡 · 激活下载</h3>
+      <p>填 AIXW- 卡密，点验证解锁下载。</p>
       <input class="key-input" id="web-key" type="text" placeholder="AIXW-XXXX-XXXX-XXXX"
              autocomplete="off" autocapitalize="characters" spellcheck="false">
       <button class="gate-btn" id="bind-web" type="button">验证卡密激活下载</button>
     </div>
     <div class="gate-card" id="source-card">
-      <h3>源卡 · 拿专属源地址</h3>
-      <p>第二步：确认上方设备ID已填好，再输入源卡（AIXS- 开头）点验证，直接校验卡密和设备ID，不用再装描述文件。通过即发放专属源地址。源卡不能解锁网页下载；每张卡只绑一台设备。</p>
+      <h3>2. 源卡 · 拿源地址</h3>
+      <p>填 AIXS- 卡密，点验证拿源地址。</p>
       <input class="key-input" id="source-key" type="text" placeholder="AIXS-XXXX-XXXX-XXXX"
              autocomplete="off" autocapitalize="characters" spellcheck="false">
       <button class="gate-btn" id="bind-source" type="button">验证卡密拿源地址</button>
     </div>
   </div>
   <div class="doc" id="tutorial-doc">
-    <h3>描述文件安装教程</h3>
-    <p>描述文件只装一次，用来获取设备ID；之后验证卡密不用再装。</p>
-    <h4>第一步：获取设备ID（只装这一次描述文件）</h4>
+    <h3>描述文件怎么装</h3>
     <ol>
-      <li>用 <b>Safari</b> 打开本页（别用微信内置浏览器），到「激活」页点「下载描述文件获取设备ID」。</li>
-      <li>弹出下载提示时点<b>「允许」</b>，打开手机<b>「设置」</b>，顶部点「已下载描述文件」。</li>
-      <li>点右上角<b>「安装」</b>，输入锁屏密码，再点一次安装确认。</li>
-      <li>装完自动跳回本页，设备ID自动填好并记住。买卡前点复制发给卖家。</li>
+      <li>Safari 打开本页，点「下载描述文件」→ 允许。</li>
+      <li>打开「设置」，点顶部「已下载描述文件」。</li>
+      <li>点「安装」，输锁屏密码（红色未验证正常）。</li>
+      <li>自动跳回本页，设备ID已填好。</li>
+      <li>填卡密点验证，之后不用再装。</li>
     </ol>
-    <h4>第二步：验证卡密（不用再装描述文件）</h4>
-    <ol>
-      <li>确认「激活」页上方设备ID已填好（没填就先做第一步，或手动粘贴）。</li>
-      <li>在网页卡或源卡输入框填卡密，点「验证卡密」按钮。</li>
-      <li>系统直接校验卡密和设备ID：网页卡通过即解锁下载，源卡通过即显示专属源地址。</li>
-      <li>到期续期也一样：填设备ID+原卡点验证即可，不用重装描述文件。</li>
-    </ol>
-    <h4>常见问题</h4>
-    <ul>
-      <li><b>显示红色「未验证」</b>：正常现象，描述文件没签名都这样，点安装就行。它只读取设备ID，不装 VPN、不装证书、不限制手机，装完不留驻。</li>
-      <li><b>点按钮没反应/下载不了</b>：多半是用了微信或其它 App 内置浏览器，复制网址到 Safari 打开再试。</li>
-      <li><b>装完没跳回网页</b>：手动切回 Safari 刷新本页；还不行就重新获取一次设备ID。设备ID拿到后，验证卡密不用再装。</li>
-      <li><b>设置里找不到已下载描述文件</b>：描述文件下载后 8 分钟内要安装，过期就回本页重新下载。</li>
-      <li><b>提示设备ID对不上/已绑定其他设备</b>：先确认填的是买卡时那台设备的ID；一张卡只绑一台，换手机联系管理员解绑。</li>
-    </ul>
+    <p>没跳回：切回 Safari 刷新。找不到文件：8分钟内装，过期重下。</p>
   </div>
  </div>
  <div class="page" id="page-certificate" hidden>
   <div class="page-head"><h2>证书</h2><p>签名软件直接下载 IPA，用自己的 Apple ID 免费签名，不放共享证书。</p></div>
 <div class="doc" id="signers-doc">
-    <h3>签名软件下载（点开直接下载 IPA）</h3>
-    <p>没有证书也能装：用<b>你自己的 Apple ID</b> 免费签名，有效期 <b>7 天</b>，到期打开签名软件点续签/重签即可；免费 ID 同时最多装 <b>3 个</b>应用。下面是开源签名软件官方 IPA 直链，点「下载 IPA」直接下载，<b>不提供共享证书/他人证书</b>，别用陌生人发的证书，容易掉签还不安全。</p>
-    <h4>下载区（官方最新版，每日自动检查更新）</h4>
+    <h3>签名软件下载</h3>
+    <p>点「下载 IPA」直接下载。用自己的 Apple ID 签，7天有效，不放共享证书。</p>
     <div id="signers-list"><p>正在加载最新版本…</p></div>
     <p id="signers-updated" style="font-size:12px"></p>
-    <h4>怎么签名安装（自己的 Apple ID）</h4>
+    <h4>怎么签名</h4>
     <ol>
-      <li>点上面「下载 IPA」下载一个签名软件，再用已有签名工具/电脑 AltServer 把它装到手机（AltStore 首次需电脑；SideStore 装好后可脱离电脑续签）。</li>
-      <li>在签名软件里用<b>自己的 Apple ID</b> 登录（只在官方软件里填，别发给任何人）。</li>
-      <li>添加 Aix 源：源卡绑定后拿到的专属源地址，粘贴到签名软件的「源」里。</li>
-      <li>在源里选应用点下载安装，签名软件会自动用你的 ID 签名。</li>
-      <li>装完去手机「设置 → 通用 → VPN与设备管理」，点你的 Apple ID，<b>信任开发者</b>后就能打开。</li>
+      <li>下载一个签名软件并装到手机。</li>
+      <li>用自己的 Apple ID 登录（别发给任何人）。</li>
+      <li>把 Aix 专属源地址加到「源」里。</li>
+      <li>选应用，点安装。</li>
+      <li>设置→通用→VPN与设备管理→信任开发者。</li>
     </ol>
-    <h4>掉签了怎么办</h4>
-    <ul>
-      <li><b>7 天到期</b>应用打不开是正常的，打开签名软件点续签/重签就恢复，数据一般还在。</li>
-      <li><b>签名软件本身掉签/打不开</b>：回来刷新本页，这里每日检查官方最新版，下载最新版重装再签。</li>
-      <li>续签时尽量连着 Wi-Fi；AltStore 续签需电脑开着 AltServer 且同一网络。</li>
-    </ul>
+    <p>7天到期打不开：打开签名软件点续签。</p>
   </div>
  </div>
  <div class="page" id="page-buy" hidden>
@@ -644,7 +622,6 @@
   var gateEl = document.getElementById("gate");
   var gateMsgEl = document.getElementById("gate-msg");
   var toolsEl = document.getElementById("tools");
-  var copyBtn = document.getElementById("copy");
   var sourcePanel = document.getElementById("source-panel");
   var sourceUrlEl = document.getElementById("source-url");
 
@@ -711,7 +688,6 @@
     toolsEl.hidden = false;
     statusEl.hidden = false;
     updateActivateBtn();
-    copyBtn.hidden = !hasSource(); // 网页卡用户看不到源地址
   }
   function sortApps(data){
     return (data.apps || []).slice().sort(function(a,b){
@@ -851,9 +827,6 @@
   document.getElementById("buy-get-device").addEventListener("click", function(){
     showTab("activate");
     document.getElementById("device-card").scrollIntoView({block:"start"});
-  });
-  copyBtn.addEventListener("click", function(){
-    if (hasSource()) copyText(sourceUrl(), this);
   });
   document.getElementById("copy-source").addEventListener("click", function(){
     copyText(sourceUrl(), this);

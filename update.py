@@ -68,6 +68,14 @@ UPSTREAM_SOURCES = [
     ("https://raw.githubusercontent.com/ztoooooo/sidestore/main/source-direct.json",
      {"GlassForSlabs","XeniOS","PortQuarry","AnymeX","Flake","Sphere","iTransmission"}, set()),
     ("https://linkpass888.github.io/Sideload/source.json", {"PPSign"}, set()),
+    ("https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json",
+     {"Session","Jellify","Robrix","Yaabsa","NeoBili","Nyora","Navic","Veeb","MeloCafe","Geode","C64 Commander","Harbour","UniSSH","gterm"}, set()),
+    ("https://raw.githubusercontent.com/iyanmahbub/OmniSource/main/apps.json",
+     {"BlueWallet","Chatsen","Cosmos Music Player","Eclipse","Hanami","JellyBook","Otraku","Synkplay","qBitController","PikaTorrent","AnimeGen"}, set()),
+    ("https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/source.json",
+     {"弦外 Overtone","NoOdyssey","Piko"}, set()),
+    ("https://connect.sidestore.io/apps.json",
+     {"Ferrite","GearGlimpseRevolution"}, set()),
 ]
 # 新增应用中文简介（上游英文/泛称时覆盖）
 ZH_INTRO = {
@@ -134,6 +142,36 @@ ZH_INTRO = {
     "Sphere": ("局域网代理面板", "Sphere 是开源局域网代理管理面板。"),
     "iTransmission": ("BT下载客户端", "iTransmission 是开源 BitTorrent 下载客户端。"),
     "PPSign": ("本机签名工具", "PPSign 是开源本机签名工具，用自己的证书或 Apple ID 签名 IPA。"),
+    "Session": ("去中心化加密聊天", "Session 是开源去中心化加密即时通讯应用，洋葱路由保护隐私。"),
+    "Jellify": ("Jellyfin音乐客户端", "Jellify 是开源 Jellyfin 音乐播放客户端。"),
+    "Robrix": ("Matrix聊天客户端", "Robrix 是开源 Matrix 聊天客户端，Rust 编写。"),
+    "Yaabsa": ("Audiobookshelf客户端", "Yaabsa 是开源有声书客户端，连接自有 Audiobookshelf 服务器。"),
+    "NeoBili": ("哔哩哔哩第三方客户端", "NeoBili 是开源 SwiftUI 哔哩哔哩第三方客户端。"),
+    "Nyora": ("漫画阅读器", "Nyora 是开源漫画阅读器，基于 Aidoku。"),
+    "Navic": ("Navidrome音乐客户端", "Navic 是开源自托管音乐服务器客户端。"),
+    "Veeb": ("PS Vita模拟器", "Veeb 是开源实验性 PS Vita 模拟器，需自备正版游戏文件。"),
+    "MeloCafe": ("Wii U模拟器", "MeloCafe 是开源 Wii U 模拟器，需自备正版游戏文件。"),
+    "Geode": ("几何冲刺模组启动器", "Geode 是开源 Geometry Dash 模组安装与启动工具，需正版游戏。"),
+    "C64 Commander": ("C64远程控制", "C64 Commander 是开源 Commodore 64 设备远程控制应用。"),
+    "Harbour": ("Docker管理应用", "Harbour 是开源 Docker/Portainer 管理应用。"),
+    "UniSSH": ("SSH客户端", "UniSSH 是开源跨平台 SSH 客户端，加密同步保险库。"),
+    "gterm": ("终端应用", "gterm 是开源 iOS 终端应用，支持 SSH。"),
+    "BlueWallet": ("比特币钱包", "BlueWallet 是开源比特币钱包。"),
+    "Chatsen": ("Twitch聊天应用", "Chatsen 是开源跨平台 Twitch 聊天应用。"),
+    "Cosmos Music Player": ("本地音乐播放器", "Cosmos Music Player 是开源本地音乐播放器。"),
+    "Eclipse": ("多媒体内容中心", "Eclipse 是开源媒体中心，管理动漫、影视、漫画与小说。"),
+    "Hanami": ("漫画阅读应用", "Hanami 是开源漫画阅读与收藏应用。"),
+    "JellyBook": ("Jellyfin图书阅读", "JellyBook 是开源阅读应用，读 Jellyfin 里的图书与漫画。"),
+    "Otraku": ("AniList客户端", "Otraku 是开源 AniList 非官方客户端。"),
+    "Synkplay": ("同步观影应用", "Synkplay 是开源 Syncplay 客户端，多人同步播放视频。"),
+    "qBitController": ("qBittorrent遥控", "qBitController 是开源 qBittorrent 远程控制应用。"),
+    "PikaTorrent": ("BT下载与串流", "PikaTorrent 是开源种子下载与串流应用。"),
+    "AnimeGen": ("动漫图片应用", "AnimeGen 是开源动漫图片浏览应用。"),
+    "弦外 Overtone": ("音乐播放器", "弦外 Overtone 是开源音乐播放器，重新设计音乐库与播放界面。"),
+    "NoOdyssey": ("NodeSeek客户端", "NoOdyssey 是开源 NodeSeek 非官方客户端。"),
+    "Piko": ("PikPak客户端", "Piko 是开源 PikPak 网盘客户端。"),
+    "Ferrite": ("媒体搜索引擎", "Ferrite 是开源媒体搜索应用，支持 debrid 服务。"),
+    "GearGlimpseRevolution": ("FRC增强现实工具", "GearGlimpseRevolution 是开源 FRC 机器人竞赛 AR 工具。"),
 }
 # 无官方源、逐个核实过的开源应用种子（版本由下方 GitHub release 检查自动更新）
 EXTRA_APPS = [{
@@ -146,6 +184,7 @@ EXTRA_APPS = [{
                   "downloadURL": "https://github.com/maniac75/t-box-for-torbox/releases/download/v1.0.1/T-Box-1.0.1.ipa",
                   "size": 3101157, "minOSVersion": "17.0"}],
 }]
+EXTRA_APPS += [{'name': 'Koda', 'bundleIdentifier': 'ivors.Koda', 'developerName': 'Ivorisnoob', 'subtitle': 'YouTube Music客户端', 'localizedDescription': 'Koda 是开源 YouTube Music 第三方客户端。', 'iconURL': 'https://github.com/Ivorisnoob.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '0.5', 'date': '2026-12-20T16:09:03Z', 'downloadURL': 'https://github.com/Ivorisnoob/iKoda/releases/download/v0.5/Koda.ipa', 'size': 21430541, 'minOSVersion': '26.0'}]}, {'name': 'Musike', 'bundleIdentifier': 'app.musike.ios', 'developerName': 'Ernani1234', 'subtitle': '音乐播放器', 'localizedDescription': 'Musike 是开源音乐播放应用。', 'iconURL': 'https://github.com/Ernani1234.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '1.6.0', 'date': '2026-12-02T22:57:49Z', 'downloadURL': 'https://github.com/Ernani1234/musike/releases/download/v1.6.0/Musike-Setup-1.6.0-iOS.ipa', 'size': 1131310, 'minOSVersion': '15.0'}]}, {'name': 'Pawse', 'bundleIdentifier': 'com.thenetaji.pawse', 'developerName': 'thenetaji', 'subtitle': '音乐播放器', 'localizedDescription': 'Pawse 是开源音乐播放应用。', 'iconURL': 'https://github.com/thenetaji.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '1.18.4', 'date': '2026-12-24T08:16:06Z', 'downloadURL': 'https://github.com/thenetaji/pawse-music/releases/download/v1.18.4/Pawse.ipa', 'size': 26944587, 'minOSVersion': '16.4'}]}, {'name': 'AyushMuzic', 'bundleIdentifier': 'com.ayush.muzic', 'developerName': 'jaatayushh', 'subtitle': '音乐播放器', 'localizedDescription': 'AyushMuzic 是开源音乐播放应用。', 'iconURL': 'https://github.com/jaatayushh.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '2.8.0', 'date': '2026-12-13T19:56:29Z', 'downloadURL': 'https://github.com/jaatayushh/ayushmuzic/releases/download/v2.8.0/AyushMuzic-v2.8.0.ipa', 'size': 33975276, 'minOSVersion': '16.0'}]}, {'name': 'OpenPlay', 'bundleIdentifier': 'com.openplay.mobile.openplayMobile', 'developerName': 'sakthiispeaks', 'subtitle': '本地媒体播放器', 'localizedDescription': 'OpenPlay 是开源本地媒体播放器。', 'iconURL': 'https://github.com/sakthiispeaks.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '1.1.0', 'date': '2026-12-21T09:15:23Z', 'downloadURL': 'https://github.com/sakthiispeaks/openplay/releases/download/mobile-v1.1.0/OpenPlay-Mobile-iOS-unsigned.ipa', 'size': 15448730, 'minOSVersion': '15.0'}]}, {'name': 'Limusic', 'bundleIdentifier': 'com.simohypers.limusic', 'developerName': 'exlgame', 'subtitle': '音乐播放器', 'localizedDescription': 'Limusic 是开源音乐播放应用。', 'iconURL': 'https://github.com/exlgame.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '0.3.1', 'date': '2026-12-24T20:08:44Z', 'downloadURL': 'https://github.com/exlgame/limusic-ios/releases/download/v0.3.1/Limusic-unsigned.ipa', 'size': 31406007, 'minOSVersion': '16.0'}]}, {'name': 'mixmusic', 'bundleIdentifier': 'app.mixmusic.desktop', 'developerName': 'fzn0x', 'subtitle': '音乐播放器', 'localizedDescription': 'mixmusic 是开源音乐播放应用。', 'iconURL': 'https://github.com/fzn0x.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '0.5.15', 'date': '2026-12-24T11:20:16Z', 'downloadURL': 'https://github.com/fzn0x/mixmusic/releases/download/v0.5.15/mixmusic-0.5.15-ios.ipa', 'size': 34537557, 'minOSVersion': '17.0'}]}, {'name': 'OpenSpot', 'bundleIdentifier': 'com.devx.openspot', 'developerName': 'BlackHatDevX', 'subtitle': '音乐播放器', 'localizedDescription': 'OpenSpot 是开源音乐播放应用。', 'iconURL': 'https://github.com/BlackHatDevX.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '3.1.5', 'date': '2026-06-02T19:35:09Z', 'downloadURL': 'https://github.com/BlackHatDevX/openspot-music-app/releases/download/v3.1.5/OpenSpot-3.1.5-release.ipa', 'size': 10881816, 'minOSVersion': '15.1'}]}, {'name': 'Melarka', 'bundleIdentifier': 'io.github.aaronsuns.melarka', 'developerName': 'aaronsuns', 'subtitle': '自托管音乐客户端', 'localizedDescription': 'Melarka 是开源自托管音乐服务器客户端。', 'iconURL': 'https://github.com/aaronsuns.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '0.2.35', 'date': '2026-12-19T22:19:56Z', 'downloadURL': 'https://github.com/aaronsuns/melarka/releases/download/v0.2.35/Melarka-0.2.35.ipa', 'size': 563005, 'minOSVersion': '17.0'}]}, {'name': 'Swimble', 'bundleIdentifier': 'com.swimble.Swimble.mobile', 'developerName': 'jurek-zsl', 'subtitle': 'Mumble语音客户端', 'localizedDescription': 'Swimble 是开源 Mumble 语音聊天客户端。', 'iconURL': 'https://github.com/jurek-zsl.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '1.8.0', 'date': '2026-12-24T16:43:34Z', 'downloadURL': 'https://github.com/jurek-zsl/Swimble/releases/download/v1.8.0/Swimble-1.8.0-ios-unsigned.ipa', 'size': 10785930, 'minOSVersion': '26.0'}]}, {'name': 'YatseRemote', 'bundleIdentifier': 'com.bpawnzz.yatseremote', 'developerName': 'bpawnzZ', 'subtitle': 'Kodi遥控器', 'localizedDescription': 'YatseRemote 是开源 Kodi 远程控制应用。', 'iconURL': 'https://github.com/bpawnzZ.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '1.0.0', 'date': '2026-12-17T15:53:39Z', 'downloadURL': 'https://github.com/bpawnzZ/yatse-ios/releases/download/build-98/YatseRemote-unsigned.ipa', 'size': 3525639, 'minOSVersion': '15.0'}]}, {'name': 'GlassSlate', 'bundleIdentifier': 'com.glassslate.app.dev', 'developerName': 'HongHuo0728', 'subtitle': '场记板工具', 'localizedDescription': 'GlassSlate 是开源影视场记板工具。', 'iconURL': 'https://github.com/HongHuo0728.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '1.0.1', 'date': '2026-10-31T20:57:07Z', 'downloadURL': 'https://github.com/HongHuo0728/GlassSlate/releases/download/v1.0.1/GlassSlate-1.0.1-build5-unsigned.ipa', 'size': 3141571, 'minOSVersion': '26.0'}]}, {'name': 'Apparition', 'bundleIdentifier': 'com.illixion.apparition', 'developerName': 'illixion', 'subtitle': '设备端侧载工具', 'localizedDescription': 'Apparition 是开源设备端侧载工具。', 'iconURL': 'https://github.com/illixion.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '1.2.3', 'date': '2026-12-05T08:09:08Z', 'downloadURL': 'https://github.com/illixion/Apparition/releases/download/v1.2.3/Apparition-1.2.3-iOS.ipa', 'size': 15653321, 'minOSVersion': '17.4'}]}, {'name': 'BlockADS', 'bundleIdentifier': 'vn.blockads.ios', 'developerName': 'zheedevVn', 'subtitle': '广告拦截工具', 'localizedDescription': 'BlockADS 是开源 Safari 广告拦截与 DNS 工具。', 'iconURL': 'https://github.com/zheedevVn.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '4.5.26', 'date': '2026-12-09T06:11:03Z', 'downloadURL': 'https://github.com/zheedevVn/BlockADS/releases/download/latest/BlockADS.ipa', 'size': 37600983, 'minOSVersion': '15.0'}]}]
 # 改版/破解类应用，不收录
 BLOCKLIST = {"Apollo for Reddit", "NeoFreeBird", "Unbound", "YouProEXTRA"}
 BLOCK_PAT = re.compile(r"(\+\+|crack|tweak|reborn|unlocked|premium|解锁|破解|内购)", re.I)

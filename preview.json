@@ -424,6 +424,25 @@
       ]
     },
     {
+      "name": "AnimeGen",
+      "bundleIdentifier": "me.cranci.AnimeGen",
+      "developerName": "cranci1",
+      "subtitle": "动漫图片应用",
+      "localizedDescription": "AnimeGen 是开源动漫图片浏览应用。",
+      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/AnimeGen.webp",
+      "screenshotURLs": [],
+      "tintColor": "FF4081",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2025-03-04",
+          "size": 3026218,
+          "minOSVersion": "15.2"
+        }
+      ]
+    },
+    {
       "name": "Animeko",
       "bundleIdentifier": "org.animeko.animeko",
       "developerName": "open-ani",
@@ -546,6 +565,24 @@
           "date": "2026-12-24T08:52:22Z",
           "size": 70117452,
           "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Apparition",
+      "bundleIdentifier": "com.illixion.apparition",
+      "developerName": "illixion",
+      "subtitle": "设备端侧载工具",
+      "localizedDescription": "Apparition 是开源设备端侧载工具。",
+      "iconURL": "https://github.com/illixion.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.3",
+          "date": "2026-12-05T08:09:08Z",
+          "size": 15653321,
+          "minOSVersion": "17.4"
         }
       ]
     },
@@ -687,6 +724,24 @@
           "version": "1.6.4-10",
           "date": "2026-12-23T00:00:00Z",
           "size": 15056254
+        }
+      ]
+    },
+    {
+      "name": "AyushMuzic",
+      "bundleIdentifier": "com.ayush.muzic",
+      "developerName": "jaatayushh",
+      "subtitle": "音乐播放器",
+      "localizedDescription": "AyushMuzic 是开源音乐播放应用。",
+      "iconURL": "https://github.com/jaatayushh.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.8.0",
+          "date": "2026-12-13T19:56:29Z",
+          "size": 33975276,
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -917,6 +972,24 @@
       ]
     },
     {
+      "name": "BlockADS",
+      "bundleIdentifier": "vn.blockads.ios",
+      "developerName": "zheedevVn",
+      "subtitle": "广告拦截工具",
+      "localizedDescription": "BlockADS 是开源 Safari 广告拦截与 DNS 工具。",
+      "iconURL": "https://github.com/zheedevVn.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.5.26",
+          "date": "2026-12-09T06:11:03Z",
+          "size": 37600983,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Bluebox",
       "bundleIdentifier": "app.bluebox.Bluebox",
       "developerName": "BCYAYAY14",
@@ -931,6 +1004,25 @@
           "date": "2026-12-25T13:11:03Z",
           "size": 44488590,
           "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "BlueWallet",
+      "bundleIdentifier": "io.bluewallet.bluewallet",
+      "developerName": "BlueWallet",
+      "subtitle": "比特币钱包",
+      "localizedDescription": "BlueWallet 是开源比特币钱包。",
+      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/BlueWallet.webp",
+      "screenshotURLs": [],
+      "tintColor": "0070FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "8.0.1",
+          "date": "2026-07-21",
+          "size": 29811150,
+          "minOSVersion": "15.6"
         }
       ]
     },
@@ -1016,6 +1108,31 @@
           "version": "3.0",
           "date": "2026-12-07T05:28:22Z",
           "size": 16509640
+        }
+      ]
+    },
+    {
+      "name": "C64 Commander",
+      "bundleIdentifier": "uk.gleissner.c64commander",
+      "developerName": "chrisgleissner",
+      "subtitle": "C64远程控制",
+      "localizedDescription": "C64 Commander 是开源 Commodore 64 设备远程控制应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/uk.gleissner.c64commander.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/chrisgleissner/c64commander@main/docs/img/app/home/00-overview-light.png",
+        "https://cdn.jsdelivr.net/gh/chrisgleissner/c64commander@main/docs/img/app/home/sections/01-quick-actions-to-live-view.png",
+        "https://cdn.jsdelivr.net/gh/chrisgleissner/c64commander@main/docs/img/app/home/01-overview-dark.png",
+        "https://cdn.jsdelivr.net/gh/chrisgleissner/c64commander@main/docs/img/app/home/sections/04-video-to-audio.png",
+        "https://cdn.jsdelivr.net/gh/chrisgleissner/c64commander@main/docs/img/app/home/sections/10-lighting-to-keyboard-light.png"
+      ],
+      "tintColor": "#bea85c",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.2.9",
+          "date": "2026-12-23T19:46:18Z",
+          "size": 7701283,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -1107,6 +1224,25 @@
           "date": "2026-11-22T21:26:03Z",
           "size": 32818095,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Chatsen",
+      "bundleIdentifier": "com.chatsen.chatsen",
+      "developerName": "chatsen",
+      "subtitle": "Twitch聊天应用",
+      "localizedDescription": "Chatsen 是开源跨平台 Twitch 聊天应用。",
+      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/Chatsen.webp",
+      "screenshotURLs": [],
+      "tintColor": "6C5CE7",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.1.107",
+          "date": "2026-08-12",
+          "size": 10009593,
+          "minOSVersion": "13.0"
         }
       ]
     },
@@ -1276,6 +1412,25 @@
           "date": "2026-12-24T06:16:57Z",
           "size": 9390782,
           "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Cosmos Music Player",
+      "bundleIdentifier": "dev.clq.Cosmos-Music-Player",
+      "developerName": "clquwu",
+      "subtitle": "本地音乐播放器",
+      "localizedDescription": "Cosmos Music Player 是开源本地音乐播放器。",
+      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/Cosmos.webp",
+      "screenshotURLs": [],
+      "tintColor": "3F51B5",
+      "category": "music",
+      "versions": [
+        {
+          "version": "1.2.5",
+          "date": "2026-09-08",
+          "size": 12056869,
+          "minOSVersion": "18.5"
         }
       ]
     },
@@ -1847,6 +2002,31 @@
       ]
     },
     {
+      "name": "Eclipse",
+      "bundleIdentifier": "app.Eclipse.Soupy",
+      "developerName": "Soupy-dev",
+      "subtitle": "多媒体内容中心",
+      "localizedDescription": "Eclipse 是开源媒体中心，管理动漫、影视、漫画与小说。",
+      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/Eclipse.webp",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/Soupy-dev/Eclipse/main/docs/screenshots/home-v2.jpeg",
+        "https://raw.githubusercontent.com/Soupy-dev/Eclipse/main/docs/screenshots/discover-v2.jpeg",
+        "https://raw.githubusercontent.com/Soupy-dev/Eclipse/main/docs/screenshots/schedule-v2.jpeg",
+        "https://raw.githubusercontent.com/Soupy-dev/Eclipse/main/docs/screenshots/library-v2.jpeg",
+        "https://raw.githubusercontent.com/Soupy-dev/Eclipse/main/docs/screenshots/settings-v2.jpeg"
+      ],
+      "tintColor": "FF6B6B",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-10-20",
+          "size": 36182081,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "EhPanda",
       "bundleIdentifier": "app.ehpanda",
       "developerName": "EhPanda-Team",
@@ -2094,6 +2274,131 @@
       ]
     },
     {
+      "name": "Ferrite",
+      "bundleIdentifier": "me.kingbri.ferrite",
+      "developerName": "RoyalLab",
+      "subtitle": "媒体搜索引擎",
+      "localizedDescription": "Ferrite 是开源媒体搜索应用，支持 debrid 服务。",
+      "iconURL": "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/icon.png",
+      "screenshots": {
+        "ipad": [
+          {
+            "height": 1640,
+            "imageURL": "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/1",
+            "width": 2360
+          },
+          {
+            "height": 1640,
+            "imageURL": "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/4",
+            "width": 2360
+          },
+          {
+            "height": 1640,
+            "imageURL": "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/6",
+            "width": 2360
+          },
+          {
+            "height": 1640,
+            "imageURL": "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/9",
+            "width": 2360
+          },
+          {
+            "height": 1640,
+            "imageURL": "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/14",
+            "width": 2360
+          },
+          {
+            "height": 1640,
+            "imageURL": "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/17",
+            "width": 2360
+          },
+          {
+            "height": 1640,
+            "imageURL": "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/19",
+            "width": 2360
+          },
+          {
+            "height": 1640,
+            "imageURL": "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/23",
+            "width": 2360
+          },
+          {
+            "height": 1640,
+            "imageURL": "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/26",
+            "width": 2360
+          },
+          {
+            "height": 1640,
+            "imageURL": "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/28",
+            "width": 2360
+          }
+        ],
+        "iphone": [
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/0",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/2",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/3",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/5",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/7",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/8",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/10",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/11",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/12",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/13",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/15",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/16",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/18",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/20",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/21",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/22",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/24",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/25",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/27",
+          "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/29"
+        ]
+      },
+      "screenshotURLs": [
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/0",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/1",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/2",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/3",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/4",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/5",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/6",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/7",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/8",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/9",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/10",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/11",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/12",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/13",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/14",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/15",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/16",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/17",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/18",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/19",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/20",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/21",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/22",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/23",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/24",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/25",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/26",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-full-screen/27",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/ipad/28",
+        "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/0.7.1/screenshots/iphone-home-button/29"
+      ],
+      "tintColor": "000000",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.7.1",
+          "date": "2024-06-14T17:05:47.342957+00:00",
+          "size": 1671340
+        }
+      ]
+    },
+    {
       "name": "Fila",
       "bundleIdentifier": "wiki.qaq.fila",
       "developerName": "owngoal-dev",
@@ -2327,6 +2632,58 @@
       ]
     },
     {
+      "name": "GearGlimpseRevolution",
+      "bundleIdentifier": "me.nabdev.gearglimpserev",
+      "developerName": "nab138",
+      "subtitle": "FRC增强现实工具",
+      "localizedDescription": "GearGlimpseRevolution 是开源 FRC 机器人竞赛 AR 工具。",
+      "iconURL": "https://connect.sidestore.io/public/apps/me.nabdev.gearglimpserev/icon.png",
+      "screenshots": {
+        "ipad": [],
+        "iphone": [
+          "https://connect.sidestore.io/public/apps/me.nabdev.gearglimpserev/0.0.4/screenshots/iphone-full-screen/0",
+          "https://connect.sidestore.io/public/apps/me.nabdev.gearglimpserev/0.0.4/screenshots/iphone-full-screen/1",
+          "https://connect.sidestore.io/public/apps/me.nabdev.gearglimpserev/0.0.4/screenshots/iphone-full-screen/2",
+          "https://connect.sidestore.io/public/apps/me.nabdev.gearglimpserev/0.0.4/screenshots/iphone-full-screen/3"
+        ]
+      },
+      "screenshotURLs": [
+        "https://connect.sidestore.io/public/apps/me.nabdev.gearglimpserev/0.0.4/screenshots/iphone-full-screen/0",
+        "https://connect.sidestore.io/public/apps/me.nabdev.gearglimpserev/0.0.4/screenshots/iphone-full-screen/1",
+        "https://connect.sidestore.io/public/apps/me.nabdev.gearglimpserev/0.0.4/screenshots/iphone-full-screen/2",
+        "https://connect.sidestore.io/public/apps/me.nabdev.gearglimpserev/0.0.4/screenshots/iphone-full-screen/3"
+      ],
+      "tintColor": "ffde59",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.0.4",
+          "date": "2024-07-04T18:31:19.999422+00:00",
+          "size": 56509966
+        }
+      ]
+    },
+    {
+      "name": "Geode",
+      "bundleIdentifier": "com.geode.launcher",
+      "developerName": "geode-sdk",
+      "subtitle": "几何冲刺模组启动器",
+      "localizedDescription": "Geode 是开源 Geometry Dash 模组安装与启动工具，需正版游戏。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.geode.launcher.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/geode-sdk/ios-launcher@main/screenshots/thumbnail.png"
+      ],
+      "tintColor": "#c48cd2",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.6.1",
+          "date": "2026-11-24T20:14:42Z",
+          "size": 13257515
+        }
+      ]
+    },
+    {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huamidev",
@@ -2446,6 +2803,24 @@
       ]
     },
     {
+      "name": "GlassSlate",
+      "bundleIdentifier": "com.glassslate.app.dev",
+      "developerName": "HongHuo0728",
+      "subtitle": "场记板工具",
+      "localizedDescription": "GlassSlate 是开源影视场记板工具。",
+      "iconURL": "https://github.com/HongHuo0728.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-10-31T20:57:07Z",
+          "size": 3141571,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "GlobalRefresh",
       "bundleIdentifier": "com.yoroin.globalrefresh",
       "developerName": "Yoroin",
@@ -2502,6 +2877,24 @@
           "version": "2.0.0",
           "date": "2026-11-25T00:00:00Z",
           "size": 41142054
+        }
+      ]
+    },
+    {
+      "name": "gterm",
+      "bundleIdentifier": "io.github.madeye.gterm",
+      "developerName": "madeye",
+      "subtitle": "终端应用",
+      "localizedDescription": "gterm 是开源 iOS 终端应用，支持 SSH。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.madeye.gterm.png",
+      "tintColor": "#7b80d7",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-06-01T02:53:40Z",
+          "size": 18147048,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -2570,6 +2963,25 @@
       ]
     },
     {
+      "name": "Hanami",
+      "bundleIdentifier": "moe.mkpwnz.Hanami",
+      "developerName": "oolxg",
+      "subtitle": "漫画阅读应用",
+      "localizedDescription": "Hanami 是开源漫画阅读与收藏应用。",
+      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/Hanami.webp",
+      "screenshotURLs": [],
+      "tintColor": "E91E63",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.28.2",
+          "date": "2024-06-03",
+          "size": 6305751,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Harbor",
       "bundleIdentifier": "io.github.dynnx.harbor",
       "developerName": "dynnx",
@@ -2584,6 +2996,24 @@
           "date": "2026-12-19T21:56:03Z",
           "size": 40315725,
           "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Harbour",
+      "bundleIdentifier": "xyz.shameful.Harbour",
+      "developerName": "rrroyal",
+      "subtitle": "Docker管理应用",
+      "localizedDescription": "Harbour 是开源 Docker/Portainer 管理应用。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/xyz.shameful.Harbour.png",
+      "tintColor": "#4860e2",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.2.9",
+          "date": "2026-05-02T21:42:25Z",
+          "size": 8552473,
+          "minOSVersion": "18.0"
         }
       ]
     },
@@ -3212,6 +3642,31 @@
       ]
     },
     {
+      "name": "Jellify",
+      "bundleIdentifier": "com.cosmonautical.jellify",
+      "developerName": "Jellify-Music",
+      "subtitle": "Jellyfin音乐客户端",
+      "localizedDescription": "Jellify 是开源 Jellyfin 音乐播放客户端。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.cosmonautical.jellify.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/2.0.0/iphone/01_home.png",
+        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/2.0.0/android/01_home.png",
+        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/2.0.0/iphone/02_player.png",
+        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/2.0.0/android/02_player.png",
+        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/2.0.0/iphone/03_player_queue.png"
+      ],
+      "tintColor": "#59b4e4",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-21T16:27:18Z",
+          "size": 56432004,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Jellume",
       "bundleIdentifier": "app.altriayu.jellume",
       "developerName": "Altria",
@@ -3231,6 +3686,30 @@
           "version": "1.30.4",
           "date": "2026-12-24T03:58:59Z",
           "size": 21917311,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "JellyBook",
+      "bundleIdentifier": "com.KaraWilson.JellyBook",
+      "developerName": "JellyBook",
+      "subtitle": "Jellyfin图书阅读",
+      "localizedDescription": "JellyBook 是开源阅读应用，读 Jellyfin 里的图书与漫画。",
+      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/JellyBook.webp",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/JellyBookOrg/JellyBook/main/assets/githubImages/screenshots/Phone/LibraryView.png",
+        "https://raw.githubusercontent.com/JellyBookOrg/JellyBook/main/assets/githubImages/screenshots/Phone/CollectionScreenView.png",
+        "https://raw.githubusercontent.com/JellyBookOrg/JellyBook/main/assets/githubImages/screenshots/Phone/SearchScreenView.png",
+        "https://raw.githubusercontent.com/JellyBookOrg/JellyBook/main/assets/githubImages/screenshots/Phone/InfoScreenView.png"
+      ],
+      "tintColor": "8E44AD",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-10-26",
+          "size": 14674453,
           "minOSVersion": "15.0"
         }
       ]
@@ -3415,6 +3894,24 @@
       ]
     },
     {
+      "name": "Koda",
+      "bundleIdentifier": "ivors.Koda",
+      "developerName": "Ivorisnoob",
+      "subtitle": "YouTube Music客户端",
+      "localizedDescription": "Koda 是开源 YouTube Music 第三方客户端。",
+      "iconURL": "https://github.com/Ivorisnoob.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.5",
+          "date": "2026-12-20T16:09:03Z",
+          "size": 21430541,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Kodi",
       "bundleIdentifier": "org.xbmc.kodi-ios",
       "developerName": "Kodi Team",
@@ -3593,6 +4090,24 @@
           "date": "2026-12-22T21:29:16Z",
           "size": 15115297,
           "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Limusic",
+      "bundleIdentifier": "com.simohypers.limusic",
+      "developerName": "exlgame",
+      "subtitle": "音乐播放器",
+      "localizedDescription": "Limusic 是开源音乐播放应用。",
+      "iconURL": "https://github.com/exlgame.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.3.1",
+          "date": "2026-12-24T20:08:44Z",
+          "size": 31406007,
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -4011,6 +4526,24 @@
       ]
     },
     {
+      "name": "Melarka",
+      "bundleIdentifier": "io.github.aaronsuns.melarka",
+      "developerName": "aaronsuns",
+      "subtitle": "自托管音乐客户端",
+      "localizedDescription": "Melarka 是开源自托管音乐服务器客户端。",
+      "iconURL": "https://github.com/aaronsuns.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.35",
+          "date": "2026-12-19T22:19:56Z",
+          "size": 563005,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Melee-PC",
       "bundleIdentifier": "dev.melee.melee-pc.KMT3995P5V",
       "developerName": "999sian",
@@ -4031,6 +4564,24 @@
           "date": "2026-12-21T22:39:21Z",
           "size": 10361784,
           "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "MeloCafe",
+      "bundleIdentifier": "com.stossy11.MeloCafe",
+      "developerName": "stossy11",
+      "subtitle": "Wii U模拟器",
+      "localizedDescription": "MeloCafe 是开源 Wii U 模拟器，需自备正版游戏文件。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.stossy11.MeloCafe.png",
+      "tintColor": "#e08bc0",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-10-31T14:23:56Z",
+          "size": 23558287,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -4160,6 +4711,24 @@
           "date": "2026-12-09T11:35:49Z",
           "size": 11801168,
           "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "mixmusic",
+      "bundleIdentifier": "app.mixmusic.desktop",
+      "developerName": "fzn0x",
+      "subtitle": "音乐播放器",
+      "localizedDescription": "mixmusic 是开源音乐播放应用。",
+      "iconURL": "https://github.com/fzn0x.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.5.15",
+          "date": "2026-12-24T11:20:16Z",
+          "size": 34537557,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -4317,6 +4886,24 @@
       ]
     },
     {
+      "name": "Musike",
+      "bundleIdentifier": "app.musike.ios",
+      "developerName": "Ernani1234",
+      "subtitle": "音乐播放器",
+      "localizedDescription": "Musike 是开源音乐播放应用。",
+      "iconURL": "https://github.com/Ernani1234.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-02T22:57:49Z",
+          "size": 1131310,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Musly",
       "bundleIdentifier": "com.dddevid.musly",
       "developerName": "dddevid",
@@ -4359,6 +4946,49 @@
           "date": "2026-12-25T05:17:52Z",
           "size": 18361483,
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Navic",
+      "bundleIdentifier": "paige.Navic",
+      "developerName": "ssalggnikool",
+      "subtitle": "Navidrome音乐客户端",
+      "localizedDescription": "Navic 是开源自托管音乐服务器客户端。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/paige.Navic.png",
+      "tintColor": "#6058e8",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-09-21T07:16:51Z",
+          "size": 21475549,
+          "minOSVersion": "14.1"
+        }
+      ]
+    },
+    {
+      "name": "NeoBili",
+      "bundleIdentifier": "com.elsterlee.NeoBili",
+      "developerName": "Fab1e2000",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "localizedDescription": "NeoBili 是开源 SwiftUI 哔哩哔哩第三方客户端。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.elsterlee.NeoBili.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Fab1e2000/NeoBili@main/docs/images/home.webp",
+        "https://cdn.jsdelivr.net/gh/Fab1e2000/NeoBili@main/docs/images/following.webp",
+        "https://cdn.jsdelivr.net/gh/Fab1e2000/NeoBili@main/docs/images/search.webp",
+        "https://cdn.jsdelivr.net/gh/Fab1e2000/NeoBili@main/docs/images/video.webp",
+        "https://cdn.jsdelivr.net/gh/Fab1e2000/NeoBili@main/docs/images/mini-player.webp"
+      ],
+      "tintColor": "#fd79b5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-20T18:32:25Z",
+          "size": 66648097,
+          "minOSVersion": "26.0"
         }
       ]
     },
@@ -4419,6 +5049,24 @@
       ]
     },
     {
+      "name": "NoOdyssey",
+      "bundleIdentifier": "io.github.nodyssey",
+      "developerName": "weishiair",
+      "subtitle": "NodeSeek客户端",
+      "localizedDescription": "NoOdyssey 是开源 NodeSeek 非官方客户端。",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.nodyssey.png",
+      "tintColor": "#0A84FF",
+      "category": "Social",
+      "versions": [
+        {
+          "version": "1.4.3",
+          "date": "2026-12-21",
+          "size": 28645526,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "NS Connect",
       "bundleIdentifier": "com.mistj.nodeseek",
       "developerName": "tyrad",
@@ -4475,6 +5123,24 @@
           "date": "2026-11-21T14:50:47Z",
           "size": 69936384,
           "minOSVersion": "16.1"
+        }
+      ]
+    },
+    {
+      "name": "Nyora",
+      "bundleIdentifier": "com.nyora.ios",
+      "developerName": "Nyora-Manga",
+      "subtitle": "漫画阅读器",
+      "localizedDescription": "Nyora 是开源漫画阅读器，基于 Aidoku。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.nyora.ios.png",
+      "tintColor": "#6156e2",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.7.3",
+          "date": "2026-08-05T14:11:21Z",
+          "size": 47097388,
+          "minOSVersion": "18.0"
         }
       ]
     },
@@ -4678,6 +5344,24 @@
       ]
     },
     {
+      "name": "OpenPlay",
+      "bundleIdentifier": "com.openplay.mobile.openplayMobile",
+      "developerName": "sakthiispeaks",
+      "subtitle": "本地媒体播放器",
+      "localizedDescription": "OpenPlay 是开源本地媒体播放器。",
+      "iconURL": "https://github.com/sakthiispeaks.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-21T09:15:23Z",
+          "size": 15448730,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "openQ4",
       "bundleIdentifier": "com.rebelancap.openq4",
       "developerName": "rebelancap",
@@ -4693,6 +5377,24 @@
           "date": "2026-11-27T23:43:21Z",
           "size": 770324716,
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "OpenSpot",
+      "bundleIdentifier": "com.devx.openspot",
+      "developerName": "BlackHatDevX",
+      "subtitle": "音乐播放器",
+      "localizedDescription": "OpenSpot 是开源音乐播放应用。",
+      "iconURL": "https://github.com/BlackHatDevX.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.1.5",
+          "date": "2026-06-02T19:35:09Z",
+          "size": 10881816,
+          "minOSVersion": "15.1"
         }
       ]
     },
@@ -4794,6 +5496,29 @@
       ]
     },
     {
+      "name": "Otraku",
+      "bundleIdentifier": "com.otraku.app",
+      "developerName": "lotusprey",
+      "subtitle": "AniList客户端",
+      "localizedDescription": "Otraku 是开源 AniList 非官方客户端。",
+      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/Otraku.webp",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/lotusprey/otraku/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg",
+        "https://raw.githubusercontent.com/lotusprey/otraku/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg",
+        "https://raw.githubusercontent.com/lotusprey/otraku/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg"
+      ],
+      "tintColor": "00BFA5",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.13.1",
+          "date": "2026-09-22",
+          "size": 10342358,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Paperback",
       "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
       "developerName": "Paperback-iOS",
@@ -4828,6 +5553,24 @@
           "date": "2026-10-12T08:00:24Z",
           "size": 6850576,
           "minOSVersion": "16.3"
+        }
+      ]
+    },
+    {
+      "name": "Pawse",
+      "bundleIdentifier": "com.thenetaji.pawse",
+      "developerName": "thenetaji",
+      "subtitle": "音乐播放器",
+      "localizedDescription": "Pawse 是开源音乐播放应用。",
+      "iconURL": "https://github.com/thenetaji.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.18.4",
+          "date": "2026-12-24T08:16:06Z",
+          "size": 26944587,
+          "minOSVersion": "16.4"
         }
       ]
     },
@@ -4952,6 +5695,47 @@
           "date": "2026-12-19T12:08:32Z",
           "size": 22241531,
           "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "PikaTorrent",
+      "bundleIdentifier": "com.pikatorrent.PikaTorrent",
+      "developerName": "G-Ray",
+      "subtitle": "BT下载与串流",
+      "localizedDescription": "PikaTorrent 是开源种子下载与串流应用。",
+      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/PikaTorrent.webp",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/G-Ray/pikatorrent/main/app/android/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+        "https://raw.githubusercontent.com/G-Ray/pikatorrent/main/screenshots/mobile-dark.png",
+        "https://raw.githubusercontent.com/G-Ray/pikatorrent/main/screenshots/mobile-light.png"
+      ],
+      "tintColor": "0A7EA4",
+      "category": "networking",
+      "versions": [
+        {
+          "version": "0.15.0",
+          "date": "2026-01-11",
+          "size": 38053348,
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
+      "name": "Piko",
+      "bundleIdentifier": "dev.piko.pikpak.ios",
+      "developerName": "NihilDigit",
+      "subtitle": "PikPak客户端",
+      "localizedDescription": "Piko 是开源 PikPak 网盘客户端。",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/dev.piko.pikpak.ios.png",
+      "tintColor": "#0A84FF",
+      "category": "Utilities",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-21",
+          "size": 76612813,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -5518,6 +6302,25 @@
       ]
     },
     {
+      "name": "qBitController",
+      "bundleIdentifier": "dev.bartuzen.qbitcontroller",
+      "developerName": "Bartuzen",
+      "subtitle": "qBittorrent遥控",
+      "localizedDescription": "qBitController 是开源 qBittorrent 远程控制应用。",
+      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/qBitController.webp",
+      "screenshotURLs": [],
+      "tintColor": "5389C7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-07-28",
+          "size": 18243979,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Quake",
       "bundleIdentifier": "com.rebelancap.vkquake",
       "developerName": "rebelancap",
@@ -5865,6 +6668,27 @@
       ]
     },
     {
+      "name": "Robrix",
+      "bundleIdentifier": "rs.robius.robrix",
+      "developerName": "project-robius",
+      "subtitle": "Matrix聊天客户端",
+      "localizedDescription": "Robrix 是开源 Matrix 聊天客户端，Rust 编写。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/rs.robius.robrix.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/project-robius/files@d0568f947298ef0e4dae54f5bc6a839532a499ad/robrix_screenshots/iphone_rooms_list_dark.webp"
+      ],
+      "tintColor": "#676dc0",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-17T00:38:37Z",
+          "size": 66656053,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Roost",
       "bundleIdentifier": "yes.computer.roost",
       "developerName": "yescomputer",
@@ -6068,6 +6892,27 @@
           "date": "2026-12-24T06:39:16Z",
           "size": 75423945,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Session",
+      "bundleIdentifier": "com.loki-project.loki-messenger",
+      "developerName": "session-foundation",
+      "subtitle": "去中心化加密聊天",
+      "localizedDescription": "Session 是开源去中心化加密即时通讯应用，洋葱路由保护隐私。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.loki-project.loki-messenger.png",
+      "screenshotURLs": [
+        "https://i.imgur.com/Ioub5bx.png"
+      ],
+      "tintColor": "#06d070",
+      "category": "social",
+      "versions": [
+        {
+          "version": "2.15.10",
+          "date": "2026-12-18T17:40:39Z",
+          "size": 58604296,
+          "minOSVersion": "15.6"
         }
       ]
     },
@@ -6626,6 +7471,24 @@
       ]
     },
     {
+      "name": "Swimble",
+      "bundleIdentifier": "com.swimble.Swimble.mobile",
+      "developerName": "jurek-zsl",
+      "subtitle": "Mumble语音客户端",
+      "localizedDescription": "Swimble 是开源 Mumble 语音聊天客户端。",
+      "iconURL": "https://github.com/jurek-zsl.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-24T16:43:34Z",
+          "size": 10785930,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Swipt",
       "bundleIdentifier": "io.nekohasekai.swipt",
       "developerName": "nekohasekai",
@@ -6645,6 +7508,25 @@
           "date": "2026-12-13T01:25:46Z",
           "size": 65666672,
           "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Synkplay",
+      "bundleIdentifier": "com.yuroyami.syncplay.iosApp",
+      "developerName": "yuroyami",
+      "subtitle": "同步观影应用",
+      "localizedDescription": "Synkplay 是开源 Syncplay 客户端，多人同步播放视频。",
+      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/Synkplay.webp",
+      "screenshotURLs": [],
+      "tintColor": "FF5722",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "0.26.0",
+          "date": "2026-10-01",
+          "size": 94047950,
+          "minOSVersion": "14.1"
         }
       ]
     },
@@ -7000,6 +7882,31 @@
       ]
     },
     {
+      "name": "UniSSH",
+      "bundleIdentifier": "me.goduni.unissh",
+      "developerName": "goduni",
+      "subtitle": "SSH客户端",
+      "localizedDescription": "UniSSH 是开源跨平台 SSH 客户端，加密同步保险库。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/me.goduni.unissh.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/goduni/unissh@main/docs/screenshots/hosts-dark.png",
+        "https://cdn.jsdelivr.net/gh/goduni/unissh@main/docs/screenshots/sftp-dark.png",
+        "https://cdn.jsdelivr.net/gh/goduni/unissh@main/docs/screenshots/broadcast-dark.png",
+        "https://cdn.jsdelivr.net/gh/goduni/unissh@main/docs/screenshots/fleet-exec-dark.png",
+        "https://cdn.jsdelivr.net/gh/goduni/unissh@main/docs/screenshots/admin-dark.png"
+      ],
+      "tintColor": "#8b5beb",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "0.7.1",
+          "date": "2026-10-31T22:25:51Z",
+          "size": 13167392,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "UTM",
       "bundleIdentifier": "com.utmapp.UTM",
       "developerName": "osy",
@@ -7066,6 +7973,30 @@
           "version": "1.6.7",
           "date": "2025-02-28T12:00:00+04:00",
           "size": 20863158
+        }
+      ]
+    },
+    {
+      "name": "Veeb",
+      "bundleIdentifier": "dev.vita3k.Vita3KIos",
+      "developerName": "veebteam",
+      "subtitle": "PS Vita模拟器",
+      "localizedDescription": "Veeb 是开源实验性 PS Vita 模拟器，需自备正版游戏文件。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/dev.vita3k.Vita3KIos.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/veebteam/Veeb@main/_readme/screenshots/killzone_mercenary.PNG",
+        "https://cdn.jsdelivr.net/gh/veebteam/Veeb@main/_readme/screenshots/ys_viii.PNG",
+        "https://cdn.jsdelivr.net/gh/veebteam/Veeb@main/_readme/screenshots/zero_escape_1.PNG",
+        "https://cdn.jsdelivr.net/gh/veebteam/Veeb@main/_readme/screenshots/senran_kagura_estival.PNG"
+      ],
+      "tintColor": "#586aaf",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-10-01T19:05:57Z",
+          "size": 20219082,
+          "minOSVersion": "26.0"
         }
       ]
     },
@@ -7496,6 +8427,47 @@
       ]
     },
     {
+      "name": "Yaabsa",
+      "bundleIdentifier": "de.vito0912.yaabsa",
+      "developerName": "Vito0912",
+      "subtitle": "Audiobookshelf客户端",
+      "localizedDescription": "Yaabsa 是开源有声书客户端，连接自有 Audiobookshelf 服务器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/de.vito0912.yaabsa.png",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Vito0912/yaabsa@master/.github/images/mobile-full.webp",
+        "https://cdn.jsdelivr.net/gh/Vito0912/yaabsa@master/.github/images/mobile-minimalistic.webp",
+        "https://cdn.jsdelivr.net/gh/Vito0912/yaabsa@master/.github/images/mobile-minimalistic-menu.webp"
+      ],
+      "tintColor": "#4562ec",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.19.0",
+          "date": "2026-12-12T15:31:39Z",
+          "size": 25149087,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
+      "name": "YatseRemote",
+      "bundleIdentifier": "com.bpawnzz.yatseremote",
+      "developerName": "bpawnzZ",
+      "subtitle": "Kodi遥控器",
+      "localizedDescription": "YatseRemote 是开源 Kodi 远程控制应用。",
+      "iconURL": "https://github.com/bpawnzZ.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-17T15:53:39Z",
+          "size": 3525639,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Yattee",
       "bundleIdentifier": "stream.yattee.app",
       "developerName": "yattee",
@@ -7821,6 +8793,24 @@
           "version": "0.1.3",
           "date": "2026-12-20T10:14:16Z",
           "size": 31287896,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "弦外 Overtone",
+      "bundleIdentifier": "com.aritxonly.MeloX",
+      "developerName": "AritxOnly",
+      "subtitle": "音乐播放器",
+      "localizedDescription": "弦外 Overtone 是开源音乐播放器，重新设计音乐库与播放界面。",
+      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.aritxonly.MeloX.png",
+      "tintColor": "#0A84FF",
+      "category": "Music",
+      "versions": [
+        {
+          "version": "1.4.1.17",
+          "date": "2026-12-01",
+          "size": 38396131,
           "minOSVersion": "26.0"
         }
       ]

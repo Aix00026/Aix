@@ -206,6 +206,25 @@
   .modal li{margin-bottom:4px}
   .modal b{color:var(--text)}
   [hidden]{display:none !important}
+  body{padding-bottom:calc(env(safe-area-inset-bottom) + 76px)}
+  .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;
+    background:var(--header);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+    border-top:1px solid var(--border);padding:6px 8px calc(env(safe-area-inset-bottom) + 6px)}
+  .tabbar button{flex:1;border:0;background:none;color:var(--muted);cursor:pointer;
+    font:inherit;font-size:12px;font-weight:600;padding:5px 0 2px;border-radius:12px;
+    display:flex;flex-direction:column;align-items:center;gap:2px}
+  .tabbar button .tab-icon{font-size:21px;line-height:1.1}
+  .tabbar button.active{color:var(--accent)}
+  .page-head{margin:14px 2px 4px}
+  .page-head h2{margin:0;font-size:22px}
+  .page-head p{color:var(--muted);font-size:13px;line-height:1.6;margin:5px 0 0}
+  .doc{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px;margin-top:14px}
+  .doc h3{margin:0 0 4px;font-size:17px}
+  .doc h4{margin:16px 0 6px;font-size:15px}
+  .doc p,.doc li{color:var(--muted);font-size:14px;line-height:1.7}
+  .doc ol,.doc ul{margin:6px 0;padding-left:20px}
+  .doc li{margin-bottom:4px}
+  .doc b{color:var(--text)}
   @media (min-width:760px){
     body{padding-right:0}
     nav.index{right:max(8px, calc(50% - 420px))}
@@ -218,7 +237,8 @@
     <img class="source-icon" src="icon.jpg" alt="Aix 图标">
     <h1>Aix</h1>
   </div>
-  <p class="sub">开源 iOS 应用 · 中文简介 · 每日自动更新<br>先逛逛看：239 个应用免费预览，点下载或添加源时再激活。按住右边字母上下滑动快速找软件。</p>
+  <p class="sub">开源 iOS 应用 · 中文简介 · 每日自动更新<br>239 个应用免费预览，点下载或添加源时再激活。</p>
+  <div id="apps-head">
   <div class="ticker" id="ticker" aria-label="购买动态">
     <div class="ticker-track" id="ticker-track"><span>239 个开源应用 · 中文简介 · 每日自动更新 · 一卡一机</span></div>
   </div>
@@ -227,11 +247,16 @@
     <button class="copy" id="copy" type="button" hidden>复制源网址</button>
     <button class="logout" id="logout" type="button">激活</button>
   </div>
+  </div>
 </header>
 
 <main>
+ <div class="page" id="page-apps">
   <div class="status" id="status">正在加载应用…</div>
   <div id="list"></div>
+ </div>
+ <div class="page" id="page-activate" hidden>
+  <div class="page-head"><h2>激活</h2><p>获取设备ID、输入卡密绑定本机、拿专属源地址，都在这里。</p></div>
   <div class="gate" id="gate">
     <div class="gate-msg" id="gate-msg"></div>
     <div class="gate-card" id="source-panel" hidden>
@@ -245,21 +270,6 @@
       </div>
     </div>
 
-    <button class="tutorial-btn" id="open-tutorial" type="button">不会装描述文件？点我看教程</button>
-    <button class="tutorial-btn" id="open-signers" type="button" style="background:var(--chip);color:var(--text)">免费签名安装（自己的 Apple ID · 7 天）</button>
-    <div class="gate-card" id="price-card">
-      <h3>卡密价格</h3>
-      <p>239 个开源应用、中文简介、每日自动更新。预览免费看，网页卡激活后下载，源卡添加源到签名软件，<b>双卡不互通</b>；每张卡只绑一台设备，换设备需联系管理员。证书自备，不含破解应用，卖的是整理与更新维护。</p>
-      <div class="price-grid">
-        <div class="price-item"><div class="p-name">网页天卡</div><div class="p-val">¥3</div></div>
-        <div class="price-item"><div class="p-name">网页月卡</div><div class="p-val">¥9.9</div></div>
-        <div class="price-item"><div class="p-name">源月卡</div><div class="p-val">¥19.9</div></div>
-        <div class="price-item hot"><div class="p-name">双卡月卡 <span class="p-tag">推荐</span></div><div class="p-val">¥24.9</div></div>
-        <div class="price-item"><div class="p-name">双卡年卡</div><div class="p-val">¥99</div></div>
-        <div class="price-item"><div class="p-name">双卡永久</div><div class="p-val">¥199</div></div>
-      </div>
-      <p style="margin:0">购买：先在下方获取设备ID，把ID发给卖家付款，卡密预绑你的设备。分享卡密或源地址会被冻结。</p>
-    </div>
     <div class="gate-card" id="device-card">
       <h3>获取我的设备ID</h3>
       <p>还没买卡密？先拿设备ID：点下面按钮下载描述文件，去「设置」顶部点已下载的描述文件安装（显示未验证是正常的，点安装并输入锁屏密码），装完自动跳回本页显示你的设备ID。把这个ID发给卖家购买卡密，卡密就绑这台设备。请在 Safari 打开本页操作。</p>
@@ -286,13 +296,10 @@
       <button class="gate-btn" id="bind-source" type="button">绑定本机拿源地址</button>
     </div>
   </div>
-</main>
-
-<nav class="index" id="index" aria-label="按字母查找"></nav>
-
-
-<div class="modal-mask" id="tutorial-mask" hidden>
-  <div class="modal" role="dialog" aria-label="描述文件安装教程">
+ </div>
+ <div class="page" id="page-tutorial" hidden>
+  <div class="page-head"><h2>教程</h2><p>描述文件怎么装、没有证书怎么免费签名，照着一步步来。</p></div>
+  <div class="doc" id="tutorial-doc">
     <h3>描述文件安装教程</h3>
     <p>获取设备ID和绑卡都要装一次描述文件，跟着下面做，一分钟搞定。</p>
     <h4>绑卡（有卡密时）</h4>
@@ -318,12 +325,8 @@
       <li><b>设置里找不到已下载描述文件</b>：描述文件下载后 8 分钟内要安装，过期就回本页重新下载。</li>
       <li><b>提示卡已绑定其他设备</b>：一张卡只绑一台，换手机联系管理员解绑。</li>
     </ul>
-    <button class="gate-btn" id="close-tutorial" type="button">知道了</button>
   </div>
-</div>
-
-<div class="modal-mask" id="signers-mask" hidden>
-  <div class="modal" role="dialog" aria-label="免费签名安装教程">
+<div class="doc" id="signers-doc">
     <h3>免费签名安装</h3>
     <p>没有证书也能装：用<b>你自己的 Apple ID</b> 免费签名，有效期 <b>7 天</b>，到期打开签名软件点续签/重签即可；免费 ID 同时最多装 <b>3 个</b>应用。这里只放开源签名软件的官方链接，<b>不提供共享证书/他人证书</b>，别用陌生人发的证书，容易掉签还不安全。</p>
     <h4>签名软件（官方最新版，每日自动检查更新）</h4>
@@ -343,9 +346,41 @@
       <li><b>签名软件本身掉签/打不开</b>：回来刷新本页，这里每日检查官方最新版，下载最新版重装再签。</li>
       <li>续签时尽量连着 Wi-Fi；AltStore 续签需电脑开着 AltServer 且同一网络。</li>
     </ul>
-    <button class="gate-btn" id="close-signers" type="button">知道了</button>
   </div>
-</div>
+ </div>
+ <div class="page" id="page-buy" hidden>
+  <div class="page-head"><h2>购买</h2><p>预览免费看，激活下载和添加源才需要卡密。</p></div>
+  <div class="gate">
+    <div class="gate-card" id="price-card">
+      <h3>卡密价格</h3>
+      <p>239 个开源应用、中文简介、每日自动更新。预览免费看，网页卡激活后下载，源卡添加源到签名软件，<b>双卡不互通</b>；每张卡只绑一台设备，换设备需联系管理员。证书自备，不含破解应用，卖的是整理与更新维护。</p>
+      <div class="price-grid">
+        <div class="price-item"><div class="p-name">网页天卡</div><div class="p-val">¥3</div></div>
+        <div class="price-item"><div class="p-name">网页月卡</div><div class="p-val">¥9.9</div></div>
+        <div class="price-item"><div class="p-name">源月卡</div><div class="p-val">¥19.9</div></div>
+        <div class="price-item hot"><div class="p-name">双卡月卡 <span class="p-tag">推荐</span></div><div class="p-val">¥24.9</div></div>
+        <div class="price-item"><div class="p-name">双卡年卡</div><div class="p-val">¥99</div></div>
+        <div class="price-item"><div class="p-name">双卡永久</div><div class="p-val">¥199</div></div>
+      </div>
+      <p style="margin:0">购买：先到「激活」页获取设备ID，把ID发给卖家付款，卡密预绑你的设备。分享卡密或源地址会被冻结。</p>
+    </div>
+    <button class="tutorial-btn" id="buy-get-device" type="button">先获取设备ID去购买</button>
+  </div>
+ </div>
+</main>
+<nav class="tabbar" id="tabbar" aria-label="页面导航">
+  <button type="button" data-tab="apps" class="active"><span class="tab-icon">▦</span>软件</button>
+  <button type="button" data-tab="activate"><span class="tab-icon">🔑</span>激活</button>
+  <button type="button" data-tab="tutorial"><span class="tab-icon">📖</span>教程</button>
+  <button type="button" data-tab="buy"><span class="tab-icon">🛒</span>购买</button>
+</nav>
+
+<nav class="index" id="index" aria-label="按字母查找"></nav>
+
+
+
+
+
 
 <script>
 (function(){
@@ -362,6 +397,27 @@
   var apps = [];
   var unlocked = false; // 网页卡激活后才有下载链接
   var indexButtons = {};
+  var currentTab = "apps";
+  var appsScrollY = 0;
+  function showTab(name){
+    if (currentTab === "apps") appsScrollY = window.scrollY;
+    currentTab = name;
+    ["apps","activate","tutorial","buy"].forEach(function(t){
+      document.getElementById("page-" + t).hidden = t !== name;
+    });
+    document.querySelectorAll("#tabbar button").forEach(function(b){
+      b.classList.toggle("active", b.dataset.tab === name);
+    });
+    document.getElementById("apps-head").hidden = name !== "apps";
+    indexEl.hidden = name !== "apps";
+    document.body.style.paddingRight = name === "apps" ? "" : "0";
+    if (name === "tutorial" && typeof loadSigners === "function") loadSigners();
+    window.scrollTo(0, name === "apps" ? appsScrollY : 0);
+    if (name === "apps") updateActive();
+  }
+  document.querySelectorAll("#tabbar button").forEach(function(b){
+    b.addEventListener("click", function(){ showTab(b.dataset.tab); });
+  });
 
   function esc(s){
     return String(s == null ? "" : s)
@@ -500,8 +556,8 @@
     });
     listEl.querySelectorAll(".activate-download").forEach(function(btn){
       btn.addEventListener("click", function(){
-        gateMsg("下载需要先激活：先在下方获取设备ID发给卖家购买网页卡（或双卡），拿到卡密后输入绑定本机即可解锁下载。已有卡密直接在下方输入。", false);
-        document.getElementById("price-card").scrollIntoView({behavior:"smooth", block:"start"});
+        gateMsg("下载需要先激活：先获取设备ID发给卖家购买网页卡（或双卡），拿到卡密后输入绑定本机即可解锁下载。已有卡密直接在下面输入。价格在「购买」页。", false);
+        showTab("activate");
       });
     });
     updateActive();
@@ -531,20 +587,7 @@
   searchEl.addEventListener("input", render);
 
 
-  // ---------- 教程弹窗 ----------
-  var tutorialMask = document.getElementById("tutorial-mask");
-  document.getElementById("open-tutorial").addEventListener("click", function(){
-    tutorialMask.hidden = false;
-  });
-  document.getElementById("close-tutorial").addEventListener("click", function(){
-    tutorialMask.hidden = true;
-  });
-  tutorialMask.addEventListener("click", function(e){
-    if (e.target === tutorialMask) tutorialMask.hidden = true;
-  });
-
   // ---------- 免费签名清单（signers.json 动态加载，每日更新防掉签） ----------
-  var signersMask = document.getElementById("signers-mask");
   var signersLoaded = false;
   function loadSigners(){
     fetch("signers.json", { cache: "no-store" })
@@ -569,10 +612,6 @@
           "<p>清单加载失败，刷新本页再试。官方仓库：AltStore / SideStore / Feather / Ksign（GitHub 搜索同名）。</p>";
       });
   }
-  document.getElementById("open-signers").addEventListener("click", function(){
-    signersMask.hidden = false;
-    loadSigners(); // 每次打开都拉最新，防掉签
-  });
   document.getElementById("close-signers").addEventListener("click", function(){
     signersMask.hidden = true;
   });
@@ -644,10 +683,8 @@
   function hasWeb(){ return !!(read("aix-web-key") && read("aix-wt")); }
 
   function showGate(){
-    // 预览模式：列表照常看，激活区在列表下方
     gateEl.hidden = false;
     toolsEl.hidden = false;
-    indexEl.hidden = false;
     statusEl.hidden = false;
     document.getElementById("logout").textContent = "激活";
     if (!apps.length) loadPreview();
@@ -663,9 +700,8 @@
     document.getElementById("source-key").value = read("aix-source-key");
   }
   function showList(){
-    gateEl.hidden = true;
+    gateEl.hidden = false;
     toolsEl.hidden = false;
-    indexEl.hidden = false;
     statusEl.hidden = false;
     document.getElementById("logout").textContent = "退出";
     copyBtn.hidden = !hasSource(); // 网页卡用户看不到源地址
@@ -682,7 +718,7 @@
     statusEl.textContent = "正在加载应用…";
     fetch("preview.json", { cache: "no-store" })
       .then(function(r){ if (!r.ok) throw new Error("preview"); return r.json(); })
-      .then(function(data){ if (!unlocked){ apps = sortApps(data); render(); if (gateMsgEl.textContent) gateEl.scrollIntoView({block:"start"}); } })
+      .then(function(data){ if (!unlocked){ apps = sortApps(data); render(); } })
       .catch(function(){
         statusEl.className = "status error";
         statusEl.textContent = "应用列表加载失败，刷新一下试试。";
@@ -720,7 +756,7 @@
       else { store("aix-source-key", key); store("aix-st", pendingToken); }
       drop("aix-pending-token"); drop("aix-pending-type"); drop("aix-pending-key");
       if (hasWeb()) loadList();
-      else { showGate(); gateMsg("配对成功，专属源地址在下方。", false); document.getElementById("source-panel").scrollIntoView({block:"start"}); }
+      else { showGate(); showTab("activate"); gateMsg("配对成功，专属源地址在下面。", false); }
       return;
     }
     btn.disabled = true;
@@ -754,14 +790,14 @@
   });
   document.getElementById("logout").addEventListener("click", function(){
     if (!unlocked){
-      gateMsg("在下方获取设备ID购买，或输入已有卡密绑定激活。", false);
-      document.getElementById("price-card").scrollIntoView({behavior:"smooth", block:"start"});
+      gateMsg("获取设备ID购买，或输入已有卡密绑定激活。价格在「购买」页。", false);
+      showTab("activate");
       return;
     }
     drop("aix-web-key"); drop("aix-wt");
     unlocked = false;
     apps = [];
-    gateMsg("已退出网页卡，回到预览模式。源卡地址（如有）仍保留在下方。", false);
+    gateMsg("已退出网页卡，回到预览模式。源卡地址（如有）仍保留在激活页。", false);
     showGate();
   });
 
@@ -785,6 +821,10 @@
       ta.remove();
     }
   }
+  document.getElementById("buy-get-device").addEventListener("click", function(){
+    showTab("activate");
+    document.getElementById("device-card").scrollIntoView({block:"start"});
+  });
   copyBtn.addEventListener("click", function(){
     if (hasSource()) copyText(sourceUrl(), this);
   });
@@ -808,12 +848,14 @@
     }).then(function(data){
       unlocked = true;
       apps = sortApps(data);
+      showTab("apps");
       render();
     }).catch(function(e){
       drop("aix-wt"); // 凭证失效清掉，卡密保留方便重新绑定
       unlocked = false;
       apps = [];
       showGate();
+      showTab("activate");
       gateMsg(errText(e) + "。重新点「绑定本机激活下载」即可，预览可继续看。", true);
     });
   }
@@ -830,15 +872,14 @@
     }
     if (q.get("device_error")){
       history.replaceState(null, "", location.pathname);
-      showGate();
+      showGate(); showTab("activate");
       gateMsg("没拿到设备ID，重新点「下载描述文件获取设备ID」试一次。", true);
       return;
     }
     if (!bound && deviceId){
       history.replaceState(null, "", location.pathname);
-      showGate();
+      showGate(); showTab("activate");
       gateMsg("这是你的设备ID，复制后发给卖家购买卡密。", false);
-      document.getElementById("device-card").scrollIntoView({block:"start"});
       return;
     }
     if (bound){
@@ -855,7 +896,7 @@
             // 换了浏览器跳回、本地没存卡密：让用户重输同一张卡配对
             store("aix-pending-token", q.get("wt"));
             store("aix-pending-type", "web");
-            showGate();
+            showGate(); showTab("activate");
             gateMsg("绑定成功。再输入一次同一张网页卡，点绑定完成配对。", false);
             return;
           }
@@ -866,18 +907,18 @@
           } else {
             store("aix-pending-token", q.get("st"));
             store("aix-pending-type", "source");
-            showGate();
+            showGate(); showTab("activate");
             gateMsg("绑定成功。再输入一次同一张源卡，点绑定完成配对。", false);
             return;
           }
         }
         drop("aix-pending-key"); drop("aix-pending-type"); drop("aix-pending-token");
         if (hasWeb()){ loadList(); return; }
-        showGate();
-        gateMsg("绑定成功，专属源地址在下方，复制后添加到签名软件。绑定设备ID也在上方显示。", false);
+        showGate(); showTab("activate");
+        gateMsg("绑定成功，专属源地址在下面，复制后添加到签名软件。", false);
         return;
       }
-      showGate();
+      showGate(); showTab("activate");
       gateMsg(bound === "conflict"
         ? "这张卡已绑定其他设备，一张卡只能绑一台。换设备需联系管理员解绑。"
         : "绑定没成功，重新试一次。", true);

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""每日更新叶一恒的 AltStore 源。
+"""每日更新 Aix AltStore 源。
 
 1. 拉取多个免费开源源，合并新增应用（跳过黑名单里的改版/破解类应用），
    并用上游较新的版本信息刷新已有条目；已有中文说明不被上游英文覆盖，
@@ -14,6 +14,7 @@ import sys
 import urllib.request
 
 SOURCE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "source.json")
+SOURCE_NAME = "Aix"
 SOURCE_ICON_URL = "https://raw.githubusercontent.com/Aix00026/Aix/main/icon.jpg"
 # 每日合并的免费开源源：(网址, 只收这些应用名或 None=全收, 额外屏蔽名)
 UPSTREAM_SOURCES = [
@@ -96,11 +97,13 @@ def version_from_tag(tag):
 def main():
     with open(SOURCE_PATH, encoding="utf-8") as f:
         source = json.load(f)
+    changed_icon = False
+    if source.get("name") != SOURCE_NAME:
+        source["name"] = SOURCE_NAME
+        changed_icon = True
     if source.get("iconURL") != SOURCE_ICON_URL:
         source["iconURL"] = SOURCE_ICON_URL
         changed_icon = True
-    else:
-        changed_icon = False
     apps = source["apps"]
     by_bundle = {a["bundleIdentifier"]: a for a in apps}
     changed = changed_icon

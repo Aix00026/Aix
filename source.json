@@ -1,7 +1,7 @@
 {
-  "name": "叶一恒的源",
+  "name": "Aix",
   "subtitle": "收录开源 iOS 应用，每日自动更新",
-  "description": "叶一恒的 AltStore 源：收录 GitHub 上开源 iOS 应用的正式发布 IPA，每日自动检查更新。只收录开源免费应用，不收录破解付费应用。",
+  "description": "Aix AltStore 源：收录 GitHub 上开源 iOS 应用的正式发布 IPA，每日自动检查更新。只收录开源免费应用，不收录破解付费应用。",
   "iconURL": "https://raw.githubusercontent.com/Aix00026/Aix/main/icon.jpg",
   "website": "https://github.com/Aix00026/Aix",
   "tintColor": "#3B82F6",
@@ -5874,7 +5874,7 @@
   ],
   "news": [
     {
-      "title": "叶一恒的源上线",
+      "title": "Aix 上线",
       "identifier": "aix-source-launch-20261225",
       "caption": "源已上线，共收录 145 个开源 iOS 应用，每日自动更新。",
       "date": "2026-12-25T10:00:00Z",

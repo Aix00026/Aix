@@ -167,6 +167,44 @@
     flex:none; border:0; border-radius:11px; cursor:pointer; background:var(--chip);
     color:var(--muted); padding:10px 12px; font-size:14px;
   }
+
+  .ticker{
+    margin:0 0 10px; border-radius:999px; background:var(--chip);
+    overflow:hidden; white-space:nowrap; font-size:12.5px; color:var(--muted);
+    padding:6px 0; -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+            mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+  }
+  .ticker-track{display:inline-block; padding-left:100%; animation:ticker-move 28s linear infinite}
+  .ticker-track span{margin-right:36px}
+  .ticker-track b{color:var(--accent); font-weight:600}
+  @keyframes ticker-move{from{transform:translateX(0)} to{transform:translateX(-100%)}}
+  .price-grid{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px}
+  .price-item{background:var(--chip); border-radius:12px; padding:10px 12px}
+  .price-item .p-name{font-size:13px; color:var(--muted)}
+  .price-item .p-val{font-size:19px; font-weight:700; margin-top:2px}
+  .price-item.hot{outline:1.5px solid var(--accent)}
+  .price-item .p-tag{font-size:11px; color:var(--accent); font-weight:600}
+  .tutorial-btn{
+    width:100%; border:0; border-radius:13px; cursor:pointer; padding:13px 14px;
+    background:var(--accent); color:var(--accent-text);
+    font-size:16px; font-weight:700;
+  }
+  .tutorial-btn:active{opacity:.75}
+  .modal-mask{
+    position:fixed; inset:0; z-index:60; background:rgba(0,0,0,.55);
+    display:flex; align-items:flex-end; justify-content:center;
+  }
+  .modal{
+    background:var(--card); color:var(--text); width:100%; max-width:560px;
+    max-height:88dvh; overflow-y:auto; border-radius:20px 20px 0 0;
+    padding:18px 18px calc(env(safe-area-inset-bottom) + 20px);
+  }
+  .modal h3{margin:0 0 4px; font-size:18px}
+  .modal h4{margin:16px 0 6px; font-size:15px}
+  .modal p,.modal li{color:var(--muted); font-size:14px; line-height:1.7}
+  .modal ol,.modal ul{margin:6px 0; padding-left:20px}
+  .modal li{margin-bottom:4px}
+  .modal b{color:var(--text)}
   [hidden]{display:none !important}
   @media (min-width:760px){
     body{padding-right:0}
@@ -181,6 +219,9 @@
     <h1>Aix</h1>
   </div>
   <p class="sub">开源 iOS 应用 · 中文简介 · 每日自动更新<br>按住右边字母上下滑动快速找软件，点应用看说明和下载。</p>
+  <div class="ticker" id="ticker" aria-label="购买动态">
+    <div class="ticker-track" id="ticker-track"><span>233 个开源应用 · 中文简介 · 每日自动更新 · 一卡一机</span></div>
+  </div>
   <div class="tools" id="tools" hidden>
     <input class="search" id="search" type="search" placeholder="搜索应用名或用途" autocomplete="off">
     <button class="copy" id="copy" type="button" hidden>复制源网址</button>
@@ -200,6 +241,21 @@
         <button class="gate-btn" id="copy-source" type="button">复制源网址</button>
         <button class="gate-btn plain" id="renew-source" type="button">重新绑定续期</button>
       </div>
+    </div>
+
+    <button class="tutorial-btn" id="open-tutorial" type="button">不会装描述文件？点我看教程</button>
+    <div class="gate-card" id="price-card">
+      <h3>卡密价格</h3>
+      <p>233 个开源应用、中文简介、每日自动更新。网页卡看列表，源卡添加源到签名软件，<b>双卡不互通</b>；每张卡只绑一台设备，换设备需联系管理员。证书自备，不含破解应用，卖的是整理与更新维护。</p>
+      <div class="price-grid">
+        <div class="price-item"><div class="p-name">网页天卡</div><div class="p-val">¥3</div></div>
+        <div class="price-item"><div class="p-name">网页月卡</div><div class="p-val">¥9.9</div></div>
+        <div class="price-item"><div class="p-name">源月卡</div><div class="p-val">¥19.9</div></div>
+        <div class="price-item hot"><div class="p-name">双卡月卡 <span class="p-tag">推荐</span></div><div class="p-val">¥24.9</div></div>
+        <div class="price-item"><div class="p-name">双卡年卡</div><div class="p-val">¥99</div></div>
+        <div class="price-item"><div class="p-name">双卡永久</div><div class="p-val">¥199</div></div>
+      </div>
+      <p style="margin:0">购买：先在下方获取设备ID，把ID发给卖家付款，卡密预绑你的设备。分享卡密或源地址会被冻结。</p>
     </div>
     <div class="gate-card" id="device-card">
       <h3>获取我的设备ID</h3>
@@ -232,6 +288,38 @@
 </main>
 
 <nav class="index" id="index" aria-label="按字母查找" hidden></nav>
+
+
+<div class="modal-mask" id="tutorial-mask" hidden>
+  <div class="modal" role="dialog" aria-label="描述文件安装教程">
+    <h3>描述文件安装教程</h3>
+    <p>获取设备ID和绑卡都要装一次描述文件，跟着下面做，一分钟搞定。</p>
+    <h4>绑卡（有卡密时）</h4>
+    <ol>
+      <li>用 <b>Safari</b> 打开本页（别用微信内置浏览器）。</li>
+      <li>在网页卡或源卡输入框填卡密，点「绑定本机」按钮。</li>
+      <li>弹出下载提示时点<b>「允许」</b>下载描述文件。</li>
+      <li>打开手机<b>「设置」</b>，顶部会出现「已下载描述文件」，点进去。</li>
+      <li>点右上角<b>「安装」</b>，输入锁屏密码，再点一次安装确认。</li>
+      <li>装完自动跳回本页：网页卡直接看列表，源卡显示你的专属源地址。</li>
+    </ol>
+    <h4>获取设备ID（买卡前）</h4>
+    <ol>
+      <li>Safari 打开本页，点「下载描述文件获取设备ID」。</li>
+      <li>同样去「设置」顶部安装，输锁屏密码。</li>
+      <li>自动跳回本页显示设备ID，点复制发给卖家即可。</li>
+    </ol>
+    <h4>常见问题</h4>
+    <ul>
+      <li><b>显示红色「未验证」</b>：正常现象，描述文件没签名都这样，点安装就行。它只读取设备ID，不装 VPN、不装证书、不限制手机，装完不留驻。</li>
+      <li><b>点按钮没反应/下载不了</b>：多半是用了微信或其它 App 内置浏览器，复制网址到 Safari 打开再试。</li>
+      <li><b>装完没跳回网页</b>：手动切回 Safari 刷新本页；还不行就重新点一次绑定。</li>
+      <li><b>设置里找不到已下载描述文件</b>：描述文件下载后 8 分钟内要安装，过期就回本页重新下载。</li>
+      <li><b>提示卡已绑定其他设备</b>：一张卡只绑一台，换手机联系管理员解绑。</li>
+    </ul>
+    <button class="gate-btn" id="close-tutorial" type="button">知道了</button>
+  </div>
+</div>
 
 <script>
 (function(){
@@ -406,6 +494,43 @@
   }, {passive:true});
 
   searchEl.addEventListener("input", render);
+
+
+  // ---------- 教程弹窗 ----------
+  var tutorialMask = document.getElementById("tutorial-mask");
+  document.getElementById("open-tutorial").addEventListener("click", function(){
+    tutorialMask.hidden = false;
+  });
+  document.getElementById("close-tutorial").addEventListener("click", function(){
+    tutorialMask.hidden = true;
+  });
+  tutorialMask.addEventListener("click", function(e){
+    if (e.target === tutorialMask) tutorialMask.hidden = true;
+  });
+
+  // ---------- 购买动态飘条（后端真实发卡记录，脱敏） ----------
+  function agoText(iso){
+    var t = new Date(iso).getTime();
+    if (!t) return "";
+    var mins = Math.max(0, Math.floor((Date.now() - t) / 60000));
+    if (mins < 1) return "刚刚";
+    if (mins < 60) return mins + "分钟前";
+    var hours = Math.floor(mins / 60);
+    if (hours < 24) return hours + "小时前";
+    return Math.floor(hours / 24) + "天前";
+  }
+  fetch(WEB_EP + "?action=recent-sales", { cache: "no-store" })
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      var sales = (d && d.sales) || [];
+      if (!sales.length) return; // 无真实记录时保留默认真实文案
+      var html = sales.map(function(s){
+        return "<span><b>" + esc(s.buyer) + "</b> 已购买 " + esc(s.product) +
+               (agoText(s.created_at) ? " · " + agoText(s.created_at) : "") + "</span>";
+      }).join("");
+      document.getElementById("ticker-track").innerHTML = html;
+    })
+    .catch(function(){ /* 拉不到就保留默认文案 */ });
 
   // ---------- 卡密门（双卡不互通，一次绑定生效） ----------
   var gateEl = document.getElementById("gate");

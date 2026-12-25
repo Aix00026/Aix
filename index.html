@@ -545,7 +545,7 @@
       ? ("找到 " + shown + " 个应用")
       : ("共 " + apps.length + " 个应用，按 A-Z 排列")) +
       (unlocked ? "" : " · 预览模式，激活后可下载") +
-      (read("aix-device-id") ? (" · 绑定设备ID：" + read("aix-device-id")) : "");
+      (read("aix-device-id") ? (" · 绑定设备ID：****" + read("aix-device-id").slice(-4)) : "");
 
     // 点应用展开/收起说明
     var rows = listEl.querySelectorAll(".row");
@@ -695,7 +695,7 @@
     var boundDeviceEl = document.getElementById("bound-device");
     if (read("aix-device-id")){
       boundDeviceEl.hidden = false;
-      boundDeviceEl.textContent = "绑定设备ID：" + read("aix-device-id");
+      boundDeviceEl.textContent = "绑定设备ID：****" + read("aix-device-id").slice(-4);
     } else boundDeviceEl.hidden = true;
     document.getElementById("web-key").value = read("aix-web-key");
     document.getElementById("source-key").value = read("aix-source-key");

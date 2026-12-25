@@ -155,6 +155,14 @@
   .gate-row{display:flex; gap:8px}
   .gate-row .gate-btn{flex:1}
   .gate-btn.plain{background:var(--chip); color:var(--text)}
+  a.gate-btn{display:block; text-align:center; text-decoration:none}
+  .device-id{
+    width:100%; border:0; outline:0; border-radius:11px; background:var(--chip);
+    color:var(--text); padding:11px 12px; font-size:14px; margin-bottom:10px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    word-break:break-all; user-select:all; -webkit-user-select:all;
+  }
+  .device-meta{color:var(--muted); font-size:13px; margin:0 0 10px}
   .logout{
     flex:none; border:0; border-radius:11px; cursor:pointer; background:var(--chip);
     color:var(--muted); padding:10px 12px; font-size:14px;
@@ -187,10 +195,22 @@
       <h3>你的专属源地址</h3>
       <p>把下面地址添加到签名软件即可。地址与本机绑定、30 天有效，到期回本页用原设备重新绑定续发；分享给别人用会被冻结。</p>
       <textarea class="source-url" id="source-url" rows="3" readonly></textarea>
+      <p class="device-meta" id="bound-device" hidden></p>
       <div class="gate-row">
         <button class="gate-btn" id="copy-source" type="button">复制源网址</button>
         <button class="gate-btn plain" id="renew-source" type="button">重新绑定续期</button>
       </div>
+    </div>
+    <div class="gate-card" id="device-card">
+      <h3>获取我的设备ID</h3>
+      <p>还没买卡密？先拿设备ID：点下面按钮下载描述文件，去「设置」顶部点已下载的描述文件安装（显示未验证是正常的，点安装并输入锁屏密码），装完自动跳回本页显示你的设备ID。把这个ID发给卖家购买卡密，卡密就绑这台设备。请在 Safari 打开本页操作。</p>
+      <div id="device-result" hidden>
+        <textarea class="device-id" id="device-id" rows="2" readonly></textarea>
+        <p class="device-meta" id="device-meta"></p>
+        <button class="gate-btn" id="copy-device" type="button">复制设备ID</button>
+        <p style="margin-top:10px">复制后发给卖家即可。设备ID只显示给你本人，不会存到服务器。</p>
+      </div>
+      <a class="gate-btn" id="get-device" href="https://rbenfaykuxukjcojbves.supabase.co/functions/v1/aix-bind?action=show-profile">下载描述文件获取设备ID</a>
     </div>
     <div class="gate-card" id="web-card">
       <h3>网页卡 · 看应用列表</h3>
@@ -347,9 +367,10 @@
 
     listEl.innerHTML = html || '<div class="status">没找到这个应用，换个关键词试试。</div>';
     statusEl.className = "status";
-    statusEl.textContent = q
+    statusEl.textContent = (q
       ? ("找到 " + shown + " 个应用")
-      : ("共 " + apps.length + " 个应用，按 A-Z 排列");
+      : ("共 " + apps.length + " 个应用，按 A-Z 排列")) +
+      (read("aix-device-id") ? (" · 绑定设备ID：" + read("aix-device-id")) : "");
 
     // 点应用展开/收起说明
     var rows = listEl.querySelectorAll(".row");
@@ -433,6 +454,12 @@
     listEl.innerHTML = "";
     sourcePanel.hidden = !hasSource();
     if (hasSource()) sourceUrlEl.value = sourceUrl();
+    showDevice(read("aix-device-id"), read("aix-device-product"), read("aix-device-version"));
+    var boundDeviceEl = document.getElementById("bound-device");
+    if (read("aix-device-id")){
+      boundDeviceEl.hidden = false;
+      boundDeviceEl.textContent = "绑定设备ID：" + read("aix-device-id");
+    } else boundDeviceEl.hidden = true;
     document.getElementById("web-key").value = read("aix-web-key");
     document.getElementById("source-key").value = read("aix-source-key");
   }
@@ -442,6 +469,16 @@
     indexEl.hidden = false;
     statusEl.hidden = false;
     copyBtn.hidden = !hasSource(); // 网页卡用户看不到源地址
+  }
+
+  function showDevice(id, product, version){
+    var box = document.getElementById("device-result");
+    if (!id){ box.hidden = true; return; }
+    box.hidden = false;
+    document.getElementById("device-id").value = id;
+    var meta = [product, version ? ("iOS " + version) : ""].filter(Boolean).join(" · ");
+    document.getElementById("device-meta").textContent = meta;
+    document.getElementById("get-device").textContent = "重新获取设备ID";
   }
 
   function startBind(key, type, btn){
@@ -520,7 +557,7 @@
       document.body.appendChild(ta);
       ta.select();
       try { document.execCommand("copy"); done(); }
-      catch(e){ window.prompt("长按复制源网址：", text); }
+      catch(e){ window.prompt("长按复制：", text); }
       ta.remove();
     }
   }
@@ -529,6 +566,9 @@
   });
   document.getElementById("copy-source").addEventListener("click", function(){
     copyText(sourceUrl(), this);
+  });
+  document.getElementById("copy-device").addEventListener("click", function(){
+    copyText(document.getElementById("device-id").value, this);
   });
 
   function loadList(){
@@ -559,6 +599,25 @@
   (function init(){
     var q = new URLSearchParams(location.search);
     var bound = q.get("bound");
+    var deviceId = (q.get("device_id") || "").toUpperCase();
+    if (/^[0-9A-F-]{25,40}$/.test(deviceId)){
+      store("aix-device-id", deviceId);
+      store("aix-device-product", q.get("product") || "");
+      store("aix-device-version", q.get("version") || "");
+    }
+    if (q.get("device_error")){
+      history.replaceState(null, "", location.pathname);
+      showGate();
+      gateMsg("没拿到设备ID，重新点「下载描述文件获取设备ID」试一次。", true);
+      return;
+    }
+    if (!bound && deviceId){
+      history.replaceState(null, "", location.pathname);
+      showGate();
+      gateMsg("这是你的设备ID，复制后发给卖家购买卡密。", false);
+      document.getElementById("device-card").scrollIntoView({block:"start"});
+      return;
+    }
     if (bound){
       history.replaceState(null, "", location.pathname);
       if (bound === "ok"){
@@ -592,7 +651,7 @@
         drop("aix-pending-key"); drop("aix-pending-type"); drop("aix-pending-token");
         if (hasWeb()){ loadList(); return; }
         showGate();
-        gateMsg("绑定成功，专属源地址在下方，复制后添加到签名软件。", false);
+        gateMsg("绑定成功，专属源地址在下方，复制后添加到签名软件。绑定设备ID也在上方显示。", false);
         return;
       }
       showGate();

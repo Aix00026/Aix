@@ -127,6 +127,39 @@
   }
   nav.index button.active{color:var(--accent); transform:scale(1.3)}
   nav.index button.disabled{opacity:.28}
+  .gate{max-width:560px; margin:18px auto 0; display:flex; flex-direction:column; gap:14px}
+  .gate-card{background:var(--card); border:1px solid var(--border); border-radius:16px; padding:16px}
+  .gate-card h3{margin:0 0 6px; font-size:17px}
+  .gate-card p{margin:0 0 12px; color:var(--muted); font-size:13px; line-height:1.6}
+  .gate-card .key-input{
+    width:100%; border:0; outline:0; border-radius:11px; background:var(--chip);
+    color:var(--text); padding:11px 12px; font-size:16px; margin-bottom:10px;
+    text-transform:uppercase;
+  }
+  .gate-card .key-input::placeholder{color:var(--muted); text-transform:none}
+  .gate-btn{
+    width:100%; border:0; border-radius:11px; cursor:pointer; background:var(--accent);
+    color:var(--accent-text); padding:11px 14px; font-size:15px; font-weight:600;
+  }
+  .gate-btn:active{opacity:.75}
+  .gate-btn[disabled]{opacity:.5}
+  .gate-msg{display:none; border-radius:12px; padding:11px 13px; font-size:14px; line-height:1.6;
+    background:var(--chip); color:var(--text)}
+  .gate-msg.error{display:block; color:#ff453a}
+  .gate-msg.ok{display:block}
+  .source-url{
+    width:100%; border:0; outline:0; border-radius:11px; background:var(--chip);
+    color:var(--text); padding:11px 12px; font-size:13px; margin-bottom:10px;
+    word-break:break-all;
+  }
+  .gate-row{display:flex; gap:8px}
+  .gate-row .gate-btn{flex:1}
+  .gate-btn.plain{background:var(--chip); color:var(--text)}
+  .logout{
+    flex:none; border:0; border-radius:11px; cursor:pointer; background:var(--chip);
+    color:var(--muted); padding:10px 12px; font-size:14px;
+  }
+  [hidden]{display:none !important}
   @media (min-width:760px){
     body{padding-right:0}
     nav.index{right:max(8px, calc(50% - 420px))}
@@ -140,23 +173,53 @@
     <h1>Aix</h1>
   </div>
   <p class="sub">开源 iOS 应用 · 中文简介 · 每日自动更新<br>按住右边字母上下滑动快速找软件，点应用看说明和下载。</p>
-  <div class="tools">
+  <div class="tools" id="tools" hidden>
     <input class="search" id="search" type="search" placeholder="搜索应用名或用途" autocomplete="off">
-    <button class="copy" id="copy" type="button">复制源网址</button>
+    <button class="copy" id="copy" type="button" hidden>复制源网址</button>
+    <button class="logout" id="logout" type="button">退出</button>
   </div>
 </header>
 
 <main>
-  <div class="status" id="status">正在加载应用…</div>
+  <div class="gate" id="gate">
+    <div class="gate-msg" id="gate-msg"></div>
+    <div class="gate-card" id="source-panel" hidden>
+      <h3>你的专属源地址</h3>
+      <p>把下面地址添加到签名软件即可。地址与本机绑定、30 天有效，到期回本页用原设备重新绑定续发；分享给别人用会被冻结。</p>
+      <textarea class="source-url" id="source-url" rows="3" readonly></textarea>
+      <div class="gate-row">
+        <button class="gate-btn" id="copy-source" type="button">复制源网址</button>
+        <button class="gate-btn plain" id="renew-source" type="button">重新绑定续期</button>
+      </div>
+    </div>
+    <div class="gate-card" id="web-card">
+      <h3>网页卡 · 看应用列表</h3>
+      <p>输入网页卡（AIXW- 开头），绑定本机后看列表。网页卡不能添加源，添加源需源卡。每张卡只绑一台设备。</p>
+      <input class="key-input" id="web-key" type="text" placeholder="AIXW-XXXX-XXXX-XXXX"
+             autocomplete="off" autocapitalize="characters" spellcheck="false">
+      <button class="gate-btn" id="bind-web" type="button">绑定本机并看列表</button>
+    </div>
+    <div class="gate-card" id="source-card">
+      <h3>源卡 · 拿专属源地址</h3>
+      <p>输入源卡（AIXS- 开头），绑定本机后发放专属源地址。源卡不能开网页列表。绑定需在 Safari 打开本页，安装描述文件时按提示操作（会显示未验证，点安装并输入锁屏密码）。</p>
+      <input class="key-input" id="source-key" type="text" placeholder="AIXS-XXXX-XXXX-XXXX"
+             autocomplete="off" autocapitalize="characters" spellcheck="false">
+      <button class="gate-btn" id="bind-source" type="button">绑定本机拿源地址</button>
+    </div>
+  </div>
+  <div class="status" id="status" hidden></div>
   <div id="list"></div>
 </main>
 
-<nav class="index" id="index" aria-label="按字母查找"></nav>
+<nav class="index" id="index" aria-label="按字母查找" hidden></nav>
 
 <script>
 (function(){
   "use strict";
-  var SOURCE_URL = "https://raw.githubusercontent.com/Aix00026/Aix/main/source.json";
+  var FN = "https://rbenfaykuxukjcojbves.supabase.co/functions/v1";
+  var WEB_EP = FN + "/aix-web";       // 只认网页卡
+  var SOURCE_EP = FN + "/aix-source"; // 只认源卡
+  var BIND_EP = FN + "/aix-bind";     // 双卡绑 UDID
   var LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ#".split("");
   var listEl = document.getElementById("list");
   var statusEl = document.getElementById("status");
@@ -323,50 +386,225 @@
 
   searchEl.addEventListener("input", render);
 
-  // 复制源网址
-  document.getElementById("copy").addEventListener("click", function(){
-    var btn = this;
+  // ---------- 卡密门（双卡不互通，一次绑定生效） ----------
+  var gateEl = document.getElementById("gate");
+  var gateMsgEl = document.getElementById("gate-msg");
+  var toolsEl = document.getElementById("tools");
+  var copyBtn = document.getElementById("copy");
+  var sourcePanel = document.getElementById("source-panel");
+  var sourceUrlEl = document.getElementById("source-url");
+
+  function store(k, v){ try { localStorage.setItem(k, v); } catch(e){} }
+  function read(k){ try { return localStorage.getItem(k) || ""; } catch(e){ return ""; } }
+  function drop(k){ try { localStorage.removeItem(k); } catch(e){} }
+
+  function gateMsg(text, isError){
+    gateMsgEl.textContent = text || "";
+    gateMsgEl.className = "gate-msg" + (text ? (isError ? " error" : " ok") : "");
+  }
+  function errText(e){
+    var code = (e && e.error) || "";
+    var map = {
+      missing_key: "先输入卡密",
+      invalid_key: "卡密无效，检查一下有没有输错",
+      wrong_key_type: (e && e.message) || "卡密类型不对，网页卡和源卡不互通",
+      key_disabled: "卡密已作废，联系管理员",
+      key_expired: "卡密已到期，联系管理员续期",
+      key_frozen: "卡密因异常分享已被冻结，联系管理员核查",
+      not_bound: "还没绑定本机，先点绑定",
+      missing_token: "还没绑定本机，先点绑定",
+      invalid_token: "凭证已失效，重新绑定本机",
+      token_expired: "已到期，用原设备重新绑定续发"
+    };
+    return map[code] || (e && e.message) || "网络出错，刷新一下试试";
+  }
+  function sourceUrl(){
+    return SOURCE_EP + "?key=" + encodeURIComponent(read("aix-source-key")) +
+           "&st=" + encodeURIComponent(read("aix-st"));
+  }
+  function hasSource(){ return !!(read("aix-source-key") && read("aix-st")); }
+  function hasWeb(){ return !!(read("aix-web-key") && read("aix-wt")); }
+
+  function showGate(){
+    gateEl.hidden = false;
+    toolsEl.hidden = true;
+    indexEl.hidden = true;
+    statusEl.hidden = true;
+    listEl.innerHTML = "";
+    sourcePanel.hidden = !hasSource();
+    if (hasSource()) sourceUrlEl.value = sourceUrl();
+    document.getElementById("web-key").value = read("aix-web-key");
+    document.getElementById("source-key").value = read("aix-source-key");
+  }
+  function showList(){
+    gateEl.hidden = true;
+    toolsEl.hidden = false;
+    indexEl.hidden = false;
+    statusEl.hidden = false;
+    copyBtn.hidden = !hasSource(); // 网页卡用户看不到源地址
+  }
+
+  function startBind(key, type, btn){
+    key = (key || "").trim().toUpperCase();
+    var prefix = type === "web" ? "AIXW-" : "AIXS-";
+    var other = type === "web" ? "AIXS-" : "AIXW-";
+    if (!key){ gateMsg("先输入卡密", true); return; }
+    if (key.indexOf(other) === 0){
+      gateMsg(type === "web" ? "这是源卡，只能添加源，不能开网页版"
+                             : "这是网页卡，只能开网页版，不能添加源", true);
+      return;
+    }
+    if (key.indexOf(prefix) !== 0){
+      gateMsg("卡密格式不对，应为 " + prefix + "XXXX-XXXX-XXXX", true);
+      return;
+    }
+    var pendingToken = read("aix-pending-token");
+    if (pendingToken && read("aix-pending-type") === type){
+      // 绑卡跳回后重输卡密配对：直接存凭证，不重复走描述文件
+      if (type === "web"){ store("aix-web-key", key); store("aix-wt", pendingToken); }
+      else { store("aix-source-key", key); store("aix-st", pendingToken); }
+      drop("aix-pending-token"); drop("aix-pending-type"); drop("aix-pending-key");
+      if (hasWeb()) loadList();
+      else { showGate(); gateMsg("配对成功，专属源地址在下方。", false); }
+      return;
+    }
+    btn.disabled = true;
+    btn.textContent = "正在准备绑定…";
+    store("aix-pending-key", key);
+    store("aix-pending-type", type);
+    fetch(BIND_EP + "?action=start", {
+      method: "POST", cache: "no-store",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ key: key })
+    }).then(function(r){
+      return r.json().then(function(d){ if (!r.ok) throw d; return d; });
+    }).then(function(d){
+      gateMsg("描述文件开始下载：去「设置」顶部点已下载的描述文件，点安装并输入锁屏密码。", false);
+      location.href = d.profile_url;
+    }).catch(function(e){
+      btn.disabled = false;
+      btn.textContent = type === "web" ? "绑定本机并看列表" : "绑定本机拿源地址";
+      gateMsg(errText(e), true);
+    });
+  }
+
+  document.getElementById("bind-web").addEventListener("click", function(){
+    startBind(document.getElementById("web-key").value, "web", this);
+  });
+  document.getElementById("bind-source").addEventListener("click", function(){
+    startBind(document.getElementById("source-key").value, "source", this);
+  });
+  document.getElementById("renew-source").addEventListener("click", function(){
+    startBind(read("aix-source-key"), "source", this);
+  });
+  document.getElementById("logout").addEventListener("click", function(){
+    drop("aix-web-key"); drop("aix-wt");
+    apps = [];
+    gateMsg("已退出网页卡。源卡地址（如有）仍保留在下方。", false);
+    showGate();
+  });
+
+  function copyText(text, btn){
+    var old = btn.textContent;
     function done(){
       btn.textContent = "已复制";
-      setTimeout(function(){ btn.textContent = "复制源网址"; }, 1600);
+      setTimeout(function(){ btn.textContent = old; }, 1600);
     }
     if (navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(SOURCE_URL).then(done, function(){ fallback(); });
-    } else {
-      fallback();
-    }
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else fallback();
     function fallback(){
       var ta = document.createElement("textarea");
-      ta.value = SOURCE_URL;
+      ta.value = text;
       ta.style.position = "fixed"; ta.style.opacity = "0";
       document.body.appendChild(ta);
       ta.select();
       try { document.execCommand("copy"); done(); }
-      catch(e){ window.prompt("长按复制源网址：", SOURCE_URL); }
+      catch(e){ window.prompt("长按复制源网址：", text); }
       ta.remove();
     }
+  }
+  copyBtn.addEventListener("click", function(){
+    if (hasSource()) copyText(sourceUrl(), this);
+  });
+  document.getElementById("copy-source").addEventListener("click", function(){
+    copyText(sourceUrl(), this);
   });
 
-  // 加载同目录 source.json（跟每日更新自动同步）
-  fetch("source.json", {cache:"no-cache"})
-    .then(function(r){
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
-    })
-    .then(function(data){
+  function loadList(){
+    showList();
+    statusEl.className = "status";
+    statusEl.textContent = "正在加载应用…";
+    fetch(WEB_EP, {
+      method: "POST", cache: "no-store",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ key: read("aix-web-key"), wt: read("aix-wt") })
+    }).then(function(r){
+      return r.json().then(function(d){ if (!r.ok) throw d; return d; });
+    }).then(function(data){
       apps = (data.apps || []).slice().sort(function(a,b){
         var la = letterOf(a), lb = letterOf(b);
         if (la !== lb) return LETTERS.indexOf(la) - LETTERS.indexOf(lb);
         return String(a.name||"").localeCompare(String(b.name||""), "en", {sensitivity:"base"});
       });
       render();
-    })
-    .catch(function(){
-      statusEl.className = "status error";
-      statusEl.textContent = location.protocol === "file:"
-        ? "本地直接打开文件时浏览器不让读 source.json。把仓库推上 GitHub 并开启 Pages 后，用网页版地址打开就能正常看；源网址复制按钮照样能用。"
-        : "应用列表加载失败，刷新一下试试；还不行的话检查 source.json 是否在同一目录。";
+    }).catch(function(e){
+      drop("aix-wt"); // 凭证失效清掉，卡密保留方便重新绑定
+      showGate();
+      gateMsg(errText(e) + "。重新点「绑定本机并看列表」即可。", true);
     });
+  }
+
+  // 绑卡跳回处理：?bound=ok&type=web&wt=... / ?bound=ok&type=source&st=...
+  (function init(){
+    var q = new URLSearchParams(location.search);
+    var bound = q.get("bound");
+    if (bound){
+      history.replaceState(null, "", location.pathname);
+      if (bound === "ok"){
+        var type = q.get("type");
+        var pendingKey = read("aix-pending-key");
+        var pendingType = read("aix-pending-type");
+        if (type === "web" && q.get("wt")){
+          if (pendingKey && pendingType === "web"){
+            store("aix-web-key", pendingKey);
+            store("aix-wt", q.get("wt"));
+          } else {
+            // 换了浏览器跳回、本地没存卡密：让用户重输同一张卡配对
+            store("aix-pending-token", q.get("wt"));
+            store("aix-pending-type", "web");
+            showGate();
+            gateMsg("绑定成功。再输入一次同一张网页卡，点绑定完成配对。", false);
+            return;
+          }
+        } else if (type === "source" && q.get("st")){
+          if (pendingKey && pendingType === "source"){
+            store("aix-source-key", pendingKey);
+            store("aix-st", q.get("st"));
+          } else {
+            store("aix-pending-token", q.get("st"));
+            store("aix-pending-type", "source");
+            showGate();
+            gateMsg("绑定成功。再输入一次同一张源卡，点绑定完成配对。", false);
+            return;
+          }
+        }
+        drop("aix-pending-key"); drop("aix-pending-type"); drop("aix-pending-token");
+        if (hasWeb()){ loadList(); return; }
+        showGate();
+        gateMsg("绑定成功，专属源地址在下方，复制后添加到签名软件。", false);
+        return;
+      }
+      showGate();
+      gateMsg(bound === "conflict"
+        ? "这张卡已绑定其他设备，一张卡只能绑一台。换设备需联系管理员解绑。"
+        : "绑定没成功，重新试一次。", true);
+      return;
+    }
+    if (hasWeb()){ loadList(); return; }
+    showGate();
+  })();
+
 })();
 </script>
 </body>

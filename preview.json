@@ -12,7 +12,7 @@
       "developerName": "pounat",
       "subtitle": "Audiobookshelf有声书客户端",
       "localizedDescription": "Absorb 是开源跨平台有声书客户端，连接自有 Audiobookshelf/BookOrbit 服务器听书。",
-      "iconURL": "https://raw.githubusercontent.com/pounat/absorb/v1.14.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/pounat/absorb@v1.14.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "books",
@@ -31,7 +31,7 @@
       "developerName": "Ckxkx",
       "subtitle": "记录邮箱和手机号绑定的各类账号",
       "localizedDescription": "记录每个邮箱、手机号注册或绑定了哪些网站和 App。支持卡包视图、关系图、隐私打码与可选的端到端加密同步，数据默认仅保存在本地。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/AccountAtlas/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/images/wallet.webp"
       ],
@@ -93,7 +93,7 @@
       "developerName": "Leviidev",
       "subtitle": "PS4 模拟器",
       "localizedDescription": "面向 iOS 与 iPadOS 的 PlayStation 4 模拟器，包含独立应用与模拟器内核，可直接在设备上启动 PS4 游戏。",
-      "iconURL": "https://raw.githubusercontent.com/Leviidev/AetherPS4/main/AetherPS4-iOS/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Leviidev/AetherPS4@main/AetherPS4-iOS/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "#7430D3",
       "category": "games",
       "versions": [
@@ -111,7 +111,7 @@
       "developerName": "Skitty",
       "subtitle": "免费开源漫画阅读器",
       "localizedDescription": "iOS/iPadOS 免费开源漫画阅读应用，通过图源浏览、收藏和阅读漫画。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Aidoku/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/images/library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/images/source.webp",
@@ -134,7 +134,7 @@
       "developerName": "LinkPass888",
       "subtitle": "消除通话录音提示音",
       "localizedDescription": "静音 iOS 通话录音的系统提示音，原提示音会自动备份、可随时恢复，需 iOS 18.1 以上。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/AirBeep/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/images/main.webp"
       ],
@@ -155,7 +155,7 @@
       "developerName": "Aircards",
       "subtitle": "Wallet卡面生成",
       "localizedDescription": "AirCard Next 是开源工具，生成 Apple Wallet 卡面。",
-      "iconURL": "https://raw.githubusercontent.com/aircards-org/aircard-next/main/docs/assets/app-icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aircards-org/aircard-next@main/docs/assets/app-icon.png",
       "screenshots": {
         "iphone": [
           {
@@ -197,7 +197,7 @@
       "developerName": "Mak5er",
       "subtitle": "钱包卡面与锁屏主题美化",
       "localizedDescription": "在设备上自定义 Apple 钱包卡面、锁屏密码键盘主题和壁纸，无需越狱。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/AirCard/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/wallet.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/pairing.webp",
@@ -220,7 +220,7 @@
       "developerName": "sqlpxc",
       "subtitle": "低延迟远程桌面",
       "localizedDescription": "Airhand 是开源远程桌面工具，QUIC 传输、低延迟，适合远程操控电脑。",
-      "iconURL": "https://raw.githubusercontent.com/sqlpxc/airhand/v0.4.1/ios/Airhand/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/sqlpxc/airhand@v0.4.1/ios/Airhand/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "utilities",
@@ -263,8 +263,8 @@
       "versions": [
         {
           "version": "2.12.9",
-          "date": "2026-12-25T11:24:42Z",
-          "size": 1019275,
+          "date": "2026-12-22T05:55:30Z",
+          "size": 1438398,
           "minOSVersion": "16.0"
         }
       ]
@@ -275,7 +275,7 @@
       "developerName": "mirazbakis",
       "subtitle": "本机装侧载工具",
       "localizedDescription": "在 iPhone 本机直接安装 AltStore、SideStore 等侧载工具的开源应用，不用电脑配合。需 iOS 17.4 及以上。",
-      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/site/assets/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/mirazbakis/AltLoad@main/site/AltLoad.png",
       "tintColor": "#CD6927",
       "category": "utilities",
       "versions": [
@@ -288,19 +288,26 @@
       ]
     },
     {
-      "name": "AltStore Classic",
+      "name": "AltStore",
       "bundleIdentifier": "com.rileytestut.AltStore",
-      "developerName": "Riley Testut / AltStore",
+      "developerName": "Riley & Shane",
       "subtitle": "配合电脑侧载应用的商店",
       "localizedDescription": "AltStore Classic 配合 Mac/PC 上的 AltServer，把未公证的 IPA 侧载安装到 iPhone。",
-      "iconURL": "https://github.com/altstoreio.png",
-      "screenshots": [],
-      "tintColor": "0A84FF",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/AltStore/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/images/myapps.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/images/app-detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/images/browse.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/images/sources.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/images/add-source.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/images/settings.webp"
+      ],
+      "tintColor": "#018084",
       "category": "utilities",
       "versions": [
         {
           "version": "2.3.1",
-          "date": "2026-09-30T22:08:53Z",
+          "date": "2026-09-30T20:16:23Z",
           "size": 40616419,
           "minOSVersion": "17.4"
         }
@@ -312,7 +319,7 @@
       "developerName": "antigluten",
       "subtitle": "Anki 兼容的离线记忆卡片应用，带 EPUB 阅读",
       "localizedDescription": "用官方 Anki Rust 后端，FSRS 排程、离线优先、可连自建同步服务器（不支持 AnkiWeb 同步），内置 EPUB 阅读器加离线词典查词、图片遮挡、小组件与手表 App。iOS 18+，适合背单词/备考。",
-      "iconURL": "https://raw.githubusercontent.com/antigluten/amgi/main/AmgiApp/Resources/Assets.xcassets/Celadon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/antigluten/amgi@main/AmgiApp/Resources/Assets.xcassets/Celadon.appiconset/AppIcon-1024.png",
       "tintColor": "#5E8C7B",
       "category": "books",
       "versions": [
@@ -330,7 +337,7 @@
       "developerName": "imxieyi",
       "subtitle": "在 iPhone 上运行安卓系统",
       "localizedDescription": "在 iPhone/iPad 上运行 Android 系统，基于 Kernarium 运行时，真实 Linux 内核原生运行。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Andarium/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/images/2.webp",
@@ -353,7 +360,7 @@
       "developerName": "AniBakaBaka",
       "subtitle": "跨平台番剧聚合、媒体播放与弹幕客户端",
       "localizedDescription": "AniBaka 是一个基于 Flutter 的跨平台番剧聚合与媒体播放客户端，支持多番剧源、弹幕、字幕、离线缓存与本地媒体库，并提供动漫实时超分辨率画质增强。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/AniBaka/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/detail.webp",
@@ -376,7 +383,7 @@
       "developerName": "Sle2p",
       "subtitle": "支持超分辨率的在线动漫弹幕播放器",
       "localizedDescription": "支持超分辨率、多平台、多番剧源与多弹幕的在线动漫播放应用，高清无广告。提供番剧索引与搜索、倍速播放、观看记录、追番管理、弹幕过滤与举报、分集评论和离线缓存。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/AniCh/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/detail.webp",
@@ -399,7 +406,7 @@
       "developerName": "openAnimeFlow",
       "subtitle": "跨平台动漫视频播放器，支持多数据源、实时 4K 超分辨率与弹幕",
       "localizedDescription": "AnimeFlow 是一个跨平台动漫视频播放应用，支持 Android、iOS、Windows、macOS 与 Linux。内置多数据源与自定义 XPath 爬虫配置，支持基于 Anime4K 的实时视频 4K 超分辨率，对接 Bangumi 同步收藏与追番数据，并支持多平台弹幕源与丰富的弹幕设置。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/AnimeFlow/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/images/detail.webp",
@@ -422,7 +429,7 @@
       "developerName": "cranci1",
       "subtitle": "动漫图片应用",
       "localizedDescription": "AnimeGen 是开源动漫图片浏览应用。",
-      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/AnimeGen.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/cranci1/AnimeGen@main/AnimeGen/Assets.xcassets/AppIcon.appiconset/1024.png",
       "screenshotURLs": [],
       "tintColor": "FF4081",
       "category": "photo-video",
@@ -441,7 +448,7 @@
       "developerName": "open-ani",
       "subtitle": "一站式弹幕追番平台",
       "localizedDescription": "Animeko 是一个 Kotlin/Compose Multiplatform 打造的一站式弹幕追番平台，集找番、追番、看番于一体，支持 Bangumi 云同步观看记录、多视频数据源聚合（含 BitTorrent、Jellyfin、Emby）、离线缓存与弹幕云过滤。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Animeko/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/images/subject-details.webp",
@@ -464,7 +471,7 @@
       "developerName": "Anyu1014",
       "subtitle": "聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端",
       "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Antunes/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/images/explore.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/images/home.webp",
@@ -474,9 +481,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "5.1",
-          "date": "2026-12-25T13:44:17Z",
-          "size": 13055300,
+          "version": "5.0",
+          "date": "2026-12-24T19:08:28Z",
+          "size": 12961940,
           "minOSVersion": "16.0"
         }
       ]
@@ -487,7 +494,7 @@
       "developerName": "Anxcye",
       "subtitle": "AI电子书阅读器",
       "localizedDescription": "Anx Reader 是开源电子书阅读器，支持多种格式与 AI 辅助阅读。",
-      "iconURL": "https://raw.githubusercontent.com/Anxcye/anx-reader/v1.14.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Anx-logo.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Anxcye/anx-reader@v1.14.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Anx-logo.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "other",
@@ -524,7 +531,7 @@
       "developerName": "rebelancap",
       "subtitle": "俄罗斯方块类游戏",
       "localizedDescription": "Apotris 是开源方块消除游戏，玩法丰富。",
-      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/apotris.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rebelancap/all-ports@main/assets/apotris.png",
       "screenshotURLs": [],
       "tintColor": "#E0B451",
       "category": "games",
@@ -543,7 +550,7 @@
       "developerName": "pxx917144686",
       "subtitle": "iOS 应用下载与签名工具",
       "localizedDescription": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/APP/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/2.webp",
@@ -585,7 +592,7 @@
       "developerName": "Unofficial iOS port contributors",
       "subtitle": "在新设备玩 32 位老 iPhone 游戏",
       "localizedDescription": "在现代设备上运行受支持的 32 位 iPhone 游戏，内置 HyperHLE 与 touchHLE 两个模拟核心可选。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Applesauce/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/images/library-games.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/images/settings.webp",
@@ -626,7 +633,7 @@
       "developerName": "poppingmoon",
       "subtitle": "跨平台 Misskey 联邦社交客户端",
       "localizedDescription": "Flutter 开发的 Misskey 客户端，支持时间线、反应、频道与多账号，是 iOS 上少有的成熟 Misskey 客户端。需要 Misskey 实例账号使用。iOS 15+。",
-      "iconURL": "https://raw.githubusercontent.com/poppingmoon/aria/main/assets/icons/aria.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/poppingmoon/aria@main/assets/icons/aria.png",
       "tintColor": "#86B300",
       "category": "social",
       "versions": [
@@ -644,7 +651,7 @@
       "developerName": "ARMSX2",
       "subtitle": "PS2 模拟器",
       "localizedDescription": "基于 PCSX2 的免费开源 PlayStation 2 模拟器，ARM64 原生 JIT，在手机上玩 PS2 游戏。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/ARMSX2/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/game.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/list.webp",
@@ -667,7 +674,7 @@
       "developerName": "ARMSX2",
       "subtitle": "PS3模拟器移植",
       "localizedDescription": "ARMSX3 是开源 PS3 模拟器 ARM64 移植，需自备正版游戏文件，性能要求高。",
-      "iconURL": "https://raw.githubusercontent.com/ARMSX2/ARMSX3/ios-0.0.5/ios/app/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ARMSX2/ARMSX3@ios-0.0.5/ios/app/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "screenshots": [],
       "tintColor": "#0EA5A4",
       "category": "games",
@@ -686,7 +693,7 @@
       "developerName": "Lakr233",
       "subtitle": "多区 App Store 管理工具",
       "localizedDescription": "管理多个 Apple ID 与不同区 App Store，快速切换商店、下载官方 IPA 并管理旧版本库。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Asspp/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Asspp/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Asspp/images/search.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Asspp/images/app.webp",
@@ -709,7 +716,7 @@
       "developerName": "dupitydumb",
       "subtitle": "本地优先的音乐播放器，支持同步歌词与主题",
       "localizedDescription": "播放自己曲库里的本地音乐（无损格式），同步歌词、AutoMix 交叉淡化、自定义皮肤、插件、自建服务器串流，无账号无追踪。",
-      "iconURL": "https://raw.githubusercontent.com/dupitydumb/Audion/master/src-tauri/icons/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/dupitydumb/Audion@master/src-tauri/icons/icon.png",
       "tintColor": "#1DB954",
       "category": "music",
       "versions": [
@@ -744,7 +751,7 @@
       "developerName": "jaxenisr",
       "subtitle": "面向老 iPad 的 Nintendo 3DS 模拟器",
       "localizedDescription": "基于 Azahar/Citra 核心的社区 iOS 版，主打让升不了系统的老 iPad（作者在 iPad 8 代 iPadOS 14.7.1 上测试）也能玩 3DS：双屏布局、下屏触摸、按游戏设置分辨率/布局/速度、金手指、纹理包。需自备 3DS 系统文件和游戏；新系统上的 JIT 情况作者未验证。",
-      "iconURL": "https://raw.githubusercontent.com/azahar-emu/azahar/master/dist/azahar.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/azahar-emu/azahar@master/dist/azahar.png",
       "tintColor": "#5B8DEF",
       "category": "games",
       "versions": [
@@ -781,7 +788,7 @@
       "developerName": "czy0729",
       "subtitle": "番组计划第三方客户端",
       "localizedDescription": "Bangumi（番组计划 bgm.tv）的第三方 iOS 客户端：追番、收藏、评分、吐槽，动画、书籍、音乐、游戏条目一站管理，中文界面。未签名 IPA，需自签安装。",
-      "iconURL": "https://raw.githubusercontent.com/czy0729/Bangumi/master/src/assets/images/foreground.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/czy0729/Bangumi@master/src/assets/images/foreground.png",
       "tintColor": "#7A2DD1",
       "category": "entertainment",
       "versions": [
@@ -799,7 +806,7 @@
       "developerName": "huami1314",
       "subtitle": "电池底层遥测体检",
       "localizedDescription": "手机端电池底层遥测体检：纯只读分析系统日志，看电池健康与底层数据。huami1314 出品，未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/huami1314/BattLab/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/huami1314/BattLab@main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "#3467C5",
       "category": "utilities",
       "versions": [
@@ -817,7 +824,7 @@
       "developerName": "XIaodou0416",
       "subtitle": "使用 SwiftUI 开发的多平台音乐播放器",
       "localizedDescription": "面向 iOS 15 及以上的开源 SwiftUI 音乐播放器，内置网易云音乐、QQ 音乐与酷狗音乐，支持本地歌单、离线下载、逐字歌词、多种播放页布局与均衡器等自定义能力。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Beans-Music/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Beans-Music/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Beans-Music/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Beans-Music/images/player.webp",
@@ -843,7 +850,7 @@
       "developerName": "KaiC",
       "subtitle": "BiliBili 第三方客户端，还是熟悉的味道，就是快了亿点点",
       "localizedDescription": "从零写的 BiliBili 第三方客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与BiliBili无关。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/BiliFast/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/images/video.webp",
@@ -866,7 +873,7 @@
       "developerName": "CKopoer",
       "subtitle": "专注观看体验的跨平台 BiliBili 第三方客户端",
       "localizedDescription": "支持视频、影视、直播和课程播放，提供多标签浏览、弹幕、云端观看历史、本地续播，以及下载队列和离线播放。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/BiliSail/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/2.webp"
@@ -875,9 +882,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.3.4+2",
-          "date": "2026-12-25T13:40:45Z",
-          "size": 49083695,
+          "version": "1.3.4",
+          "date": "2026-12-22T14:19:33Z",
+          "size": 49021933,
           "minOSVersion": "15.0"
         }
       ]
@@ -888,7 +895,7 @@
       "developerName": "lcmovie",
       "subtitle": "官方BiliBili iOS App 的 SponsorBlock 空降助手插件",
       "localizedDescription": "适用于官方BiliBili iOS App 的空降助手插件，通过注入 dylib 的方式提供 SponsorBlock 片段识别、提示与自动跳过功能。可分别为赞助、自我推广、互动提醒、片头片尾、离题等片段分类设置处理方式，并在播放器进度条上以分类颜色标记片段。借助 BiliBiliSponsorBlock 项目获取空降片段数据。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/BiliSponsorBlock/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/images/preview-1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/images/preview-2.webp",
@@ -934,7 +941,7 @@
       "developerName": "rajendra7169",
       "subtitle": "开源音乐播放器",
       "localizedDescription": "免费开源的 SwiftUI 音乐播放器：串流播放、本地音乐、同步歌词与均衡器，无广告无追踪。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/rajendra7169/blazify-ios/master/Sources/Resources/blaze_logo.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rajendra7169/blazify-ios@master/Sources/Resources/blaze_logo.png",
       "tintColor": "#C22D43",
       "category": "entertainment",
       "versions": [
@@ -952,7 +959,7 @@
       "developerName": "serrebidev",
       "subtitle": "RSS 与播客二合一阅读器",
       "localizedDescription": "订阅 RSS/Atom/JSON Feed、OPML 导入导出、播客流式播放与下载、播放队列、锁屏控制，还支持 Miniflux 等自建/托管服务；主打 VoiceOver 无障碍，普通用户也能用。iOS 17+，项目较新。",
-      "iconURL": "https://raw.githubusercontent.com/serrebidev/BlindRSS-iOS/main/BlindRSS/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/serrebidev/BlindRSS-iOS@main/BlindRSS/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "#F97316",
       "category": "books",
       "versions": [
@@ -988,7 +995,7 @@
       "developerName": "BCYAYAY14",
       "subtitle": "自有片源影视播放器",
       "localizedDescription": "Bluebox 是开源影视播放器，播放自己的片源：支持 Stremio 插件、种子、Jellyfin 与本地文件。",
-      "iconURL": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/main/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/BCYAYAY14/bluebox@main/icon.png",
       "tintColor": "#0A84FF",
       "category": "entertainment",
       "versions": [
@@ -1006,7 +1013,7 @@
       "developerName": "BlueWallet",
       "subtitle": "比特币钱包",
       "localizedDescription": "BlueWallet 是开源比特币钱包。",
-      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/BlueWallet.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/BlueWallet/BlueWallet@master/fastlane/metadata/ios/app_icon.jpg",
       "screenshotURLs": [],
       "tintColor": "0070FF",
       "category": "utilities",
@@ -1041,9 +1048,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.0.7(36)",
-          "date": "2023-01-01T19:05:35Z",
-          "size": 89872503
+          "version": "1.0.7",
+          "date": "2023-01-01",
+          "size": 857669
         }
       ]
     },
@@ -1053,7 +1060,7 @@
       "developerName": "dkleo11",
       "subtitle": "自建书库阅读器",
       "localizedDescription": "自建阅读器客户端：本地书库、SMB 家庭服务器、EPUB/PDF 阅读，界面复刻 Apple 图书，零遥测。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/dkleo11/Bookself/main/docs/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/dkleo11/Bookself@main/docs/icon.png",
       "tintColor": "#2AD48A",
       "category": "books",
       "versions": [
@@ -1071,7 +1078,7 @@
       "developerName": "deretame",
       "subtitle": "使用 Flutter 开发的插件化漫画阅读器",
       "localizedDescription": "使用 Flutter 构建的跨平台漫画阅读器，漫画源以插件形式提供，内置插件商店，支持本地与云收藏。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Breeze/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/images/plugin.webp"
@@ -1093,7 +1100,7 @@
       "developerName": "EduAlexxis",
       "subtitle": "免 iTunes 同步导入音乐铃声",
       "localizedDescription": "不用 iTunes 同步，直接在设备上把音乐和铃声导入系统音乐库。",
-      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.EduAlexxis.MusicManager.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Dan1elTheMan1el/IOS-Repo@main/scrapedIcons/com.EduAlexxis.MusicManager.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "versions": [
@@ -1135,7 +1142,7 @@
       "developerName": "Kianuni",
       "subtitle": "开幕 · 零门槛「滑动解锁变身 + 动态锁屏」壁纸工坊",
       "localizedDescription": "Camlo（开幕）是一款零门槛 iOS / iPadOS 原生 Core Animation 动态与滑动变身锁屏制作工坊：120Hz 实时试穿、陀螺仪 3D 裸眼视差、昼夜双生壁纸、AI 主体抠图遮挡时钟、视频/实况抽帧无缝循环，并支持免电脑一键直写锁屏。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Camlo/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Camlo/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Camlo/images/rembrandt_cellist_reverie.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Camlo/images/anime_ink_sketch_bloom.webp",
@@ -1161,7 +1168,7 @@
       "developerName": "LinkPass",
       "subtitle": "自定义 CarPlay 壁纸",
       "localizedDescription": "用自己的照片替换 CarPlay 壁纸，支持原图缓存备份与恢复。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/CarCanvas/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/images/guide.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/images/home.webp"
@@ -1183,7 +1190,7 @@
       "developerName": "xmz28",
       "subtitle": "在 iPhone 上运行并操作 CarPlay",
       "localizedDescription": "CarWithin 可在 iPhone 本机运行和操作 CarPlay，也可将画面投送到局域网内的车机、平板、电脑或其他手机。浏览器接收端支持触控回传。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/CarWithin/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/images/settings.webp"
@@ -1192,9 +1199,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.3.0",
-          "date": "2026-12-25T08:33:16Z",
-          "size": 7427485,
+          "version": "1.2.2",
+          "date": "2026-12-21T02:36:20Z",
+          "size": 7233955,
           "minOSVersion": "16.0"
         }
       ]
@@ -1205,7 +1212,7 @@
       "developerName": "Callum Moffat",
       "subtitle": "贴图论坛浏览器",
       "localizedDescription": "浏览 imageboard 贴图论坛，支持多列布局、媒体画廊、收藏帖子、过滤和存档。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Chance/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/images/main.webp"
       ],
@@ -1226,7 +1233,7 @@
       "developerName": "chatsen",
       "subtitle": "Twitch聊天应用",
       "localizedDescription": "Chatsen 是开源跨平台 Twitch 聊天应用。",
-      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/Chatsen.webp",
+      "iconURL": "https://github.com/chatsen.png",
       "screenshotURLs": [],
       "tintColor": "6C5CE7",
       "category": "social",
@@ -1263,7 +1270,7 @@
       "developerName": "Rone89",
       "subtitle": "使用 SwiftUI 开发的BiliBili第三方客户端",
       "localizedDescription": "使用 SwiftUI 开发的第三方 iOS 客户端实验项目，重点探索更轻量的 BiliBili浏览、动态、视频播放和弹幕体验。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/cilicili/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/images/play.webp"
@@ -1312,7 +1319,7 @@
       "developerName": "mengangs",
       "subtitle": "网盘分享与短视频高速解析下载",
       "localizedDescription": "粘贴分享链接，浏览并高速下载网盘文件与短视频，所有解析在手机本地完成，无服务器不收集数据。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Cloudn/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/images/analysis.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/images/download.webp",
@@ -1372,7 +1379,7 @@
       "developerName": "cogwheel0",
       "subtitle": "AI对话客户端",
       "localizedDescription": "Conduit 是开源 AI 对话客户端，可接 Open WebUI、LibreChat 与 OpenAI 兼容接口。",
-      "iconURL": "https://raw.githubusercontent.com/cogwheel0/conduit/v4.3.1/assets/icons/app_icon_square.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/cogwheel0/conduit@v4.3.1/assets/icons/app_icon_square.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "utilities",
@@ -1391,7 +1398,7 @@
       "developerName": "coolapk-desktop",
       "subtitle": "非官方酷安第三方客户端",
       "localizedDescription": "基于 Tauri 2、Vue 3 和 Rust 的非官方酷安第三方客户端，支持浏览动态、搜索、收藏、私信等功能。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/CoolapkDesktop/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/comment.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/doscovery.webp",
@@ -1414,7 +1421,7 @@
       "developerName": "clquwu",
       "subtitle": "本地音乐播放器",
       "localizedDescription": "Cosmos Music Player 是开源本地音乐播放器。",
-      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/Cosmos.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/clquwu/Cosmos-Music-Player@main/Cosmos%20Music%20Player/Assets.xcassets/AppIcon.appiconset/output-onlinepngtools(2).png",
       "screenshotURLs": [],
       "tintColor": "3F51B5",
       "category": "music",
@@ -1455,7 +1462,7 @@
       "developerName": "leminlimez",
       "subtitle": "免越狱系统美化工具箱",
       "localizedDescription": "基于 MacDirtyCow 的工具箱，在支持的 iOS 14.0–16.1.2 上免越狱自定义系统外观和设置。",
-      "iconURL": "https://raw.githubusercontent.com/leminlimez/Cowabunga/main/Cowabunga/Assets.xcassets/AppIcons/AppIcon.appiconset/Cowabunga.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/leminlimez/Cowabunga@main/Cowabunga/Assets.xcassets/AppIcons/AppIcon.appiconset/Cowabunga.png",
       "screenshots": [],
       "tintColor": "#8B5CF6",
       "category": "utilities",
@@ -1473,7 +1480,7 @@
       "developerName": "kbykb",
       "subtitle": "全平台极简影院播放器",
       "localizedDescription": "CupO-X 是开源跨平台影院端，支持 macOS、Windows、iOS、Android 与 Android TV，界面极简，适合播放自有影音资源。",
-      "iconURL": "https://raw.githubusercontent.com/kbykb/CupO-X/v1.0.20/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/kbykb/CupO-X@v1.0.20/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "tintColor": "#4E8DF5",
       "category": "entertainment",
       "versions": [
@@ -1559,7 +1566,7 @@
       "developerName": "d2r-mobile",
       "subtitle": "在 iPhone 玩暗黑破坏神 II 重制版",
       "localizedDescription": "离线游玩《暗黑破坏神 II：重制版》，支持触屏和手柄，需自备 Switch 版游戏文件，不含游戏内容。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/D2RMobile/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/images/map.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/images/trove.webp",
@@ -1583,7 +1590,7 @@
       "developerName": "sithewok13-dev",
       "subtitle": "星球大战射击游戏移植",
       "localizedDescription": "Dark Forces 是开源引擎移植，需自备正版游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/ios/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/sithewok13-dev/TheForceEngine@ios/ios/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
       "screenshots": [
         {
           "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/talay-stormtroopers.jpg",
@@ -1643,7 +1650,7 @@
       "developerName": "huami1314",
       "subtitle": "状态栏网速悬浮显示",
       "localizedDescription": "网速悬浮窗：在状态栏区域实时显示上传下载速度，可调位置、大小、单位，支持锁屏显示与帧率文字。实验性底层实现，需用有效证书签名安装，免费 ID 可能权限不足，兼容性看机型与系统版本。",
-      "iconURL": "https://raw.githubusercontent.com/huami1314/DarkSpeed/main/Resources/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/huami1314/DarkSpeed@main/Resources/icon.png",
       "tintColor": "#74CD27",
       "category": "utilities",
       "versions": [
@@ -1661,7 +1668,7 @@
       "developerName": "aayush2622",
       "subtitle": "动漫漫画追番管理客户端",
       "localizedDescription": "跨平台追番工具，同步管理 AniList、MyAnimeList 等平台的动漫、漫画和小说列表。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Dartotsu/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/anime.webp",
@@ -1739,7 +1746,7 @@
       "developerName": "c12n",
       "subtitle": "多连接下载管理器",
       "localizedDescription": "AB Download Manager 的 iOS 分叉：多连接分段下载、队列分类、内置浏览器抓下载，支持 Telegram 等下载。第三方开源项目。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/c12n/DFDownloadManager-iOS/main/DFDM/AppIcon1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/c12n/DFDownloadManager-iOS@main/DFDM/AppIcon1024.png",
       "tintColor": "#22BD8C",
       "category": "utilities",
       "versions": [
@@ -1757,7 +1764,7 @@
       "developerName": "Ahmed Bafkir",
       "subtitle": "下载安装分享 App Store 的 IPA",
       "localizedDescription": "登录 Apple ID 搜索 App Store，下载任意应用的 IPA（含旧版本），可安装或分享，无需越狱。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/DLiPA/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/search.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/versions.webp",
@@ -1780,7 +1787,7 @@
       "developerName": "moliango",
       "subtitle": "Linux.do 论坛原生客户端",
       "localizedDescription": "Linux.do 社区的原生 iOS 客户端，浏览帖子和参与讨论。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Doer/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/detail.webp",
@@ -1803,7 +1810,7 @@
       "developerName": "OatmealDome",
       "subtitle": "GameCube 与 Wii 模拟器",
       "localizedDescription": "iPhone/iPad 上的 Dolphin 模拟器，运行 GameCube 和 Wii 游戏。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DolphiniOS/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/DolphiniOS/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DolphiniOS/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DolphiniOS/images/game.webp",
@@ -1826,7 +1833,7 @@
       "developerName": "81199000",
       "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
       "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/DouDuo/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/images/home.webp"
       ],
@@ -1834,9 +1841,9 @@
       "category": "social",
       "versions": [
         {
-          "version": "3.3.0",
-          "date": "2026-12-25T12:07:02Z",
-          "size": 25364557,
+          "version": "3.2.0",
+          "date": "2026-12-24T15:18:04Z",
+          "size": 25280361,
           "minOSVersion": "26.0"
         }
       ]
@@ -1884,7 +1891,7 @@
       "developerName": "kuroyukihime0",
       "subtitle": "面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4",
       "localizedDescription": "DSMgr 是一款基于 Kotlin Multiplatform 与 Compose Multiplatform 构建的 Synology NAS 管理客户端，支持 Android、iOS、macOS、Windows 和 Linux，并针对 DSM 7.3 / 7.4 适配。它集中管理文件、Synology Photos、Docker 容器、下载任务、存储、套件与虚拟机，并内置 AI 运维助手。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/DSMgr/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/01_auth_light.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/02_dashboard_light.webp",
@@ -1897,9 +1904,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.8.10",
-          "date": "2026-12-25T11:03:50Z",
-          "size": 16631154,
+          "version": "1.8.8",
+          "date": "2026-12-24T11:21:11Z",
+          "size": 16610864,
           "minOSVersion": "15.0"
         }
       ]
@@ -1910,7 +1917,7 @@
       "developerName": "Manic EMU Development Team",
       "subtitle": "初代 Xbox 模拟器",
       "localizedDescription": "实验性的初代 Xbox 模拟器前端，基于 xemu 核心，在 iOS 上运行 Xbox 游戏。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/DukeX/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/images/library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/images/activity.webp",
@@ -1933,7 +1940,7 @@
       "developerName": "Twilit Realm",
       "subtitle": "经典冒险游戏原生移植版",
       "localizedDescription": "把经典冒险游戏原生移植到 iPhone/iPad，带现代渲染和手柄支持，需自备游戏镜像。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Dusklight/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/images/screenshot-01.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/images/screenshot-02.webp"
@@ -1955,7 +1962,7 @@
       "developerName": "yangokok886",
       "subtitle": "iPhone / iPad 上的 AI 插件开发工作台",
       "localizedDescription": "原生 iOS 插件开发工作台：在手机上管理源码、编辑代码，调用内嵌 Clang / LLD 和 Logos 生成本机编译的 dylib 与 deb；AI 助手可按权限读取头文件、解释代码并修改项目。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Dylix/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/projects.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/editor.webp",
@@ -1982,7 +1989,7 @@
       "developerName": "tony-wang1992",
       "subtitle": "全天候后台录音转文字",
       "localizedDescription": "极低功耗全天候 iOS 后台录音工具，支持只保留说话去空白、离线转文字与 AI 友好导出。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/tony-wang1992/EchoKeep/main/docs/assets/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/tony-wang1992/EchoKeep@main/docs/assets/AppIcon.png",
       "tintColor": "#CBA829",
       "category": "utilities",
       "versions": [
@@ -2000,7 +2007,7 @@
       "developerName": "Soupy-dev",
       "subtitle": "多媒体内容中心",
       "localizedDescription": "Eclipse 是开源媒体中心，管理动漫、影视、漫画与小说。",
-      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/Eclipse.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Soupy-dev/Eclipse@main/Eclipse/Assets.xcassets/AppIcon.appiconset/Default.png",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/Soupy-dev/Eclipse/main/docs/screenshots/home-v2.jpeg",
         "https://raw.githubusercontent.com/Soupy-dev/Eclipse/main/docs/screenshots/discover-v2.jpeg",
@@ -2025,7 +2032,7 @@
       "developerName": "EhPanda-Team",
       "subtitle": "E-Hentai 第三方客户端",
       "localizedDescription": "非官方 E-Hentai 客户端，支持图库浏览、标签过滤、详情和相关推荐。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/EhPanda/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/01-home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/02-detail.webp",
@@ -2052,7 +2059,7 @@
       "developerName": "Brainer-00",
       "subtitle": "MangaBaka 漫画",
       "localizedDescription": "MangaBaka 非官方客户端（开源）：管理漫画书库、追踪阅读进度，发现漫画、条漫与轻小说。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/Brainer-00/EirenYu/main/assets/branding/eirenyu/app_icon_1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Brainer-00/EirenYu@main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#CE3B71",
       "category": "books",
       "versions": [
@@ -2070,7 +2077,7 @@
       "developerName": "Mateo M.",
       "subtitle": "在 iPhone 上运行 RPG Maker 和 PSDK 游戏的启动器",
       "localizedDescription": "原生 SwiftUI 游戏库，支持 RPG Maker XP/VX/VX Ace、MV/MZ、Pokémon Essentials、PSDK 游戏，自动匹配引擎和 Ruby 版本，可导入文件夹/zip/7z/rar，触屏按键可按游戏自定义布局。游戏需自备，项目仍在早期阶段。需 iOS 17+。",
-      "iconURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/empo-icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/mateo-m/empo-app@main/docs/media/empo-icon.png",
       "tintColor": "#FA8F29",
       "category": "games",
       "versions": [
@@ -2088,7 +2095,7 @@
       "developerName": "EmuPC",
       "subtitle": "在 iPhone 玩 Windows 游戏",
       "localizedDescription": "通过 FEX-Emu、Wine 和 Metal 运行 Steam、GOG 等平台的 Windows 游戏，支持手柄和触屏。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/EmuPC/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/home-phone-r.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/game-card-phone-r.webp"
@@ -2110,7 +2117,7 @@
       "developerName": "MCDFsteve",
       "subtitle": "网易云音乐第三方",
       "localizedDescription": "网易云音乐第三方客户端（非官方）：小巧顺手，本地歌曲自动配歌词与封面，支持 iPhone/iPad。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/MCDFsteve/Enji/main/assets/icon/enji.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/MCDFsteve/Enji@main/assets/icon/enji.png",
       "tintColor": "#C7512D",
       "category": "entertainment",
       "versions": [
@@ -2128,7 +2135,7 @@
       "developerName": "YangJiiii",
       "subtitle": "利用系统漏洞的工具",
       "localizedDescription": "利用 itunesstored 与 bookassetd 漏洞的工具，面向最新 iOS 的 iPhone/iPad。",
-      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.yangjiii.EnsWilde.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Dan1elTheMan1el/IOS-Repo@main/scrapedIcons/com.yangjiii.EnsWilde.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "versions": [
@@ -2145,7 +2152,7 @@
       "developerName": "Kianuni",
       "subtitle": "iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱",
       "localizedDescription": "Erosion MobileGestalt 工具箱的简体中文本地化版本，针对 iOS / iPadOS 27.x 的系统配置强化了写入与备份流程，并部分支持 iOS / iPadOS 26.x。重签名时至少需要一个 App Group 权限。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Erosion-CN/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Erosion-CN/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Erosion-CN/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Erosion-CN/images/tweaks.webp",
@@ -2208,7 +2215,7 @@
       "developerName": "huamidev",
       "subtitle": "钱包卡面与系统美化工具",
       "localizedDescription": "自定义 Apple 钱包卡面、应用图标、角标、状态栏等系统外观与功能。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Facet/icon.webp",
       "tintColor": "#1C1C1E",
       "category": "utilities",
       "versions": [
@@ -2226,7 +2233,7 @@
       "developerName": "Leviidev",
       "subtitle": "x86-64 电脑模拟器",
       "localizedDescription": "在 iPhone/iPad 上运行 x86-64 Linux 程序，通过 FEXCore 动态翻译到 ARM64。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fathom/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Fathom/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fathom/images/library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fathom/images/settings.webp"
@@ -2248,7 +2255,7 @@
       "developerName": "Samara",
       "subtitle": "设备端 IPA 签名安装工具",
       "localizedDescription": "免费的设备端应用管理器，用开发者证书在手机上签名并安装 IPA，带应用管理功能。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Feather/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Feather/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Feather/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Feather/images/repos.webp",
@@ -2397,7 +2404,7 @@
       "developerName": "owngoal-dev",
       "subtitle": "iPhone 文件管理器，支持 SMB 网络共享与压缩包",
       "localizedDescription": "浏览、整理、编辑文件，多标签、收藏/最近、文本与 plist 编辑、图片/PDF 预览、音视频播放、ZIP/TAR/7z/RAR 等压缩包浏览解压，SMB 共享像本地文件夹一样浏览，还能把文件夹经浏览器/WebDAV 分享出去。IPA 版无 root，只能管自己的文件、导入文件和网络共享；侧载时主 App 与扩展要配同一 App Group。iOS 15+。",
-      "iconURL": "https://raw.githubusercontent.com/owngoal-dev/Fila/main/Documentation/Site/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/owngoal-dev/Fila@main/Documentation/Site/icon.png",
       "tintColor": "#3B82F6",
       "category": "utilities",
       "versions": [
@@ -2437,7 +2444,7 @@
       "developerName": "DonutWare",
       "subtitle": "Jellyfin 媒体客户端",
       "localizedDescription": "跨平台 Jellyfin 前端，串流或同步下载媒体，支持多服务器多账号。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Fladder/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Dashboard.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Details.webp",
@@ -2515,12 +2522,30 @@
       ]
     },
     {
+      "name": "Fleet 舰队",
+      "bundleIdentifier": "com.cyi.fleet",
+      "developerName": "cyi122",
+      "subtitle": "多AI聚合聊天，多个模型同队协作",
+      "localizedDescription": "舰队（Fleet）是多AI聚合聊天工具：把 Muse、ChatGPT、豆包、千问、DeepSeek、Gemini、Claude、Kimi、Grok 等网页登录成员与自带 API Key 的模型成员放进同一应用，可单聊、建群并行讨论、评审、接力与指挥官派活。开源免费（Apache-2.0），消耗自己的账号订阅或 API 额度，未签名 IPA 需用自己的 Apple ID 签名安装。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/cyi122/jiandui@main/src-tauri/icons/icon.png",
+      "tintColor": "#3B82F6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.3.10",
+          "date": "2026-12-20T15:19:57Z",
+          "size": 22413878,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "FluxDO",
       "bundleIdentifier": "com.github.lingyan000.fluxdo",
       "developerName": "Lingyan000",
       "subtitle": "Linux.do第三方客户端",
       "localizedDescription": "FluxDO 是开源的 Linux.do 论坛第三方客户端。",
-      "iconURL": "https://raw.githubusercontent.com/Lingyan000/fluxdo/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-Light-1024x1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Lingyan000/fluxdo@main/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-Light-1024x1024.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "social",
@@ -2539,7 +2564,7 @@
       "developerName": "zerx-lab",
       "subtitle": "多协议下载管理器",
       "localizedDescription": "FluxDown 是开源下载管理器，支持 HTTP/FTP/BitTorrent 磁力与 HLS/DASH 流媒体。",
-      "iconURL": "https://raw.githubusercontent.com/zerx-lab/FluxDown/v0.6.10/logo.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zerx-lab/FluxDown@v0.6.10/logo.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "utilities",
@@ -2558,7 +2583,7 @@
       "developerName": "Chachirie",
       "subtitle": "Sega Dreamcast / Naomi / Atomiswave 街机模拟器",
       "localizedDescription": "Flycast 的社区 iOS 移植（非官方），模拟 Dreamcast 主机和 Naomi、Naomi 2、Atomiswave 街机基板，配合 StikDebug 开 JIT 运行，游戏和 BIOS 需自备。",
-      "iconURL": "https://raw.githubusercontent.com/chachillie/Flycast-iOS/main/shell/linux/flycast.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/chachillie/Flycast-iOS@main/shell/linux/flycast.png",
       "tintColor": "#9B54FD",
       "category": "games",
       "versions": [
@@ -2593,7 +2618,7 @@
       "developerName": "hajisensai",
       "subtitle": "沉浸式语言学习阅读器",
       "localizedDescription": "Fushi 是开源语言学习工具，EPUB 阅读加视频字幕查词。",
-      "iconURL": "https://raw.githubusercontent.com/hajisensai/Fushi/v3.4.2/fushi/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/hajisensai/Fushi@v3.4.2/fushi/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "books",
@@ -2661,20 +2686,20 @@
     {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
-      "developerName": "Lucas04-nhr",
+      "developerName": "huamidev",
       "subtitle": "MobileGestalt 系统参数编辑器",
       "localizedDescription": "编辑 MobileGestalt 系统参数，带地区码调整、设备预设、备份和字段编辑器。",
-      "iconURL": "https://raw.githubusercontent.com/huamidev/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/GestaltX/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/images/home.webp"
       ],
-      "tintColor": "#3A3A3C",
+      "tintColor": "#007AFF",
       "category": "utilities",
       "versions": [
         {
-          "version": "2.0.1",
-          "date": "2026-12-23",
-          "size": 8042511,
+          "version": "1.2.4",
+          "date": "2026-12-22T17:32:00Z",
+          "size": 7142403,
           "minOSVersion": "26.0"
         }
       ]
@@ -2685,7 +2710,7 @@
       "developerName": "hugeBlack",
       "subtitle": "给侧载应用开启大内存权限",
       "localizedDescription": "不用 Xcode，给侧载应用开启“增加内存上限”权限，让模拟器等应用能用更多内存。",
-      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/empty.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Dan1elTheMan1el/IOS-Repo@main/scrapedIcons/empty.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "versions": [
@@ -2724,7 +2749,7 @@
       "developerName": "OwnGoal Studio",
       "subtitle": "远程打开其他设备的终端",
       "localizedDescription": "从 iPhone/iPad 远程打开运行 iGhostVT 的其他设备上的终端。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/GhostRemote/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/images/settings.webp"
@@ -2734,8 +2759,8 @@
       "versions": [
         {
           "version": "1.7.5",
-          "date": "2026-12-25T11:50:52Z",
-          "size": 7137097,
+          "date": "2026-12-25T05:24:09Z",
+          "size": 7080436,
           "minOSVersion": "15.0"
         }
       ]
@@ -2746,7 +2771,7 @@
       "developerName": "rebelancap",
       "subtitle": "马里奥64移植",
       "localizedDescription": "Ghostship 是开源移植，需自备正版游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/ghostship.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rebelancap/all-ports@main/assets/ghostship.png",
       "screenshotURLs": [],
       "tintColor": "#6A5ACD",
       "category": "games",
@@ -2801,7 +2826,7 @@
       "developerName": "Yoroin",
       "subtitle": "基于 iOS 画中画的悬浮窗高刷辅助工具",
       "localizedDescription": "基于 iOS 画中画的悬浮窗工具，可辅助解锁 ProMotion 120Hz 表现，支持自定义悬浮窗大小（可完全隐藏）、后台保活以及多悬浮窗共存。适配 iOS 15–27。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/GlobalRefresh/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/frame_rate.webp",
@@ -2825,7 +2850,7 @@
       "developerName": "rebelancap",
       "subtitle": "黄金眼007移植",
       "localizedDescription": "GoldenEye 007 开源重编译移植，需自备正版游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/goldeneye.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rebelancap/all-ports@main/assets/goldeneye.png",
       "screenshotURLs": [],
       "tintColor": "#C8A03C",
       "category": "games",
@@ -2844,7 +2869,7 @@
       "developerName": "GopeedLab",
       "subtitle": "支持 HTTP、磁力、种子、HLS 的高速下载器",
       "localizedDescription": "国产开源下载管理器，支持 HTTP、FTP、HLS(m3u8)、BitTorrent 种子、磁力链接和 ed2k，多连接加速，界面现代、有中文。",
-      "iconURL": "https://raw.githubusercontent.com/GopeedLab/gopeed/main/ui/flutter/assets/icon/icon_ios_1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/GopeedLab/gopeed@main/ui/flutter/assets/icon/icon_ios_1024.png",
       "tintColor": "#2563EB",
       "category": "utilities",
       "versions": [
@@ -2898,7 +2923,7 @@
       "developerName": "81199000",
       "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
       "localizedDescription": "GuoDuo：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/GuoDuo/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/images/play.webp",
@@ -2908,9 +2933,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.2",
-          "date": "2026-12-25T12:05:24Z",
-          "size": 16519079,
+          "version": "2.1",
+          "date": "2026-12-24T15:38:25Z",
+          "size": 16441690,
           "minOSVersion": "18.4"
         }
       ]
@@ -2921,7 +2946,7 @@
       "developerName": "Weiran Zhang",
       "subtitle": "Hacker News 阅读客户端",
       "localizedDescription": "开源 Hacker News 客户端，快速浏览资讯、阅读评论、投票、收藏和搜索。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Hackers/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/comment.webp"
@@ -2943,7 +2968,7 @@
       "developerName": "oolxg",
       "subtitle": "漫画阅读应用",
       "localizedDescription": "Hanami 是开源漫画阅读与收藏应用。",
-      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/Hanami.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/oolxg/Hanami@master/Hanami/Assets.xcassets/AppIcon.appiconset/icon@2x.png",
       "screenshotURLs": [],
       "tintColor": "E91E63",
       "category": "other",
@@ -2962,7 +2987,7 @@
       "developerName": "dynnx",
       "subtitle": "Stremio 影音客户端",
       "localizedDescription": "iPhone/iPad 影音应用：用自己的 Stremio 插件看电影、剧集、动漫与直播，需 iOS 26。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/dynnx/Harbor-iOS/main/docs/images/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/dynnx/Harbor-iOS@main/docs/images/icon.png",
       "tintColor": "#27D72D",
       "category": "entertainment",
       "versions": [
@@ -2998,7 +3023,7 @@
       "developerName": "hseons",
       "subtitle": "应用数据管理与缓存清理",
       "localizedDescription": "开源应用数据管理器，可备份恢复应用数据、清理指定应用的缓存和临时文件。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HDmanager/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/HDmanager/icon.webp",
       "tintColor": "#242529",
       "category": "utilities",
       "versions": [
@@ -3016,7 +3041,7 @@
       "developerName": "E5N97",
       "subtitle": "游戏库与应用运行器",
       "localizedDescription": "Helix 是开源的主机风游戏库，把 iPhone/iPad 上的游戏和应用做成卡带式收藏陈列，方便集中打开和管理。",
-      "iconURL": "https://raw.githubusercontent.com/E5N97/helix/main/docs/source-icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/E5N97/helix@main/docs/source-icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/E5N97/helix/main/docs/screenshots/ipad-console.jpg",
         "https://raw.githubusercontent.com/E5N97/helix/main/docs/screenshots/ipad-cartridges.jpg",
@@ -3079,7 +3104,7 @@
       "developerName": "zxsos",
       "subtitle": "按需接入第三方插件与站点订阅的纯壳视频客户端",
       "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/HGhubX/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/category.webp",
@@ -3102,7 +3127,7 @@
       "developerName": "hiddify",
       "subtitle": "支持多协议与订阅格式的开源代理/VPN 客户端",
       "localizedDescription": "基于 sing-box，支持 VLESS、VMess、Trojan、Reality、Shadowsocks、Hysteria2、TUIC、WireGuard 等协议和 sing-box/V2Ray/Clash 订阅格式，自动测速选最快节点，有简体中文。含 Packet Tunnel 网络扩展，个人免费 Apple ID 重签后隧道权限能否正常启用需真机验证。节点/订阅需自备。",
-      "iconURL": "https://raw.githubusercontent.com/hiddify/hiddify-app/main/fastlane/metadata/android/en-US/images/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/hiddify/hiddify-app@main/fastlane/metadata/android/en-US/images/icon.png",
       "tintColor": "#F5C518",
       "category": "utilities",
       "versions": [
@@ -3119,7 +3144,7 @@
       "developerName": "oledz-i",
       "subtitle": "PS Vita / 3DS / Switch 三合一模拟器",
       "localizedDescription": "基于 Vita3K、Azahar、Eden 核心，导入游戏自动选对应模拟器。PS Vita 风格主屏、即时存档、云存档、可自定义触屏按键、手柄支持、外置存储；3.0 新增实验性 Switch 游戏和原生 Metal 渲染。需 A12 以上芯片、通过 StikDebug 等开 JIT，游戏/固件/密钥需自备。原名 Vita3KiOS。",
-      "iconURL": "https://raw.githubusercontent.com/oledz-i/Hinoki/main/dist/altstore/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/oledz-i/Hinoki@main/dist/altstore/icon.png",
       "tintColor": "#22392E",
       "category": "games",
       "versions": [
@@ -3155,7 +3180,7 @@
       "developerName": "Giray Coskun",
       "subtitle": "自建家庭媒体栈的原生 iOS 客户端",
       "localizedDescription": "配合自托管的 Hubblarr 网关使用，在 iPhone 上浏览和管理自己的媒体库，另有可安装的 PWA 版本。需要自备服务器部署网关，普通用户门槛较高。",
-      "iconURL": "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/ios/altstore/icon-512.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/giraycoskun/hubblarr@main/ios/altstore/icon-512.png",
       "tintColor": "#6366F1",
       "category": "entertainment",
       "versions": [
@@ -3172,7 +3197,7 @@
       "developerName": "Leviidev",
       "subtitle": "在 iOS 上运行安卓应用",
       "localizedDescription": "把 APK 拖进来即可全屏运行安卓应用，基于 QEMU 虚拟机，需 JIT 支持。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Husk/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/images/settings.webp"
@@ -3194,7 +3219,7 @@
       "developerName": "Absenti",
       "subtitle": "在 iPhone 上构建 Switch 游戏",
       "localizedDescription": "把自备的 Switch 游戏镜像在 iPhone 本机转换成原生 iOS 构建并游玩，实验性质。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/iBuilder/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/build.webp",
@@ -3245,7 +3270,7 @@
       "developerName": "kuscholar",
       "subtitle": "在 iPhone 玩 Steam 游戏",
       "localizedDescription": "运行 Steam 大屏模式和兼容的 Windows 游戏，基于 Madeira、Wine 与 FEX，实验性质。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/iDeck/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/images/configuration.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/images/steam-home.webp"
@@ -3267,7 +3292,7 @@
       "developerName": "Kryvanta",
       "subtitle": "iPhone 桌面模式",
       "localizedDescription": "给 iPhone/iPad 的桌面模式：可移动窗口、浏览器、文件与小组件，可在外接屏或浏览器里运行 IPA 应用，无需越狱。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/Kryvanta/iDesk/main/iDesk/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Kryvanta/iDesk@main/iDesk/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#552CB3",
       "category": "utilities",
       "versions": [
@@ -3394,7 +3419,7 @@
       "developerName": "Amer Alotaibi",
       "subtitle": "追踪侧载应用的 GitHub 更新",
       "localizedDescription": "追踪侧载 iOS 应用的 GitHub Release 更新，把新 IPA 交给 SideStore、AltStore、Feather 等签名安装。",
-      "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ahalotaibi/IPA-Watch@v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "screenshots": [],
       "tintColor": "59A6FF",
       "category": "utilities",
@@ -3413,7 +3438,7 @@
       "developerName": "mengangs",
       "subtitle": "下载 App Store 的历史版本与已下架应用",
       "localizedDescription": "在 iPhone 与 iPad 上搜索、下载并安装你已拥有的应用——包括历史版本与已下架应用，支持区域价格比较与原生安装。支持 iPhone、iPad、Apple TV 与 Mac 应用，提供 11 种语言。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/iPadn/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/images/search.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/images/detail.webp",
@@ -3437,7 +3462,7 @@
       "developerName": "reefbarman",
       "subtitle": "PS5 远程游玩",
       "localizedDescription": "PS5 Remote Play 开源客户端（基于 chiaki-ng）：局域网串流 PS5 到 iPhone，支持 DualSense 等手柄、HEVC/HDR、最高 1080p60。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/reefbarman/iPlay5/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/reefbarman/iPlay5@main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#7F2EC0",
       "category": "entertainment",
       "versions": [
@@ -3455,7 +3480,7 @@
       "developerName": "NexSideloading",
       "subtitle": "给侧载应用开启大内存权限",
       "localizedDescription": "在设备上给侧载应用添加大内存与扩展虚拟地址权限，登录签名用的 Apple 账号即可操作。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/iRAM-Plus/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/images/start.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/images/app.webp",
@@ -3478,7 +3503,7 @@
       "developerName": "copymuse",
       "subtitle": "面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具",
       "localizedDescription": "iReloc 是一款运行在 iPhone 与 iPad 本机的外设级定位模拟应用，通过系统 CoreAccessories 创建虚拟外设并以标准 GPS 配件身份注入实时坐标。无需实体外设、电脑、VPN 或 Wi-Fi，可在蜂窝网络下独立运行。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/iReloc/icon.webp",
       "tintColor": "#007AFF",
       "category": "utilities",
       "versions": [
@@ -3496,7 +3521,7 @@
       "developerName": "intraducine",
       "subtitle": "实验性 Windows 游戏运行时",
       "localizedDescription": "在 iPhone/iPad 上运行 Windows 游戏，带游戏库和触屏、键盘、鼠标、手柄支持，需 JIT 与自备游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Iridium/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Iridium/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Iridium/images/all-games.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Iridium/images/settings.webp"
@@ -3515,11 +3540,10 @@
     {
       "name": "iSH",
       "bundleIdentifier": "app.ish.iSH",
-      "developerName": "ish-app (TBL)",
+      "developerName": "Theodore Dubois and contributors",
       "subtitle": "iOS 上的 Linux 终端",
       "localizedDescription": "在 iOS 本地运行 Linux shell 环境，基于用户态 x86 模拟器。",
-      "iconURL": "https://github.com/ish-app.png",
-      "screenshots": [],
+      "iconURL": "https://ish.app/assets/icon-full.png",
       "screenshotURLs": [
         "https://ish.app/assets/front-iphone-full.png"
       ],
@@ -3527,10 +3551,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.3.3",
-          "date": "2026-08-22T06:20:16Z",
-          "size": 4602446,
-          "minOSVersion": "11.0"
+          "version": "1.3.2",
+          "date": "2023-04-23T04:37:22+00:00",
+          "size": 4183791
         }
       ]
     },
@@ -3540,7 +3563,7 @@
       "developerName": "XITRIX",
       "subtitle": "iOS 种子下载客户端",
       "localizedDescription": "支持文件 App 的种子下载客户端，可后台下载，带灵动岛进度显示。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/iTorrent/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/detail.webp",
@@ -3581,7 +3604,7 @@
       "developerName": "John Buckman",
       "subtitle": "在 iPhone 上运行 Tcl/Tk 程序的解释器",
       "localizedDescription": "AndroWish/undroidwish 的 iOS 移植，内置 Tcl/Tk 与 SDL2，可运行完整的 Tk 图形界面程序。因可加载第三方代码无法上架 App Store，只能侧载，适合 Tcl 开发者与极客在移动端跑脚本和 GUI 工具。",
-      "iconURL": "https://raw.githubusercontent.com/johnbuckman/iwish/main/assets/iwish-icon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/johnbuckman/iwish@main/assets/iwish-icon-1024.png",
       "tintColor": "#2563EB",
       "category": "developer",
       "versions": [
@@ -3598,7 +3621,7 @@
       "developerName": "my-name-is-alan",
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器",
       "localizedDescription": "i短剧是一款面向 iOS / iPadOS（16.0+）的跨端播放与阅读框架。App 本身不内置任何片源、书源、漫画源或频道，支持通过插件、TVBox 配置、本地小说与 Telegram 频道导入内容，提供视频播放、漫画阅读、小说听书等功能。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/iDuanJu/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/01-home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/02-channels.webp",
@@ -3649,7 +3672,7 @@
       "developerName": "Altria",
       "subtitle": "Jellyfin 和 Emby 媒体库客户端",
       "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Jellume/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/servers.webp",
@@ -3673,7 +3696,7 @@
       "developerName": "JellyBook",
       "subtitle": "Jellyfin图书阅读",
       "localizedDescription": "JellyBook 是开源阅读应用，读 Jellyfin 里的图书与漫画。",
-      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/JellyBook.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/JellyBookOrg/JellyBook@main/assets/images/Icon.png",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/JellyBookOrg/JellyBook/main/assets/githubImages/screenshots/Phone/LibraryView.png",
         "https://raw.githubusercontent.com/JellyBookOrg/JellyBook/main/assets/githubImages/screenshots/Phone/CollectionScreenView.png",
@@ -3697,7 +3720,7 @@
       "developerName": "Baconium",
       "subtitle": "在 iOS 运行 Minecraft Java 版服务器",
       "localizedDescription": "在 iOS 上运行 Minecraft Java 版服务器的工具。",
-      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.baconmania.jessi.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Dan1elTheMan1el/IOS-Repo@main/scrapedIcons/com.baconmania.jessi.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "versions": [
@@ -3714,7 +3737,7 @@
       "developerName": "jiangtian616",
       "subtitle": "E-Hentai/ExHentai 漫画客户端",
       "localizedDescription": "跨平台 E-Hentai 与 ExHentai 漫画阅读客户端，内容多为成人向。",
-      "iconURL": "https://raw.githubusercontent.com/jiangtian616/JHenTai/master/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/jiangtian616/JHenTai@master/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#B5AE12",
       "category": "entertainment",
       "versions": [
@@ -3732,7 +3755,7 @@
       "developerName": "Predidit",
       "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 Flutter 实现。",
       "localizedDescription": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。\n\n其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Kazumi/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/timetable.webp",
@@ -3758,7 +3781,7 @@
       "developerName": "LinkPass888",
       "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。",
       "localizedDescription": "基于自定义规则的番剧采集与在线观看客户端，带弹幕。原生 SwiftUI 实现，界面使用 iOS 26 的液态玻璃材质，随系统外观与辅助功能设置变化。\n\n内置 mpv 播放内核与 Anime4K 实时超分辨率，支持弹弹play 弹幕、Bangumi 追番绑定、时间表、下载与 WebDAV 备份。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Kazumi-Swift/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/01-recommend.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/02-detail.webp",
@@ -3799,7 +3822,7 @@
       "developerName": "linroid",
       "subtitle": "多连接并行下载管理器，支持 WebDAV 与种子",
       "localizedDescription": "把每个下载拆成多条并行连接，支持普通链接、FTP/FTPS、WebDAV（Nextcloud/NAS）、种子和磁力，断点续传；有简体中文，iOS 15+。项目未到 1.0，可能有粗糙之处。",
-      "iconURL": "https://raw.githubusercontent.com/linroid/Ketch/main/app/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/linroid/Ketch@main/app/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "#0EA5E9",
       "category": "utilities",
       "versions": [
@@ -3817,7 +3840,7 @@
       "developerName": "MatteoFX1",
       "subtitle": "开源离线导航",
       "localizedDescription": "免费开源导航应用：实时路况、测速提醒与离线地图，无需账号、无追踪。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/MatteoFX1/kite-maps/main/docs/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/MatteoFX1/kite-maps@main/docs/icon.png",
       "tintColor": "#2F44CF",
       "category": "utilities",
       "versions": [
@@ -3835,7 +3858,7 @@
       "developerName": "AnRomanianGuy",
       "subtitle": "Kavita 阅读客户端",
       "localizedDescription": "原生 iOS Kavita 客户端：读漫画、EPUB 与 PDF，支持离线下载。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/AnRomanianGuy/Klover-Kavita-IOS/main/Klover/Assets.xcassets/IconMark.imageset/IconMark.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/AnRomanianGuy/Klover-Kavita-IOS@main/Klover/Assets.xcassets/IconMark.imageset/IconMark.png",
       "tintColor": "#AFB62F",
       "category": "books",
       "versions": [
@@ -3853,7 +3876,7 @@
       "developerName": "Mac-XK",
       "subtitle": "基于 SwiftUI 的多源音乐聚合播放器",
       "localizedDescription": "基于 SwiftUI 开发的多源音乐聚合播放器，支持 iOS/macOS。内置酷我、酷狗、QQ 音乐、网易云、咪咕等多平台音源，支持 LRC 歌词同步、全局搜索、后台播放与深色主题，并可通过 JS 脚本导入自定义音源。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/KMusic/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/recommendation.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/playlist.webp",
@@ -3894,7 +3917,7 @@
       "developerName": "Kodi Team",
       "subtitle": "开源全能媒体中心",
       "localizedDescription": "免费开源媒体播放器，播放本地与网络的视频、音乐和图片，支持插件扩展。",
-      "iconURL": "https://raw.githubusercontent.com/Randomblock1/randomsource/master/assets/kodi.jpg",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Randomblock1/randomsource@master/assets/kodi.jpg",
       "screenshotURLs": [
         "https://i.imgur.com/W0S0JaF.jpg",
         "https://i.imgur.com/KB1juNm.jpg"
@@ -3930,17 +3953,17 @@
     {
       "name": "Ksign",
       "bundleIdentifier": "nya.asami.ksign",
-      "developerName": "Nagata Asami",
+      "developerName": "Nyasami",
       "subtitle": "设备端 IPA 签名工具",
       "localizedDescription": "更清爽的 ESign 类签名工具，用自己的证书在设备上签名安装 IPA，无需电脑。",
-      "iconURL": "https://github.com/Nyasami/Ksign/blob/v1.5/Ksign/Resources/Assets.xcassets/AppIcon.appiconset/Ksign-default.png?raw=true",
-      "tintColor": "3c94fc",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Nyasami/Ksign@main/Ksign/Resources/Assets.xcassets/AppIcon.appiconset/Ksign-default.png",
+      "tintColor": "#2496FD",
       "category": "utilities",
       "versions": [
         {
           "version": "1.6",
-          "date": "2026-05-25T21:17:37+07:00",
-          "size": 14000000,
+          "date": "2026-05-24",
+          "size": 16394645,
           "minOSVersion": "16.0"
         }
       ]
@@ -3951,7 +3974,7 @@
       "developerName": "missuo",
       "subtitle": "原生 NetEase Cloud Music iOS 客户端（雲の音）",
       "localizedDescription": "Kumone（雲の音）— native NetEase Cloud Music client for iOS. Talks directly to NetEase's real API with no third-party server: QR-code login, gray-track unblocking, synced lyrics with translation, immersive artwork-tinted now-playing, and playlist management.\n\nSupports English and Simplified Chinese localization.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Kumone/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/images/search.webp",
@@ -3993,7 +4016,7 @@
       "developerName": "rebelancap",
       "subtitle": "班卓熊大冒险移植",
       "localizedDescription": "Lighthouse 是开源移植，需自备正版游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/lighthouse.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rebelancap/all-ports@main/assets/lighthouse.png",
       "screenshotURLs": [],
       "tintColor": "#2A4A8C",
       "category": "games",
@@ -4012,7 +4035,7 @@
       "developerName": "LightNovelShelf",
       "subtitle": "轻书架官方 Flutter 客户端",
       "localizedDescription": "轻书架官方 Flutter 客户端，面向 iOS、iPadOS 与 Android，支持书架管理、在线阅读、翻页动画、双页阅读与自动更新。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/LightNovelShelf/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/images/community.webp"
@@ -4034,7 +4057,7 @@
       "developerName": "liuliuya2333",
       "subtitle": "轻盈顺滑的第三方BiliBili客户端",
       "localizedDescription": "使用 SwiftUI / UIKit 从头编写的原生第三方BiliBili客户端，支持 mpv / AVPlayer 双内核、弹幕、画中画与离线缓存，适配 iOS 26 Liquid Glass。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/LiLite/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/images/play.webp",
@@ -4058,7 +4081,7 @@
       "developerName": "Visxoz",
       "subtitle": "YT Music 客户端",
       "localizedDescription": "原生 SwiftUI 的 YouTube Music 第三方客户端（非官方、非改版注入）：无缝播放、逐字歌词、离线下载、均衡器与睡眠定时。需 iOS 26.0 及以上。",
-      "iconURL": "https://raw.githubusercontent.com/Visxoz/Lily-ios/main/docs/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Visxoz/Lily-ios@main/docs/icon.png",
       "tintColor": "#2AD49B",
       "category": "entertainment",
       "versions": [
@@ -4094,7 +4117,7 @@
       "developerName": "Leminos",
       "subtitle": "在 iOS 运行 ARM64 Linux",
       "localizedDescription": "免越狱、免虚拟机、免 JIT，在 iOS 上运行 ARM64 Linux 应用和桌面环境。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LinuxRunner/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/LinuxRunner/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LinuxRunner/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LinuxRunner/images/terminal.webp",
@@ -4117,7 +4140,7 @@
       "developerName": "zhosix",
       "subtitle": "为多款 iPhone 应用开启液态玻璃界面",
       "localizedDescription": "在非 iPhone Duo 的直板 iPhone 上，以数据层方式为微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评和 TikTok 开启液态玻璃界面。仅修改应用本地的实验/灰度配置，不注入、不重签、不越狱；需 iOS 26 或更新版本。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiquidGlassHelper/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/LiquidGlassHelper/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiquidGlassHelper/images/guide.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiquidGlassHelper/images/main.webp"
@@ -4139,7 +4162,7 @@
       "developerName": "noneedtobesad7-sketch",
       "subtitle": "LC 应用管理",
       "localizedDescription": "在 LiveContainer 里管理侧载应用：商店源、GitHub 绑定与外链三种更新来源，下载、更新检查、IPA 归档与更新前快照。未签名 IPA，需 iOS 17.6 及以上。",
-      "iconURL": "https://raw.githubusercontent.com/noneedtobesad7-sketch/Livebox/main/screenshots/livebox_icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/noneedtobesad7-sketch/Livebox@main/screenshots/livebox_icon.png",
       "tintColor": "#C0702A",
       "category": "utilities",
       "versions": [
@@ -4157,7 +4180,7 @@
       "developerName": "LiveContainer Team",
       "subtitle": "免安装运行 iOS 应用",
       "localizedDescription": "不用真正安装就能运行 iOS 应用的启动器，此版本内置 SideStore 刷新应用。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/LiveContainer+SideStore/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/images/apps.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/images/sources.webp",
@@ -4180,7 +4203,7 @@
       "developerName": "DanielTheManiel",
       "subtitle": "把网页跳转到 LiveContainer 打开",
       "localizedDescription": "通过 Safari 扩展把匹配的网页在 LiveContainer 中打开，可维护跳转规则列表。",
-      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/LiveRedirect/refs/heads/main/DynamicRedirect%20Extension/images/icon-256.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Dan1elTheMan1el/LiveRedirect@main/DynamicRedirect%20Extension/images/icon-256.png",
       "screenshots": [
         "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/screenshots/LiveRedirector1.png",
         "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/screenshots/LiveRedirector2.png"
@@ -4201,7 +4224,7 @@
       "developerName": "hyc1743",
       "subtitle": "本地语音输入整理",
       "localizedDescription": "全本地运行的语音输入与口语整理工具，基于 Qwen3 语音识别与文本整理模型在神经引擎离线推理，带自定义键盘。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/hyc1743/local-typeless/main/App/LocalTypeless/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/hyc1743/local-typeless@main/App/LocalTypeless/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#31BE31",
       "category": "utilities",
       "versions": [
@@ -4219,7 +4242,7 @@
       "developerName": "ChrisMack32",
       "subtitle": "免费开源虚拟定位工具",
       "localizedDescription": "点地图、搜地点或模拟路线修改 iPhone 报告位置，地图等应用会看到模拟坐标。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Locus/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/map.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/spoofing.webp",
@@ -4243,7 +4266,7 @@
       "developerName": "FindMalek",
       "subtitle": "连接自建 Navidrome/Subsonic 音乐库的播放器",
       "localizedDescription": "原生 SwiftUI 音乐客户端，连接自己的 lodesong/Navidrome/Subsonic 服务器，音乐库存在手机上、支持锁屏播放与歌单下载。需要 iOS 26 以上且自备音乐服务器，体积很小。",
-      "iconURL": "https://raw.githubusercontent.com/FindMalek/lodesong/main/apps/ios/altstore/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/FindMalek/lodesong@main/apps/ios/altstore/icon.png",
       "tintColor": "#EC4899",
       "category": "music",
       "versions": [
@@ -4261,7 +4284,7 @@
       "developerName": "lpfoj",
       "subtitle": "开源 PS4/PS5 模拟器",
       "localizedDescription": "开源 PlayStation 4/5 模拟器，iOS 版目前支持 PS4 游戏，需 iOS 26+ 与 JIT。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/LSX4/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/images/settings.webp"
@@ -4283,7 +4306,7 @@
       "developerName": "funnycups",
       "subtitle": "LLM角色对话前端",
       "localizedDescription": "Luker 是开源大模型前端，面向进阶用户的角色对话界面。",
-      "iconURL": "https://raw.githubusercontent.com/funnycups/Luker/v2.10.0/ios-app/Luker/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/funnycups/Luker@v2.10.0/ios-app/Luker/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "utilities",
@@ -4302,7 +4325,7 @@
       "developerName": "Kyumin",
       "subtitle": "自建音乐库播放器",
       "localizedDescription": "原生开源播放器，连接自己的 Navidrome、OpenSubsonic 或 Jellyfin 音乐库，带逐字歌词。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Luma-Music/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Luma-Music/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Luma-Music/images/album-page-hopeless-romantic.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Luma-Music/images/lock-screen-childhood.webp",
@@ -4326,7 +4349,7 @@
       "developerName": "m17y",
       "subtitle": "影音聚合与直播",
       "localizedDescription": "跨平台影音聚合客户端，基于 PandaTv 二次开发，含影视、短剧、电视直播与弹幕。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/m17y/LumiTV/main/resources/app-icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/m17y/LumiTV@main/resources/app-icon.png",
       "tintColor": "#8E35CE",
       "category": "entertainment",
       "versions": [
@@ -4380,7 +4403,7 @@
       "developerName": "Will Faust",
       "subtitle": "在 iPhone 玩 Windows 游戏",
       "localizedDescription": "在单个 iOS 应用内运行未修改的 x86-64 Windows 游戏，FEX-Emu 翻译、Wine 提供 Windows 环境。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Madeira/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/images/introduction.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/images/main.webp",
@@ -4424,7 +4447,7 @@
       "developerName": "Manic EMU Development Team",
       "subtitle": "全合一复古游戏模拟器",
       "localizedDescription": "一站式复古模拟器，涵盖主机、街机、电脑和 Java 手机游戏，带存档、金手指和成就。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/ManicEMU/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/landscape.webp",
@@ -4466,7 +4489,7 @@
       "developerName": "Mattermost",
       "subtitle": "自建 Mattermost 团队协作服务器的官方客户端",
       "localizedDescription": "频道、话题、私信、文件分享，连接自己或公司搭建的 Mattermost 服务器。需有服务器才用得上；个人重签后推送通知大概率受限。",
-      "iconURL": "https://raw.githubusercontent.com/mattermost/mattermost-mobile/main/fastlane/metadata/android/en-US/images/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/mattermost/mattermost-mobile@main/fastlane/metadata/android/en-US/images/icon.png",
       "tintColor": "#1C58D9",
       "category": "social",
       "versions": [
@@ -4483,7 +4506,7 @@
       "developerName": "EPXiaohua",
       "subtitle": "基于酷狗音乐 API 的 Material 3 音乐播放器",
       "localizedDescription": "基于酷狗音乐 API 的 Flutter 音乐播放器，内置嵌入式 Rust API 服务器，无需外部服务器即可使用。提供 MD3 与 Apple Music 风格播放页、逐字歌词与多种音频输出能力。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/MD3Music-iOS/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/images/player.webp",
@@ -4495,9 +4518,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "6.4.1",
-          "date": "2026-12-25T08:27:27Z",
-          "size": 59313371,
+          "version": "6.2.0",
+          "date": "2026-11-09T08:34:00Z",
+          "size": 59561466,
           "minOSVersion": "15.0"
         }
       ]
@@ -4526,7 +4549,7 @@
       "developerName": "999sian",
       "subtitle": "任天堂明星大乱斗 DX 原生移植",
       "localizedDescription": "基于反编译项目的《任天堂明星大乱斗 DX》原生移植，现代渲染，需自备游戏镜像。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Melee-PC/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/images/title.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/images/character-select.webp",
@@ -4568,7 +4591,7 @@
       "developerName": "youshen2",
       "subtitle": "使用 SwiftUI 开发的网易云音乐第三方客户端",
       "localizedDescription": "面向 iPhone、iPad 与 Apple Watch 的原生网易云音乐客户端，使用 SwiftUI 构建，参考 Apple Music 的 Liquid Glass 设计，支持逐字歌词、文字 PV 歌词、全屏天际歌词等特色功能。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/MeloX/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/images/library.webp",
@@ -4592,7 +4615,7 @@
       "developerName": "abooodix0",
       "subtitle": "iOS 进程与性能监视器",
       "localizedDescription": "显示全机 CPU、内存实时占用和进程快照，查看内存、CPU 时间与 I/O 计数。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/MetricMeasurement/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/images/main.webp"
       ],
@@ -4613,7 +4636,7 @@
       "developerName": "MetrolistGroup",
       "subtitle": "YouTube Music客户端",
       "localizedDescription": "Metrolist 是开源 YouTube Music 第三方客户端，Material 设计。",
-      "iconURL": "https://raw.githubusercontent.com/MetrolistGroup/Metrolist/v14.1.0/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/MetrolistGroup/Metrolist@v14.1.0/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "entertainment",
@@ -4654,7 +4677,7 @@
       "developerName": "ResistanceTo",
       "subtitle": "电池充电功率监测",
       "localizedDescription": "监测充电真实功率、发热损耗和各温度传感器读数。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/MiniWatts/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/images/power.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/images/thermal.webp",
@@ -4743,7 +4766,7 @@
       "developerName": "zarzet",
       "subtitle": "高解析音乐播放器",
       "localizedDescription": "支持高解析与无损输出、逐字同步歌词和扩展下载的音乐应用。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Mornye/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/nowplaying.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/lyrics.webp",
@@ -4767,7 +4790,7 @@
       "developerName": "Eabusham2",
       "subtitle": "移动侦测录像相机",
       "localizedDescription": "Motion Camera 是开源相机应用，检测到画面移动时自动录制片段。",
-      "iconURL": "https://raw.githubusercontent.com/Eabusham2/MotionCamera/main/MotionCamera/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Eabusham2/MotionCamera@main/MotionCamera/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#2FD8A0",
       "category": "photo-video",
       "versions": [
@@ -4785,7 +4808,7 @@
       "developerName": "jxxghp",
       "subtitle": "MoviePilot 的 iOS 原生客户端",
       "localizedDescription": "MoviePilot 的 iOS 客户端，使用系统原生导航、搜索与快捷面板，业务页面、弹窗和插件界面复用 MoviePilot-Frontend，支持 iOS 26+ 的 Liquid Glass、侧滑返回、卡片长按菜单与前后台恢复。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/MoviePilot-App/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/images/recommend.webp",
@@ -4795,9 +4818,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.1.6",
-          "date": "2026-12-25T09:51:54Z",
-          "size": 31145590,
+          "version": "2.1.5",
+          "date": "2026-12-22T02:16:07Z",
+          "size": 31067285,
           "minOSVersion": "17.0"
         }
       ]
@@ -4808,7 +4831,7 @@
       "developerName": "singleton-altman",
       "subtitle": "MoviePilot 移动端，基于 Flutter 实现",
       "localizedDescription": "基于 MoviePilot 的 Flutter 跨端客户端，对接 MoviePilot v2 API，在手机上完成订阅、搜索、下载、整理与系统运维等常用操作。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/MoviePilotLite/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/recommend.webp",
@@ -4831,7 +4854,7 @@
       "developerName": "WeiDongTang",
       "subtitle": "NAS 与第三方音源播放",
       "localizedDescription": "可自托管的 iOS 音乐播放器：连接群晖 / 飞牛 NAS 与 OpenSubsonic 服务，支持第三方音源、下载管理与 CarPlay。基于 Beans-Music 修改的第三方项目。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/WeiDongTang/MTune-iOS/main/Beans/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/WeiDongTang/MTune-iOS@main/Beans/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#69D42F",
       "category": "entertainment",
       "versions": [
@@ -4849,7 +4872,7 @@
       "developerName": "guohuiyuan",
       "subtitle": "多源音乐搜索下载",
       "localizedDescription": "跨平台音乐搜索与下载应用，请只获取你有权访问的内容。",
-      "iconURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/guohuiyuan/go-music-dl@main/internal/web/templates/static/images/icon.png",
       "screenshots": [],
       "tintColor": "4455AA",
       "category": "entertainment",
@@ -4886,7 +4909,7 @@
       "developerName": "dddevid",
       "subtitle": "Navidrome/Subsonic 音乐客户端",
       "localizedDescription": "免费的自建音乐库客户端，串流 Navidrome、Subsonic 或 Airsonic 服务器的音乐。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Musly/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/images/detail.webp",
@@ -4909,16 +4932,20 @@
       "developerName": "margbug01",
       "subtitle": "开源原生十合一视频、直播、小说与有声书客户端",
       "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
-      "iconURL": "https://github.com/margbug01.png",
-      "screenshots": [],
-      "tintColor": "4455AA",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/MyDouyin/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/3.webp"
+      ],
+      "tintColor": "#25F4EE",
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.4.17",
-          "date": "2026-12-25T09:44:09Z",
-          "size": 18383348,
-          "minOSVersion": "15.0"
+          "version": "0.4.16",
+          "date": "2026-12-25T05:17:52Z",
+          "size": 18361483,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -5008,7 +5035,7 @@
       "developerName": "AimesSoft",
       "subtitle": "本地视频播放器",
       "localizedDescription": "NipaPlay-Reload 是开源跨平台本地视频播放器，支持弹幕等功能。",
-      "iconURL": "https://raw.githubusercontent.com/AimesSoft/NipaPlay-Reload/v1.11.9/icons/new-icon-apple.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/AimesSoft/NipaPlay-Reload@v1.11.9/icons/new-icon-apple.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "entertainment",
@@ -5027,7 +5054,7 @@
       "developerName": "weishiair",
       "subtitle": "NodeSeek客户端",
       "localizedDescription": "NoOdyssey 是开源 NodeSeek 非官方客户端。",
-      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/io.github.nodyssey.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/yebuwudong/ipa-source@main/dist/icons/io.github.nodyssey.png",
       "tintColor": "#0A84FF",
       "category": "Social",
       "versions": [
@@ -5063,7 +5090,7 @@
       "developerName": "optimalabsistem",
       "subtitle": "把 Switch 游戏转成 iOS 应用",
       "localizedDescription": "在设备上把自备的 Switch 游戏容器转换成独立原生 iOS 应用运行。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/NusaNX/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/images/main.webp"
       ],
@@ -5084,7 +5111,7 @@
       "developerName": "NuvioMedia",
       "subtitle": "开源媒体库客户端",
       "localizedDescription": "把自备媒体源整理成带封面、评分、字幕和播放进度的媒体库。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Nuvio/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Nuvio/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Nuvio/images/main.webp"
       ],
@@ -5123,7 +5150,7 @@
       "developerName": "zzanehip",
       "subtitle": "复刻 iOS 4 经典界面",
       "localizedDescription": "致敬 iOS 4 的怀旧应用，复刻当年的界面与体验。",
-      "iconURL": "https://raw.githubusercontent.com/zzanehip/The-OldOS-Project/master/OldOS/OldOS/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/zzanehip/The-OldOS-Project@master/OldOS/OldOS/Assets.xcassets/AppIcon.appiconset/1024.png",
       "screenshotURLs": [
         "https://github.com/zzanehip/The-OldOS-Project/raw/master/Images/Market_1.jpg",
         "https://github.com/zzanehip/The-OldOS-Project/raw/master/Images/Market_2.jpg",
@@ -5147,7 +5174,7 @@
       "developerName": "dragonemprorx90",
       "subtitle": "语音控制手机",
       "localizedDescription": "用语音控制 iPhone，基于 Stardive 的修改版，面向 iOS 18。第三方改版。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/dragonemprorx90/omnidive/main/vendor/iCTRL/iCTRLApp/Assets.xcassets/AppIcon.appiconset/icon_1024x1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/dragonemprorx90/omnidive@main/vendor/iCTRL/iCTRLApp/Assets.xcassets/AppIcon.appiconset/icon_1024x1024.png",
       "tintColor": "#CB2E55",
       "category": "utilities",
       "versions": [
@@ -5165,7 +5192,7 @@
       "developerName": "Predidit",
       "subtitle": "看番应用",
       "localizedDescription": "oneAnime 是开源看番应用，简洁无广告、带弹幕。",
-      "iconURL": "https://raw.githubusercontent.com/Predidit/oneAnime/1.4.7/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Predidit/oneAnime@1.4.7/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "entertainment",
@@ -5184,7 +5211,7 @@
       "developerName": "Mike Tigas",
       "subtitle": "通过 Tor 网络浏览网页的隐私浏览器",
       "localizedDescription": "iOS 上历史最久的 Tor 浏览器，流量经 Tor 网络转发、可访问 .onion 站点，带安全等级与脚本控制。速度受 Tor 网络影响，适合注重隐私的浏览场景。iOS 15+。",
-      "iconURL": "https://raw.githubusercontent.com/OnionBrowser/OnionBrowser/3.X/misc/appicon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/OnionBrowser/OnionBrowser@3.X/misc/appicon.png",
       "tintColor": "#7D4698",
       "category": "utilities",
       "versions": [
@@ -5202,7 +5229,7 @@
       "developerName": "verback2308",
       "subtitle": "轻量 YouTube 客户端",
       "localizedDescription": "轻量 YouTube 客户端，带 SponsorBlock 跳广告、点踩显示，最高 1080p，无广告无追踪。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Opaline/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/images/player.webp",
@@ -5225,7 +5252,7 @@
       "developerName": "Open Catbox Project",
       "subtitle": "Switch游戏运行工具",
       "localizedDescription": "Open Catbox 是开源工具，需自备正版 Switch 游戏 dump 才能运行。",
-      "iconURL": "https://raw.githubusercontent.com/vVKamiVv/Open-Catbox-Project/master/launcher/icons/128x128@2x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/vVKamiVv/Open-Catbox-Project@master/launcher/icons/128x128@2x.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "versions": [
@@ -5243,7 +5270,7 @@
       "developerName": "nekohasekai",
       "subtitle": "Mac 屏幕共享远程桌面客户端",
       "localizedDescription": "免费开源远程桌面客户端，优化 Mac 屏幕共享，也支持 VNC 与 RDP。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/OpenScreenSharing/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/images/session.webp"
       ],
@@ -5282,7 +5309,7 @@
       "developerName": "alvarolorentedev",
       "subtitle": "OpenCode移动客户端",
       "localizedDescription": "OpenCode Mobile 是开源移动端，用于连接 OpenCode 服务器编程。",
-      "iconURL": "https://raw.githubusercontent.com/alvarolorentedev/opencode-mobile/v1.0.190/assets/images/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/alvarolorentedev/opencode-mobile@v1.0.190/assets/images/icon.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "developer",
@@ -5301,7 +5328,7 @@
       "developerName": "hugeBlack",
       "subtitle": "开源 Parsec 串流客户端",
       "localizedDescription": "开源 Parsec 客户端，支持鼠标、键盘和触屏，远程串流电脑。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/OpenParsec/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/images/login.webp"
       ],
@@ -5340,7 +5367,7 @@
       "developerName": "rebelancap",
       "subtitle": "雷神之锤4移植",
       "localizedDescription": "openQ4 是 Quake 4 开源引擎移植，需自备正版游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/openq4.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rebelancap/all-ports@main/assets/openq4.png",
       "screenshotURLs": [],
       "tintColor": "#B5832A",
       "category": "games",
@@ -5377,7 +5404,7 @@
       "developerName": "OpenStrap",
       "subtitle": "穿戴健康数据应用",
       "localizedDescription": "OpenStrap Edge 是开源穿戴健康应用，查看与分析健康数据。",
-      "iconURL": "https://raw.githubusercontent.com/OpenStrap/edge/v0.14.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/OpenStrap/edge@v0.14.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "versions": [
@@ -5395,7 +5422,7 @@
       "developerName": "Guardian Project",
       "subtitle": "把整机流量走 Tor 网络的 VPN 工具",
       "localizedDescription": "Tor 官方生态的 iOS 客户端，以 VPN 模式将其他应用流量经 Tor 转发，支持网桥与雪花（Snowflake）抗审查传输。与 Onion Browser 搭配或单独使用均可。iOS 15+。",
-      "iconURL": "https://raw.githubusercontent.com/guardianproject/orbot-apple/main/Shared/Assets.xcassets/App%20Icons/AppIcon.appiconset/orbot-ios-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/guardianproject/orbot-apple@main/Shared/Assets.xcassets/App%20Icons/AppIcon.appiconset/orbot-ios-1024.png",
       "tintColor": "#7D4698",
       "category": "utilities",
       "versions": [
@@ -5436,7 +5463,7 @@
       "developerName": "MakrSas",
       "subtitle": "在 iPhone 里运行 macOS Ventura",
       "localizedDescription": "通过 QEMU 在 iPhone 上启动真实 arm64 macOS Ventura 系统，需 JIT。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Orchard/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/images/main.webp"
       ],
@@ -5457,7 +5484,7 @@
       "developerName": "ppy Pty Ltd",
       "subtitle": "开源节奏游戏 osu! 的 lazer 客户端",
       "localizedDescription": "免费节奏游戏，点圈、滑条、转盘玩法，包含 osu!/taiko/catch/mania 四种模式，支持在线谱面库、多人、排行榜，需登录 osu! 账号联网游玩。体积约 257MiB，更新频繁。",
-      "iconURL": "https://raw.githubusercontent.com/ppy/osu/master/osu.iOS/AppIcon76x76@2x~ipad.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ppy/osu@master/osu.iOS/AppIcon76x76@2x~ipad.png",
       "tintColor": "#ED8EA6",
       "category": "games",
       "versions": [
@@ -5474,7 +5501,7 @@
       "developerName": "lotusprey",
       "subtitle": "AniList客户端",
       "localizedDescription": "Otraku 是开源 AniList 非官方客户端。",
-      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/Otraku.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/lotusprey/otraku@main/fastlane/metadata/android/en-US/images/icon.png",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/lotusprey/otraku/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg",
         "https://raw.githubusercontent.com/lotusprey/otraku/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg",
@@ -5516,7 +5543,7 @@
       "developerName": "rebelancap",
       "subtitle": "纸片马里奥移植",
       "localizedDescription": "PaperBoat 是开源移植，需自备正版游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/paperboat.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rebelancap/all-ports@main/assets/paperboat.png",
       "screenshotURLs": [],
       "tintColor": "#4A5BA6",
       "category": "games",
@@ -5553,7 +5580,7 @@
       "developerName": "xheiop",
       "subtitle": "下载器远程控制",
       "localizedDescription": "Peerdeck 是开源遥控应用，管理 qBittorrent/Transmission/Flood 下载。",
-      "iconURL": "https://raw.githubusercontent.com/xheiop/Peerdeck/v1.1.0/assets/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/xheiop/Peerdeck@v1.1.0/assets/icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/xheiop/Peerdeck/v1.1.0/assets/screenshots/altstore/torrents.png",
         "https://raw.githubusercontent.com/xheiop/Peerdeck/v1.1.0/assets/screenshots/altstore/detail.png",
@@ -5577,7 +5604,7 @@
       "developerName": "Akina114",
       "subtitle": "Pixiv 第三方客户端",
       "localizedDescription": "非官方 Pixiv 排行 / 推荐 / 搜索 / 收藏 / 小说客户端，Pexiov 的原生 iOS 复刻版。第三方开源项目，与 Pixiv 官方无关。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/Akina114/Pexiov-iOS/main/assets/app-icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Akina114/Pexiov-iOS@main/assets/app-icon.png",
       "tintColor": "#AD2BB4",
       "category": "entertainment",
       "versions": [
@@ -5613,7 +5640,7 @@
       "developerName": "g8row",
       "subtitle": "备份照片到 Google Photos",
       "localizedDescription": "实验性的设备端应用，把选中的照片、视频和相册备份到 Google Photos。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/PhotosBackup/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/images/activity.webp"
@@ -5635,7 +5662,7 @@
       "developerName": "ccbkv",
       "subtitle": "多源漫画阅读器",
       "localizedDescription": "PicaComic 是开源多图源漫画阅读器（Flutter），支持多个漫画源、收藏与阅读记录。",
-      "iconURL": "https://raw.githubusercontent.com/ccbkv/PicaComic/5.1.3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ccbkv/PicaComic@5.1.3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "#F2683C",
       "category": "books",
       "versions": [
@@ -5653,7 +5680,7 @@
       "developerName": "ComicSparks",
       "subtitle": "哔咔漫画客户端",
       "localizedDescription": "无广告的哔咔漫画客户端，支持下载、离线阅读和跨设备传输。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Pikapika/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/categories_screen.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/comic_list.webp",
@@ -5677,7 +5704,7 @@
       "developerName": "G-Ray",
       "subtitle": "BT下载与串流",
       "localizedDescription": "PikaTorrent 是开源种子下载与串流应用。",
-      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/PikaTorrent.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/G-Ray/pikatorrent@main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/G-Ray/pikatorrent/main/app/android/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
         "https://raw.githubusercontent.com/G-Ray/pikatorrent/main/screenshots/mobile-dark.png",
@@ -5700,7 +5727,7 @@
       "developerName": "NihilDigit",
       "subtitle": "PikPak客户端",
       "localizedDescription": "Piko 是开源 PikPak 网盘客户端。",
-      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/dev.piko.pikpak.ios.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/yebuwudong/ipa-source@main/dist/icons/dev.piko.pikpak.ios.png",
       "tintColor": "#0A84FF",
       "category": "Utilities",
       "versions": [
@@ -5736,7 +5763,7 @@
       "developerName": "Starfallan",
       "subtitle": "基于 PiliPlus 的第三方 Fork，加入个人定制改动",
       "localizedDescription": "基于 PiliPlus 的第三方 Fork，保留上游功能并加入个人定制改动。支持导入和导出 PiliPlus 的设置与数据。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/PiliNara/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi_detail.webp",
@@ -5762,7 +5789,7 @@
       "developerName": "bggRGjQaUbCoE",
       "subtitle": "使用Flutter开发的BiliBili第三方客户端",
       "localizedDescription": "使用Flutter开发的BiliBili第三方客户端",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/PiliPlus/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/images/bangumi.webp",
@@ -5785,7 +5812,7 @@
       "developerName": "BPTPW",
       "subtitle": "哔哩哔哩第三方",
       "localizedDescription": "哔哩哔哩第三方客户端（非官方，Swift 开发，需 iOS 26）。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/BPTPW/PiliPod/main/PiliPod/AppIcon.icon/Assets/%E4%BA%AE%E8%89%B2icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/BPTPW/PiliPod@main/PiliPod/AppIcon.icon/Assets/%E4%BA%AE%E8%89%B2icon.png",
       "tintColor": "#CFA22F",
       "category": "entertainment",
       "versions": [
@@ -5803,7 +5830,7 @@
       "developerName": "ZASAonSK",
       "subtitle": "Galaxy Buds 控制",
       "localizedDescription": "在 iPhone 上控制三星 Galaxy Buds：降噪、通透与自适应模式、均衡器、手势、灯光与电量。非官方开源，未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/ZASAonSK/Pinna/main/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ZASAonSK/Pinna@main/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "#2EB2A0",
       "category": "utilities",
       "versions": [
@@ -5821,7 +5848,7 @@
       "developerName": "darriousliu",
       "subtitle": "Pixiv 第三方",
       "localizedDescription": "Pixiv 第三方客户端（非官方，开源跨平台）：插画、漫画、动图与小说，支持 AI 翻译、多账号与免代理直连。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/darriousliu/PiPixiv/master/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/darriousliu/PiPixiv@master/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
       "tintColor": "#31B12F",
       "category": "entertainment",
       "versions": [
@@ -5839,7 +5866,7 @@
       "developerName": "Duke486",
       "subtitle": "专为 iPhone 和 iPad 打造的原生 Pixiv 客户端",
       "localizedDescription": "专为 Apple 设备打造的原生 Pixiv 客户端，支持插画、漫画、动图与小说浏览，提供离线与 AI 翻译、隐私过滤与本地统计。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/PixAP/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-01-home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-02-detail.webp",
@@ -5866,7 +5893,7 @@
       "developerName": "Eslzzyl",
       "subtitle": "基于 SwiftUI 的 Pixiv 第三方客户端",
       "localizedDescription": "基于 SwiftUI 开发的 Pixiv 第三方客户端，支持 iOS/iPadOS/macOS。提供插画、漫画与小说的推荐、排行榜、搜索与收藏，内置评论系统、批量下载、数据导入导出、深色模式与主题自定义。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Pixiv-SwiftUI/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/images/recommend.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/images/detail.webp",
@@ -5889,7 +5916,7 @@
       "developerName": "frs0n",
       "subtitle": "PosterBoard 壁纸管理",
       "localizedDescription": "Placard 是开源壁纸管理工具，用于 iOS 26+ 的 PosterBoard 壁纸导入与管理。",
-      "iconURL": "https://raw.githubusercontent.com/frs0n/placard/v2.0.3/docs/images/app-icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/frs0n/placard@v2.0.3/docs/images/app-icon.png",
       "tintColor": "#B4762E",
       "category": "utilities",
       "versions": [
@@ -5989,7 +6016,7 @@
       "developerName": "Eabusham2",
       "subtitle": "本地 AI 助手",
       "localizedDescription": "PocketPilot 是开源本地 AI 助手应用，可调用 iPhone 本机工具完成任务。",
-      "iconURL": "https://raw.githubusercontent.com/Eabusham2/PocketPilot/main/PocketPilot/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Eabusham2/PocketPilot@main/PocketPilot/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#3CC8A8",
       "category": "utilities",
       "versions": [
@@ -6026,7 +6053,7 @@
       "developerName": "JosssphZhou",
       "subtitle": "开源手机智能体",
       "localizedDescription": "Poki 是开源智能体应用，可在 iPhone 上执行自动化任务。",
-      "iconURL": "https://raw.githubusercontent.com/JosssphZhou/poki/app-0.5.2/docs/images/runner/AppIcon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/JosssphZhou/poki@app-0.5.2/docs/images/runner/AppIcon-1024.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "utilities",
@@ -6099,7 +6126,7 @@
       "developerName": "hrydgard",
       "subtitle": "PSP 模拟器",
       "localizedDescription": "C++ 编写的 PSP 模拟器，在 iPhone/iPad 上玩 PSP 游戏。",
-      "iconURL": "https://raw.githubusercontent.com/hrydgard/ppsspp/master/ios/assets.xcassets/AppIcon.appiconset/icon_backfill_1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/hrydgard/ppsspp@master/ios/assets.xcassets/AppIcon.appiconset/icon_backfill_1024.png",
       "screenshots": [],
       "tintColor": "#1E88E5",
       "category": "games",
@@ -6117,7 +6144,7 @@
       "developerName": "Alzaden",
       "subtitle": "隐私浏览器",
       "localizedDescription": "iOS 隐私浏览器：Safari 风格界面，内置十万级广告拦截规则，支持 WebExtensions（iOS 18.4+）与任务管理。液态玻璃版，未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/Alzaden/PrisimBrowser/main/Prisim/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Alzaden/PrisimBrowser@main/Prisim/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#83BD32",
       "category": "utilities",
       "versions": [
@@ -6135,7 +6162,7 @@
       "developerName": "Provenance-Emu",
       "subtitle": "多主机模拟器前端",
       "localizedDescription": "多系统模拟器前端，支持 Atari、任天堂、世嘉、SNK、索尼等众多经典主机。",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets-Lite.xcassets/AppIcon.appiconset/icon-60%403x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Provenance-Emu/Provenance@develop/Provenance/Resources/Assets-Lite.xcassets/AppIcon.appiconset/icon-60%403x.png",
       "screenshots": [],
       "tintColor": "#E53935",
       "category": "games",
@@ -6172,7 +6199,7 @@
       "developerName": "CanMoqiu",
       "subtitle": "软路由代理管理客户端",
       "localizedDescription": "Android / iOS 软路由代理管理客户端：查看 OpenClash、Nikki、Mihomo 等控制器状态，切换代理、管理规则与连接。应用不含代理内核、不提供节点。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/CanMoqiu/Proxly/main/assets/app_icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/CanMoqiu/Proxly@main/assets/app_icon.png",
       "tintColor": "#C32CAC",
       "category": "utilities",
       "versions": [
@@ -6190,7 +6217,7 @@
       "developerName": "xmiguel911x",
       "subtitle": "PS3 模拟器",
       "localizedDescription": "基于 RPCS3 的 PlayStation 3 模拟器，支持奖杯、存档和多语言界面。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/PSX3IOS/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/images/install.webp",
@@ -6213,7 +6240,7 @@
       "developerName": "liuchuancong",
       "subtitle": "基于 Flutter 的开源多平台直播聚合播放器",
       "localizedDescription": "纯粹直播（Pure Live）是一款基于 Flutter 的开源第三方多平台直播聚合播放器，支持 BiliBili、虎牙、斗鱼、快手、抖音、网易 CC、Twitch 等平台，以及自定义 M3U/M3U8 直播源。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/PureLive/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/list.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/area.webp",
@@ -6236,7 +6263,7 @@
       "developerName": "rebelancap",
       "subtitle": "雷神之锤2移植",
       "localizedDescription": "q2repro 是 Quake II 开源引擎移植，需自备正版游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/q2repro.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rebelancap/all-ports@main/assets/q2repro.png",
       "screenshotURLs": [],
       "tintColor": "#7a3010",
       "category": "games",
@@ -6255,7 +6282,7 @@
       "developerName": "Michael-128",
       "subtitle": "qBittorrent 远程控制客户端",
       "localizedDescription": "远程管理 qBittorrent 下载，添加种子、浏览文件、监控进度。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/qBitControl/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc2.webp",
@@ -6280,7 +6307,7 @@
       "developerName": "Bartuzen",
       "subtitle": "qBittorrent遥控",
       "localizedDescription": "qBitController 是开源 qBittorrent 远程控制应用。",
-      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/qBitController.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Bartuzen/qBitController@master/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
       "screenshotURLs": [],
       "tintColor": "5389C7",
       "category": "utilities",
@@ -6299,7 +6326,7 @@
       "developerName": "rebelancap",
       "subtitle": "雷神之锤移植",
       "localizedDescription": "Quake 开源引擎 iOS 移植，需自备正版游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/vkquake.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rebelancap/all-ports@main/assets/vkquake.png",
       "screenshotURLs": [],
       "tintColor": "#8a1a1a",
       "category": "games",
@@ -6318,7 +6345,7 @@
       "developerName": "rebelancap",
       "subtitle": "雷神之锤3移植",
       "localizedDescription": "Quake III Arena 开源引擎移植，需自备正版游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/quake3e.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rebelancap/all-ports@main/assets/quake3e.png",
       "screenshotURLs": [],
       "tintColor": "#4a4a4a",
       "category": "games",
@@ -6355,7 +6382,7 @@
       "developerName": "TimurCravtov",
       "subtitle": "能打开 EPUB、PDF、MOBI 等多种格式的电子书阅读器",
       "localizedDescription": "打开 EPUB、PDF、MOBI、AZW3、FB2、CBZ 漫画、TXT、Markdown、Word 等文件，记住阅读位置、高亮与书签，可经 Google Drive/WebDAV/文件夹同步。iOS 16.4+，项目较新。",
-      "iconURL": "https://raw.githubusercontent.com/TimurCravtov/Readahead/main/src-tauri/icons/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/TimurCravtov/Readahead@main/src-tauri/icons/icon.png",
       "tintColor": "#0F766E",
       "category": "books",
       "versions": [
@@ -6373,7 +6400,7 @@
       "developerName": "ahpxex",
       "subtitle": "电子书阅读与书库",
       "localizedDescription": "ReadAware 是开源阅读应用，集书库管理与阅读于一体。",
-      "iconURL": "https://raw.githubusercontent.com/ahpxex/read-aware/v0.6.12/apps/desktop/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-512%402x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ahpxex/read-aware@v0.6.12/apps/desktop/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-512%402x.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "books",
@@ -6415,7 +6442,7 @@
       "developerName": "TMaume",
       "subtitle": "无畏契约助手应用",
       "localizedDescription": "开源 Valorant 助手，带 12 个主屏与锁屏小组件。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Recon-Bolt-Revived/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/career.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/duels.webp",
@@ -6440,7 +6467,7 @@
       "developerName": "oexi",
       "subtitle": "多协议远程文件管理器，中文界面",
       "localizedDescription": "一个 App 管 FTP/FTPS、SFTP、SMB、WebDAV、NFS，接入系统「文件」App，跨服务器复制、后台断点续传、音视频边下边播、代码编辑器、压缩包解压、离线文件、面容 ID 锁。iOS 17+，项目较新。",
-      "iconURL": "https://raw.githubusercontent.com/oexi/RemoteFiles/main/RemoteFiles/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/oexi/RemoteFiles@main/RemoteFiles/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#0284C7",
       "category": "utilities",
       "versions": [
@@ -6458,7 +6485,7 @@
       "developerName": "wm0104",
       "subtitle": "在 iPhone、iPad 上浏览 GitHub 与管理 Git 项目",
       "localizedDescription": "借助 Codex 辅助开发的 iOS 简易 GitHub 工具：浏览仓库与代码、编辑提交、管理发行版与 Actions，并支持本地 Git 操作。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/RepoPocket/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/images/app-home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/images/app-repository.webp",
@@ -6483,7 +6510,7 @@
       "developerName": "thatSFguy",
       "subtitle": "离线加密消息",
       "localizedDescription": "Reticulum 是开源离线加密 mesh 消息应用，无网也能通信。",
-      "iconURL": "https://raw.githubusercontent.com/thatSFguy/reticulum-mobile-app/master/fastlane/metadata/android/en-US/images/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/thatSFguy/reticulum-mobile-app@master/fastlane/metadata/android/en-US/images/icon.png",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/thatSFguy/reticulum-mobile-app/master/iosApp/screenshots/messages.jpeg",
         "https://raw.githubusercontent.com/thatSFguy/reticulum-mobile-app/master/iosApp/screenshots/nomad%20browser.png",
@@ -6531,7 +6558,7 @@
       "developerName": "TarbleFR",
       "subtitle": "复古游戏模拟前端",
       "localizedDescription": "手柄友好的主机风游戏库前端，内置 Libretro 核心及多个模拟器运行时。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/RewindBox/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/images/settings.webp"
@@ -6595,7 +6622,7 @@
       "developerName": "iam567",
       "subtitle": "大富翁4 高清重制版，新增歌舞伎町地图与大富豪模式",
       "localizedDescription": "《大富翁4》的高清重制版：Vite + TypeScript 重写的游戏本体，Capacitor 打包成 iOS App，规则依原版反组译还原，并加入新玩法「大富豪模式」与新地图「歌舞伎町」。支持 iPhone 与 iPad，iOS 15.0 及以上。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Rich4Renew/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/01-title.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/02-classic-taiwan.webp",
@@ -6623,7 +6650,7 @@
       "developerName": "seanhowarthdev",
       "subtitle": "虚拟定位与路线模拟",
       "localizedDescription": "设置固定报告位置、预览模拟 Apple 地图步行路线，保存常用地点与历史。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Roam-Control/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/images/welcome.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/images/fixed-location.webp",
@@ -6685,7 +6712,7 @@
       "developerName": "roysion",
       "subtitle": "多音源原生音乐播放器",
       "localizedDescription": "面向 iOS 17+ 的原生 SwiftUI 音乐播放器，多音源自动选路、原生硬解。第三方开源项目，与各音乐平台官方无关。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/roysion/RoyM-Music/main/RoyMMusic/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/roysion/RoyM-Music@main/RoyMMusic/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "#B427D7",
       "category": "entertainment",
       "versions": [
@@ -6703,7 +6730,7 @@
       "developerName": "ekomlenovic",
       "subtitle": "滑块移车益智游戏",
       "localizedDescription": "滑动车辆把红车开出停车场的益智游戏，700+ 关卡带每日挑战和关卡编辑器。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RushHours/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/RushHours/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RushHours/images/gameplay.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RushHours/images/map.webp",
@@ -6727,7 +6754,7 @@
       "developerName": "faroukbmiled",
       "subtitle": "设备端签名安装工具",
       "localizedDescription": "源自 Feather 的签名安装工具，用 p12 与描述文件签名，管理 dylib/deb 等插件。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/RyukSign/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/images/main.webp"
       ],
@@ -6754,9 +6781,9 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.8.6",
-          "date": "2026-12-25T09:32:54Z",
-          "size": 76236666,
+          "version": "0.8.5",
+          "date": "2026-12-22T21:36:17Z",
+          "size": 76236687,
           "minOSVersion": "18.0"
         }
       ]
@@ -6767,7 +6794,7 @@
       "developerName": "saber-notes",
       "subtitle": "手写笔记应用",
       "localizedDescription": "Saber 是开源跨平台手写笔记应用，支持手写与绘图。",
-      "iconURL": "https://raw.githubusercontent.com/saber-notes/saber/v1.38.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/saber-notes/saber@v1.38.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "screenshots": [],
       "tintColor": "#4185A9",
       "category": "utilities",
@@ -6786,7 +6813,7 @@
       "developerName": "Lior Halphon",
       "subtitle": "高精度 Game Boy / Game Boy Color 模拟器，体积只有 3MB",
       "localizedDescription": "以准确度著称的 GB/GBC 模拟器，自带开源开机 ROM、即时存档、电池存档、实时时钟、多种缩放算法和调色板，iOS 版支持触屏回溯/快进和手柄。游戏需自备。",
-      "iconURL": "https://raw.githubusercontent.com/LIJI32/SameBoy/master/iOS/AppIcon76x76@2x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/LIJI32/SameBoy@master/iOS/AppIcon76x76@2x.png",
       "tintColor": "#8BAC0F",
       "category": "games",
       "versions": [
@@ -6803,7 +6830,7 @@
       "developerName": "donbytyqi",
       "subtitle": "种子串流播放客户端",
       "localizedDescription": "SwiftUI 种子串流客户端，通过 Stremio 兼容插件边下边播。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SceneBox/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/SceneBox/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SceneBox/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SceneBox/images/search.webp",
@@ -6848,7 +6875,7 @@
       "developerName": "lollipopkit",
       "subtitle": "服务器监控管理工具箱",
       "localizedDescription": "监控管理 Linux、Unix 与 Windows 服务器，带指标、SSH 终端和文件管理。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/ServerBox/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/agent.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/container.webp",
@@ -6913,7 +6940,7 @@
       "developerName": "rebelancap",
       "subtitle": "塞尔达时之笛移植",
       "localizedDescription": "Ship of Harkinian 是开源移植，需自备正版游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/soh.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rebelancap/all-ports@main/assets/soh.png",
       "screenshotURLs": [],
       "tintColor": "#606A94",
       "category": "games",
@@ -6932,7 +6959,7 @@
       "developerName": "xibrox",
       "subtitle": "动漫漫画库管理应用",
       "localizedDescription": "管理动漫漫画收藏，与 AniList、MyAnimeList 同步，从自备源播放。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Shirox/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/detail.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/home.webp",
@@ -6962,9 +6989,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.7.0",
-          "date": "2026-12-24T21:44:56Z",
-          "size": 13499342,
+          "version": "2.6.0",
+          "date": "2026-12-20T18:52:22Z",
+          "size": 13030842,
           "minOSVersion": "17.4"
         }
       ]
@@ -6993,7 +7020,7 @@
       "developerName": "SideStore Team",
       "subtitle": "免电脑的侧载应用商店",
       "localizedDescription": "社区驱动的侧载商店，用个人 Apple ID 重签安装 IPA 并后台自动刷新。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/SideStore/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/images/apps.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/images/browse.webp"
@@ -7015,7 +7042,7 @@
       "developerName": "llamajose",
       "subtitle": "本机 IPA 签名工具",
       "localizedDescription": "本机 iOS 应用签名工具：用 Apple ID 或自己的 .p12 证书在 iPhone 上签名并安装 IPA。预发布版，未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/llamajose/signer/main/app/Signer/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/llamajose/signer@main/app/Signer/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#2AC0A9",
       "category": "utilities",
       "versions": [
@@ -7033,7 +7060,7 @@
       "developerName": "akinal5765-byte",
       "subtitle": "面向 iPhone 与 iPad 的原生胶片与印相模拟器",
       "localizedDescription": "一张照片要经历相机输入、胶片、显影、放印与扫描。选好胶片与相纸，再用曝光、显影反差、滤镜与画幅尺寸塑造影像，颗粒、光晕与片边都在同一条成像管线中生成。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Silverphase/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/images/canvas.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/images/panel.webp",
@@ -7056,7 +7083,7 @@
       "developerName": "June6699",
       "subtitle": "支持弹幕与 IPTV 的开源多平台直播聚合播放器",
       "localizedDescription": "简简单单的看直播（Simple Live）是一款使用 Flutter 开发的开源多平台直播聚合播放器，支持虎牙、斗鱼、BiliBili、抖音、快手等平台的直播与弹幕，并内置公开的 IPTV 直播源。支持关注、标签、历史与弹幕屏蔽词，配置可导入导出，并可通过房间服务、局域网或 WebDAV 同步。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/SimpleLive/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/category.webp",
@@ -7097,7 +7124,7 @@
       "developerName": "Skyler Saleh",
       "subtitle": "GB / GBC / GBA / DS 四合一高精度模拟器",
       "localizedDescription": "主打 GBA 高精度模拟，带高质量放大着色器、色彩校正、残影模拟、4 槽即时存档、长时间回溯/快进、金手指、手柄与震动支持、中文界面；自带开源 BIOS 替代，不强制要官方 BIOS。游戏需自备。",
-      "iconURL": "https://raw.githubusercontent.com/skylersaleh/SkyEmu/dev/src/resources/icons/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/skylersaleh/SkyEmu@dev/src/resources/icons/icon.png",
       "tintColor": "#4FC3F7",
       "category": "games",
       "versions": [
@@ -7114,7 +7141,7 @@
       "developerName": "giulio177",
       "subtitle": "Jellyfin 音乐客户端",
       "localizedDescription": "Sonalis 的 iOS 客户端，浏览、播放与离线下载自建 Jellyfin 音乐库。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/giulio177/sonalis-ios/main/assets/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/giulio177/sonalis-ios@main/assets/icon.png",
       "tintColor": "#CD31CA",
       "category": "entertainment",
       "versions": [
@@ -7150,7 +7177,7 @@
       "developerName": "DaMingD",
       "subtitle": "网易云音乐与 QQ 音乐双平台原生播放器（仅 iOS 26+）",
       "localizedDescription": "SwiftUI 原生界面，分别登录自己的网易云/QQ 音乐账号，双平台综合搜索、音源选择、逐字歌词、AutoMix 智能衔接、缓存与离线下载管理。不含破解/会员绕过，会员权益以所选账号为准。仅 iOS 26+。",
-      "iconURL": "https://raw.githubusercontent.com/DaMingD/SoundOne/main/Music/Assets.xcassets/AppIcon.appiconset/SoundOne.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/DaMingD/SoundOne@main/Music/Assets.xcassets/AppIcon.appiconset/SoundOne.png",
       "tintColor": "#E60026",
       "category": "music",
       "versions": [
@@ -7168,7 +7195,7 @@
       "developerName": "rebelancap",
       "subtitle": "马里奥赛车64移植",
       "localizedDescription": "SpaghettiKart 是开源移植，需自备正版游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/spaghettikart.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rebelancap/all-ports@main/assets/spaghettikart.png",
       "screenshotURLs": [],
       "tintColor": "#C4342B",
       "category": "games",
@@ -7187,7 +7214,7 @@
       "developerName": "spananide",
       "subtitle": "本机侧载商店",
       "localizedDescription": "基于 SideStore 的本机侧载商店：用免费 Apple ID 安装与续签应用，初次设置后无需电脑。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/spananide/spanani-store/develop/Branding/AppIcon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/spananide/spanani-store@develop/Branding/AppIcon-1024.png",
       "tintColor": "#4BC22D",
       "category": "utilities",
       "versions": [
@@ -7205,7 +7232,7 @@
       "developerName": "HLyu3",
       "subtitle": "胶片相机与暗房",
       "localizedDescription": "iPhone / iPad 胶片相机与暗房，基于 SpektraLab 胶片物理引擎。开源第三方项目。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/HLyu3/SpektraCam/main/docs/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/HLyu3/SpektraCam@main/docs/icon.png",
       "tintColor": "#33D594",
       "category": "photo-video",
       "versions": [
@@ -7241,7 +7268,7 @@
       "developerName": "team-spotube",
       "subtitle": "开源音乐串流应用",
       "localizedDescription": "可扩展的开源音乐平台，通过社区插件接入自己的音乐源、歌单和歌词。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Spotube/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-2.webp",
@@ -7261,20 +7288,20 @@
       ]
     },
     {
-      "name": "Spotube",
+      "name": "Spotube 5 (Legacy)",
       "bundleIdentifier": "oss.krtirtho.spotube.stable",
-      "developerName": "KRTirtho",
+      "developerName": "KRTirtho (Spotube)",
       "subtitle": "Spotube 旧版音乐客户端",
       "localizedDescription": "Spotube 5.x 旧版，从 YouTube Music 与 Piped 串流音乐，兼容旧 iOS。",
-      "iconURL": "https://raw.githubusercontent.com/team-spotube/spotube/master/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+      "iconURL": "https://github.com/KRTirtho.png",
       "screenshots": [],
-      "tintColor": "#3B6DF6",
-      "category": "entertainment",
+      "tintColor": "1DB954",
+      "category": "music",
       "versions": [
         {
-          "version": "6.2.0",
-          "date": "2026-12-08",
-          "size": 47659467,
+          "version": "5.1.2",
+          "date": "2026-06-05T05:10:46Z",
+          "size": 34853093,
           "minOSVersion": "14.0"
         }
       ]
@@ -7303,7 +7330,7 @@
       "developerName": "rebelancap",
       "subtitle": "星际火狐64移植",
       "localizedDescription": "Starship 是开源移植，需自备正版游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/starship.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rebelancap/all-ports@main/assets/starship.png",
       "screenshotURLs": [],
       "tintColor": "#2E5C8A",
       "category": "games",
@@ -7322,7 +7349,7 @@
       "developerName": "ishtiaq156",
       "subtitle": "查看 Mac 活动状态",
       "localizedDescription": "通过本地加密连接在 iPhone 上查看 Mac 的系统活动与性能指标。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Stats/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Stats/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Stats/images/link.webp"
       ],
@@ -7340,17 +7367,21 @@
     {
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
-      "developerName": "StiKDebug (StikDebug)",
+      "developerName": "StikDebug",
       "subtitle": "设备端 JIT 开启与调试工具箱",
       "localizedDescription": "在设备上开启 JIT 的调试工具，需 LocalDevVPN，面向 iOS 17.4 以上。",
-      "iconURL": "https://github.com/StiKDebug.png",
-      "screenshots": [],
-      "tintColor": "FF2D55",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/StikDebug/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/scripts.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/settings.webp"
+      ],
+      "tintColor": "#4080F0",
       "category": "developer",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-16T06:09:21Z",
+          "date": "2026-12-16T06:07:23Z",
           "size": 17399661,
           "minOSVersion": "17.4"
         }
@@ -7384,7 +7415,7 @@
       "developerName": "streamyfin",
       "subtitle": "Jellyfin 媒体库的现代 iOS 客户端",
       "localizedDescription": "连接自己搭建的 Jellyfin 服务器看电影、剧集，手机上还能听音乐和有声书；用 mpv 播放、减少服务器转码，支持下载离线看、跳过片头片尾。前提是有自己的 Jellyfin 服务器，不自带片源。需 iOS 16.4+。",
-      "iconURL": "https://raw.githubusercontent.com/streamyfin/streamyfin/develop/assets/images/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/streamyfin/streamyfin@develop/assets/images/icon.png",
       "tintColor": "#7C3AED",
       "category": "entertainment",
       "versions": [
@@ -7402,7 +7433,7 @@
       "developerName": "getzemani63",
       "subtitle": "PS Vita 风格启动器",
       "localizedDescription": "致敬 PS Vita 的怀旧风格启动器与游戏前端。",
-      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/GetzemaniCruz.sumee.lite.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Dan1elTheMan1el/IOS-Repo@main/scrapedIcons/GetzemaniCruz.sumee.lite.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "versions": [
@@ -7419,7 +7450,7 @@
       "developerName": "AsrielXuwu",
       "subtitle": "原生 iOS SwiftUI 酷安客户端",
       "localizedDescription": "原生 SwiftUI 开发的第三方酷安客户端，支持 Liquid Glass 液态玻璃界面、实况/HDR 图片、私信、收藏夹同步与关键词过滤。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Swift-C001APK/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/feed.webp",
@@ -7463,7 +7494,7 @@
       "developerName": "nekohasekai",
       "subtitle": "iOS 自动化平台",
       "localizedDescription": "用 JavaScript 小脚本自动化 iPhone/iPad，带 TypeScript SDK 与 MCP 接口。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Swipt/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/swiplets.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/developer.webp",
@@ -7474,8 +7505,8 @@
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-12-25T10:58:46Z",
-          "size": 71149427,
+          "date": "2026-12-13T01:25:46Z",
+          "size": 65666672,
           "minOSVersion": "16.4"
         }
       ]
@@ -7486,7 +7517,7 @@
       "developerName": "yuroyami",
       "subtitle": "同步观影应用",
       "localizedDescription": "Synkplay 是开源 Syncplay 客户端，多人同步播放视频。",
-      "iconURL": "https://raynmahbub.github.io/OmniSource/assets/Synkplay.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/yuroyami/syncplay-mobile@master/iosApp/src/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "screenshotURLs": [],
       "tintColor": "FF5722",
       "category": "photo-video",
@@ -7523,7 +7554,7 @@
       "developerName": "Fries_I23",
       "subtitle": "习惯打卡应用",
       "localizedDescription": "Table Habit 是开源习惯追踪应用，支持评分、WebDAV 同步与本地优先。",
-      "iconURL": "https://raw.githubusercontent.com/FriesI23/mhabit/refs/heads/main/assets/logo/icon-1024x1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/FriesI23/mhabit@main/assets/logo/icon-1024x1024.png",
       "screenshots": {
         "iphone": [
           "https://raw.githubusercontent.com/FriesI23/altstore-repo/refs/heads/master/assets/io.github.friesi23.mhabit/iPhone/1.png",
@@ -7582,7 +7613,7 @@
       "developerName": "roysion",
       "subtitle": "TailRemote iOS 客户端",
       "localizedDescription": "TailRemote 的 iOS 客户端：扫码/设备码配对、局域网自动发现与在线状态。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/roysion/tailremote-ios/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/roysion/tailremote-ios@main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "#62CF2F",
       "category": "utilities",
       "versions": [
@@ -7600,7 +7631,7 @@
       "developerName": "wedfkewn",
       "subtitle": "原生 SSH 客户端",
       "localizedDescription": "原生 SSH 客户端与服务器运维面板：终端、实时监控、SFTP，支持 iOS/iPadOS。自构建发行版，未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/wedfkewn/tamio-app/main/Application/TamioMobile/TamioMobile/Application/Assets.xcassets/TamioLogo.imageset/TamioLogo.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/wedfkewn/tamio-app@main/Application/TamioMobile/TamioMobile/Application/Assets.xcassets/TamioLogo.imageset/TamioLogo.png",
       "tintColor": "#2EBBB2",
       "category": "utilities",
       "versions": [
@@ -7618,7 +7649,7 @@
       "developerName": "ndgthuan",
       "subtitle": "把 Telegram 存储变成云盘",
       "localizedDescription": "把 Telegram 私人存储变成可浏览、搜索、分享和挂载的云盘，带加密与照片备份。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/TDrive/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_01_home_drive_switcher.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_02_home_shared_drives.webp",
@@ -7642,7 +7673,7 @@
       "developerName": "viktor-svirsky",
       "subtitle": "手机流量共享",
       "localizedDescription": "把 iPhone 的移动数据经 WireGuard 分享给电脑、平板等设备，走手机流量而非热点流量。需 iOS 26，未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/viktor-svirsky/tether@main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "#2EB22E",
       "category": "utilities",
       "versions": [
@@ -7660,7 +7691,7 @@
       "developerName": "Ryan McLeod",
       "subtitle": "简易手机温度计",
       "localizedDescription": "粗略显示手机发热程度的小工具，判断动画卡顿还是手机过热。",
-      "iconURL": "https://raw.githubusercontent.com/warpling/Thermometer/master/iOS/AppIcon.appiconset/Thermometer-83.5%402x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/warpling/Thermometer@master/iOS/AppIcon.appiconset/Thermometer-83.5%402x.png",
       "screenshotURLs": [
         "https://cdn.discordapp.com/attachments/375175618079227914/681270931758383177/image0.png"
       ],
@@ -7680,7 +7711,7 @@
       "developerName": "Shangjin-Xiao",
       "subtitle": "本地优先的灵感摘录与 AI 笔记本（心迹）",
       "localizedDescription": "随手记灵感、摘录文章，富文本加图片/音频/视频附件，数据存本地、敏感笔记可生物识别隐藏，支持局域网/WebDAV 同步与 ZIP 备份；AI 问答/整理需自备 API Key（DeepSeek、OpenAI、Ollama 等）。",
-      "iconURL": "https://raw.githubusercontent.com/Shangjin-Xiao/ThoughtEcho/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Shangjin-Xiao/ThoughtEcho@main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#8B5CF6",
       "category": "utilities",
       "versions": [
@@ -7697,7 +7728,7 @@
       "developerName": "hjiangsu",
       "subtitle": "跨平台开源 Lemmy 客户端",
       "localizedDescription": "Flutter 开发的 Lemmy/PieFed 客户端，功能全面、更新活跃，支持多账号、社区订阅与丰富的显示设置。需要 Lemmy 实例账号。iOS 15+。",
-      "iconURL": "https://raw.githubusercontent.com/thunder-app/thunder/develop/fastlane/metadata/android/en-US/images/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/thunder-app/thunder@develop/fastlane/metadata/android/en-US/images/icon.png",
       "tintColor": "#F59E0B",
       "category": "social",
       "versions": [
@@ -7715,7 +7746,7 @@
       "developerName": "Tesget512",
       "subtitle": "贴吧第三方客户端",
       "localizedDescription": "百度贴吧 iOS/iPadOS 原生第三方客户端（非官方，SwiftUI+UIKit）。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/Tesget512/TiebaArc/main/assets/branding/source/tiebaarc-reference.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Tesget512/TiebaArc@main/assets/branding/source/tiebaarc-reference.png",
       "tintColor": "#37D1B8",
       "category": "social",
       "versions": [
@@ -7733,7 +7764,7 @@
       "developerName": "infinityf4p",
       "subtitle": "基于 SwiftUI 的第三方百度贴吧客户端",
       "localizedDescription": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端。未登录访客即可浏览首页推荐、进吧与吧内列表、帖子详情与楼中楼、搜索、图片缩放与视频播放；登录后支持消息、关注与粉丝、收藏帖子（与官方客户端同步）、每日签到、点赞与发帖回复。另有关键词/用户/贴吧屏蔽、浏览历史与阅读位置恢复、iPad 双栏布局，以及 `tiebapure://` 深链接。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/TiebaPure/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/thread.webp",
@@ -7756,7 +7787,7 @@
       "developerName": "Suwayomi",
       "subtitle": "Suwayomi 漫画阅读客户端",
       "localizedDescription": "连接 Suwayomi-Server 阅读漫画与条漫，支持离线下载。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Suwayomi-Tsumiru/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/images/list.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/images/update.webp"
@@ -7775,18 +7806,24 @@
     {
       "name": "TwinDesk",
       "bundleIdentifier": "com.twindesk.ios",
-      "developerName": "InukaAsith",
+      "developerName": "Inuka Asith",
       "subtitle": "手机与电脑合一桌面",
       "localizedDescription": "把 iPhone/iPad 与电脑变成一张桌子：屏幕镜像、文件、剪贴板、通知互通。",
-      "iconURL": "https://github.com/InukaAsith.png",
-      "screenshots": [],
-      "tintColor": "4455AA",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/TwinDesk/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-3.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-4.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-6.webp"
+      ],
+      "tintColor": "#5E5CE6",
       "category": "utilities",
       "versions": [
         {
-          "version": "3.4.2",
-          "date": "2026-12-25T08:27:32Z",
-          "size": 5762227,
+          "version": "3.4.1",
+          "date": "2026-12-24T02:10:38Z",
+          "size": 5708407,
           "minOSVersion": "16.0"
         }
       ]
@@ -7833,7 +7870,7 @@
       "developerName": "Unbill contributors",
       "subtitle": "离线优先的小团体分账工具",
       "localizedDescription": "面向朋友间小额分摊的记账应用，离线可用、不依赖中心服务器，适合聚餐、合租等场景记录谁付了多少、谁欠谁。版本尚早，功能仍在快速迭代。",
-      "iconURL": "https://raw.githubusercontent.com/unbill-project/unbill/main/crates/unbill-tauri/icons/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/unbill-project/unbill@main/crates/unbill-tauri/icons/icon.png",
       "tintColor": "#10B981",
       "category": "lifestyle",
       "versions": [
@@ -7872,19 +7909,23 @@
     {
       "name": "UTM",
       "bundleIdentifier": "com.utmapp.UTM",
-      "developerName": "UTM Team (osy)",
+      "developerName": "osy",
       "subtitle": "iOS 虚拟机",
       "localizedDescription": "功能完整的虚拟机宿主，在 iPhone/iPad 上运行 Windows、Android 等系统。",
-      "iconURL": "https://github.com/utmapp.png",
-      "screenshots": [],
-      "tintColor": "FF9500",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/images/settings.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/images/display.webp"
+      ],
+      "tintColor": "#5080E0",
       "category": "utilities",
       "versions": [
         {
-          "version": "5.0.9",
-          "date": "2026-11-18T10:10:57Z",
-          "size": 150730267,
-          "minOSVersion": "15.0"
+          "version": "5.0.9-2",
+          "date": "2026-11-18T09:03:04Z",
+          "size": 150730029,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -7983,7 +8024,7 @@
       "developerName": "venera-app",
       "subtitle": "多图源漫画阅读器",
       "localizedDescription": "Venera Prime 是开源多图源漫画阅读器，支持图源扩展、收藏、历史与本地漫画。",
-      "iconURL": "https://raw.githubusercontent.com/venera-app/venera-prime/v2.8.5/assets/app_icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/venera-app/venera-prime@v2.8.5/assets/app_icon.png",
       "tintColor": "#0784FC",
       "category": "books",
       "versions": [
@@ -8001,7 +8042,7 @@
       "developerName": "Kiastr",
       "subtitle": "带 AI 上色超分的漫画阅读器",
       "localizedDescription": "Venera-SSR 是开源漫画阅读器，带本地 AI 上色、Anime4K 超分与 OCR 翻译。",
-      "iconURL": "https://raw.githubusercontent.com/Kiastr/Venera-SSR/v2.1.5/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Kiastr/Venera-SSR@v2.1.5/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "#C4BA12",
       "category": "books",
       "versions": [
@@ -8019,7 +8060,7 @@
       "developerName": "CyrilPeng",
       "subtitle": "跨平台漫画阅读器",
       "localizedDescription": "基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源，支持 Android、iOS、Windows、Linux、macOS 平台。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Venera-Next/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/explorer.webp",
@@ -8042,7 +8083,7 @@
       "developerName": "Kyosee",
       "subtitle": "增强版多图源漫画阅读器",
       "localizedDescription": "VeneraX 是基于 Venera 增强的开源跨平台漫画阅读器，支持多图源与 AI 翻译。",
-      "iconURL": "https://raw.githubusercontent.com/Kyosee/VeneraX/v3.0.6/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Kyosee/VeneraX@v3.0.6/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#4A8FE7",
       "category": "books",
       "versions": [
@@ -8060,7 +8101,7 @@
       "developerName": "DjangoCustard225",
       "subtitle": "支持扩展的媒体播放器",
       "localizedDescription": "Vesper 是开源 iOS 媒体内容中心/播放器，支持扩展源，适用于 iPhone 与 iPad。",
-      "iconURL": "https://raw.githubusercontent.com/DjangoCustard225/Vesper/main/docs/app-icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/DjangoCustard225/Vesper@main/docs/app-icon.png",
       "tintColor": "#7C8494",
       "category": "entertainment",
       "versions": [
@@ -8078,7 +8119,7 @@
       "developerName": "aeharding",
       "subtitle": "Lemmy 联邦社区的 Apollo 风格客户端",
       "localizedDescription": "刷 Lemmy/PieFed 社区帖子、评论、投票、私信，多账号、手势操作、深浅色模式。需要 Lemmy 实例账号。",
-      "iconURL": "https://raw.githubusercontent.com/aeharding/voyager/main/public/logo-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aeharding/voyager@main/public/logo-1024.png",
       "tintColor": "#5B8DEF",
       "category": "social",
       "versions": [
@@ -8096,7 +8137,7 @@
       "developerName": "vrcm-team",
       "subtitle": "VRChat 手机伴侣应用",
       "localizedDescription": "VRChat 社交伴侣，探索社交圈、记录与朋友的互动。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/VRCM/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/images/Feature-Friend-Network.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/images/Feature-Gallery-Mobile.webp",
@@ -8201,7 +8242,7 @@
       "developerName": "huami1314",
       "subtitle": "在 iPhone 上开关微信灰度实验",
       "localizedDescription": "在 iPhone 上直接开关微信灰度实验，修改微信本地实验缓存，无需注入、重签微信或越狱。使用前请先退出微信并备份数据；修改实验缓存可能导致微信功能异常。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/WCLab/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/images/2.webp"
@@ -8223,7 +8264,7 @@
       "developerName": "Kinark",
       "subtitle": "原生 SwiftUI 的 Reddit 第三方客户端",
       "localizedDescription": "为 iOS 设计的 Reddit 客户端，界面流畅原生，支持浏览帖子、评论与社区。Reddit 官方 API 政策变化可能影响第三方客户端可用性，登录与发帖功能以实际账号权限为准。",
-      "iconURL": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/images/0.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/lo-cafe/winston-altstore@main/images/0.png",
       "tintColor": "#FF4500",
       "category": "social",
       "versions": [
@@ -8240,7 +8281,7 @@
       "developerName": "kolbicz",
       "subtitle": "iOS 26/27 文件管理器",
       "localizedDescription": "文件浏览、应用数据管理与缓存清理，可编辑 plist、十六进制与 SQLite 数据库。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/WQFiles/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/images/home.webp"
       ],
@@ -8261,7 +8302,7 @@
       "developerName": "Kianuni",
       "subtitle": "iOS 沙盒越权检测与侧载 IPA 审查工具",
       "localizedDescription": "面向 iOS 26.2+ / iOS 27.x 的零依赖、100% 物理只读沙盒逃逸检测引擎、Mach-O 静态二进制审计与多端固件 CVE 防护系统",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/WQGuard/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/images/dashboard.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/images/firmware.webp",
@@ -8284,7 +8325,7 @@
       "developerName": "hseons",
       "subtitle": "无需越狱的 App 数据备份与缓存清理工具",
       "localizedDescription": "一款面向 iOS 26+ 的开源 App 数据管理、备份与单应用缓存清理工具，无需越狱。可把某个 App 的数据目录打包成可校验的备份并写回原 App，也能只清理所选 App 的缓存与临时目录。所有数据都在本机处理，没有账号、没有统计、没有云端。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/WQManager/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/images/apps.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/images/cleaner.webp",
@@ -8308,7 +8349,7 @@
       "developerName": "MchinaMd57764",
       "subtitle": "应用容器文件维护工具",
       "localizedDescription": "浏览、清理和检查自己应用数据容器的工具箱，无需越狱。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/WQToolkit/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/images/files.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/images/settings.webp",
@@ -8331,7 +8372,7 @@
       "developerName": "suversal",
       "subtitle": "本机虚拟定位与步行路线测试工具",
       "localizedDescription": "WrapPin 是 Sean Howarth 原项目 Roam Control 的非官方社区中文分支，可通过设备配对在 iPhone 上选择固定位置、模拟步行或驾车路线，并在停止时恢复真实位置。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/WrapPin/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/fixed-location.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/walking-active.webp",
@@ -8373,7 +8414,7 @@
       "developerName": "juzinailao",
       "subtitle": "喜马拉雅听书客户端",
       "localizedDescription": "第三方喜马拉雅听书客户端：推荐、榜单、分类、搜索专辑与主播，书架收藏与收听历史，跳过广告直接听书。Flutter 独立客户端，中文界面。",
-      "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/assets/branding/xmgo.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/juzinailao/XMGO@main/assets/branding/xmgo.png",
       "tintColor": "#D45C35",
       "category": "entertainment",
       "versions": [
@@ -8451,7 +8492,7 @@
       "developerName": "mcxen",
       "subtitle": "轻量、纯净的多源 RSS 阅读器",
       "localizedDescription": "支持本地 RSS、Feedly 与 Inoreader 的多源 RSS 阅读器：原生富文本排版、离线公式、无图模式、e-ink 阅读、宽屏双栏，支持 OPML 导入导出与 PDF / Markdown 导出。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/ZFeed/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/01-recommend.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
@@ -8474,7 +8515,7 @@
       "developerName": "huamurui",
       "subtitle": "轻量、纯净的第三方知乎客户端",
       "localizedDescription": "基于 React Native (Expo) 构建的轻量级第三方知乎客户端，无广告，支持多账号切换、游客模式、全局主题色自定义与深色模式，可查看热榜、推荐、回答、文章、想法与评论区，并支持从 GitHub Releases 自动更新。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/ZhihuMinusMinus/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/detail.webp",
@@ -8497,7 +8538,7 @@
       "developerName": "rebelancap",
       "subtitle": "007夜火移植",
       "localizedDescription": "007: NightFire 开源重编译移植，需自备正版游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/nightfire.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rebelancap/all-ports@main/assets/nightfire.png",
       "screenshotURLs": [],
       "tintColor": "#EDBF4D",
       "category": "games",
@@ -8516,7 +8557,7 @@
       "developerName": "rebelancap",
       "subtitle": "塞尔达姆吉拉面具移植",
       "localizedDescription": "2 Ship 2 Harkinian 是开源移植，需自备正版游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/2ship.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/rebelancap/all-ports@main/assets/2ship.png",
       "screenshotURLs": [],
       "tintColor": "#3E7A4E",
       "category": "games",
@@ -8535,7 +8576,7 @@
       "developerName": "QuinnTangO",
       "subtitle": "无越狱 iOS 容器管理工具",
       "localizedDescription": "3106：无越狱的 iOS 容器管理工具，可浏览应用数据、管理补丁、清理垃圾、换壁纸与拨号主题，简体中文界面。",
-      "iconURL": "https://raw.githubusercontent.com/QuinnTangO/3106/main/docs/images/app-icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/QuinnTangO/3106@main/docs/images/app-icon.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "versions": [
@@ -8577,7 +8618,7 @@
       "developerName": "lengroo",
       "subtitle": "贴吧第三方客户端",
       "localizedDescription": "第三方百度贴吧客户端，SwiftUI 移植版。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/lengroo/oolong-ios/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/lengroo/oolong-ios@main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "#27CD64",
       "category": "social",
       "versions": [
@@ -8613,7 +8654,7 @@
       "developerName": "funkeyyou",
       "subtitle": "再漫画第三方",
       "localizedDescription": "再漫画（zaimanhua.com）第三方客户端（非官方）：漫画与轻小说阅读，支持 AI 搜索。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/funkeyyou/zaimanhua/zaimanhua/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/funkeyyou/zaimanhua@zaimanhua/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "#2FCABD",
       "category": "books",
       "versions": [
@@ -8631,7 +8672,7 @@
       "developerName": "susbcd2007",
       "subtitle": "防泄漏 SOCKS5 代理",
       "localizedDescription": "防泄漏 SOCKS5 代理客户端，此为 iOS 完整版。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/susbcd2007/jingchuang/main/ios/JingChuangApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/susbcd2007/jingchuang@main/ios/JingChuangApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#D2329A",
       "category": "utilities",
       "versions": [
@@ -8649,7 +8690,7 @@
       "developerName": "Waymon11",
       "subtitle": "自建服务器阅读器",
       "localizedDescription": "连接自建服务器的阅读客户端，支持热更新与离线缓存，不内置书源。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/Waymon11/InkReader-ios/main/InkReader/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Waymon11/InkReader-ios@main/InkReader/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "#B629AB",
       "category": "books",
       "versions": [
@@ -8703,7 +8744,7 @@
       "developerName": "Aminark",
       "subtitle": "搜书快一点，读书舒服一点",
       "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/lagado-ios/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/bookshelf.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/reader.webp",
@@ -8713,9 +8754,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.1.29",
-          "date": "2026-12-25T07:40:15Z",
-          "size": 33499879,
+          "version": "0.1.28",
+          "date": "2026-12-25T06:28:01Z",
+          "size": 33189162,
           "minOSVersion": "15.0"
         }
       ]
@@ -8762,7 +8803,7 @@
       "developerName": "AritxOnly",
       "subtitle": "音乐播放器",
       "localizedDescription": "弦外 Overtone 是开源音乐播放器，重新设计音乐库与播放界面。",
-      "iconURL": "https://raw.githubusercontent.com/yebuwudong/ipa-source/main/dist/icons/com.aritxonly.MeloX.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/yebuwudong/ipa-source@main/dist/icons/com.aritxonly.MeloX.png",
       "tintColor": "#0A84FF",
       "category": "Music",
       "versions": [
@@ -8816,7 +8857,7 @@
       "developerName": "ggjff",
       "subtitle": "知乎第三方客户端",
       "localizedDescription": "SwiftUI 原生知乎第三方客户端，需 iOS 18.4+。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/ggjff/zhijian/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024-dark.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/ggjff/zhijian@main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024-dark.png",
       "tintColor": "#2AC034",
       "category": "social",
       "versions": [

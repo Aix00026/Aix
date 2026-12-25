@@ -438,6 +438,38 @@ def sync_starred(apps, by_bundle):
     return added
 
 
+# 图标修复：上游图床404的换官方仓库图标；raw.githubusercontent 并行加载易503，换 jsDelivr CDN
+ICON_FIXES = {
+    "com.mirazbakis.altload": "https://cdn.jsdelivr.net/gh/mirazbakis/AltLoad@main/site/AltLoad.png",
+    "me.cranci.AnimeGen": "https://cdn.jsdelivr.net/gh/cranci1/AnimeGen@main/AnimeGen/Assets.xcassets/AppIcon.appiconset/1024.png",
+    "io.bluewallet.bluewallet": "https://cdn.jsdelivr.net/gh/BlueWallet/BlueWallet@master/fastlane/metadata/ios/app_icon.jpg",
+    "com.chatsen.chatsen": "https://github.com/chatsen.png",
+    "dev.clq.Cosmos-Music-Player": "https://cdn.jsdelivr.net/gh/clquwu/Cosmos-Music-Player@main/Cosmos%20Music%20Player/Assets.xcassets/AppIcon.appiconset/output-onlinepngtools(2).png",
+    "app.Eclipse.Soupy": "https://cdn.jsdelivr.net/gh/Soupy-dev/Eclipse@main/Eclipse/Assets.xcassets/AppIcon.appiconset/Default.png",
+    "moe.mkpwnz.Hanami": "https://cdn.jsdelivr.net/gh/oolxg/Hanami@master/Hanami/Assets.xcassets/AppIcon.appiconset/icon@2x.png",
+    "com.KaraWilson.JellyBook": "https://cdn.jsdelivr.net/gh/JellyBookOrg/JellyBook@main/assets/images/Icon.png",
+    "com.otraku.app": "https://cdn.jsdelivr.net/gh/lotusprey/otraku@main/fastlane/metadata/android/en-US/images/icon.png",
+    "com.pikatorrent.PikaTorrent": "https://cdn.jsdelivr.net/gh/G-Ray/pikatorrent@main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+    "dev.bartuzen.qbitcontroller": "https://cdn.jsdelivr.net/gh/Bartuzen/qBitController@master/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+    "com.yuroyami.syncplay.iosApp": "https://cdn.jsdelivr.net/gh/yuroyami/syncplay-mobile@master/iosApp/src/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "io.github.brainer00.eirenyu": "https://cdn.jsdelivr.net/gh/Brainer-00/EirenYu@main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+}
+ICON_KEEP_RAW = {"BitChord", "EscapeOS", "Getipa", "HermesEnabler", "Kelivo", "Mori",
+                 "Orca", "Playport", "UTM", "红果独立版"}  # jsDelivr 403，保留 raw
+
+
+def fix_icons(apps):
+    for a in apps:
+        if a.get("bundleIdentifier") in ICON_FIXES:
+            a["iconURL"] = ICON_FIXES[a["bundleIdentifier"]]
+        elif a.get("name") not in ICON_KEEP_RAW:
+            m = re.match(r"https://raw\.githubusercontent\.com/([^/]+)/([^/]+)/(?:refs/heads/)?([^/]+)/(.+)",
+                         a.get("iconURL") or "")
+            if m:
+                a["iconURL"] = (f"https://cdn.jsdelivr.net/gh/{m.group(1)}/{m.group(2)}"
+                                f"@{m.group(3)}/{m.group(4)}")
+
+
 def main():
     with open(SOURCE_PATH, encoding="utf-8") as f:
         source = json.load(f)
@@ -556,6 +588,7 @@ def main():
         )
         changed = True
 
+    fix_icons(apps)
     apps.sort(key=sort_key)
     write_preview(source)
     update_signers()

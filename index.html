@@ -681,8 +681,8 @@
         html += '<div class="app">' +
           '<button class="row" type="button" aria-expanded="false">' +
             '<span class="icon-wrap"><span class="initial">' + initial + '</span>' +
-              (app.iconURL ? '<img alt="" loading="lazy" src="' + esc(app.iconURL) +
-                '" onerror="this.remove()">' : '') +
+              (app.iconURL ? '<img alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + esc(app.iconURL) +
+                '" onerror="if(!this.dataset.retry){this.dataset.retry=1;var s=this.src;this.removeAttribute(\'src\');setTimeout(()=>{this.src=s},800)}else{this.remove()}">' : '') +
             '</span>' +
             '<span class="meta"><span class="name">' + esc(app.name) + '</span>' +
             '<span class="desc">' + esc(app.subtitle || "") + '</span></span>' +

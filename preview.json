@@ -3671,6 +3671,24 @@
       ]
     },
     {
+      "name": "Motion Camera",
+      "bundleIdentifier": "com.eyad.MotionCamera",
+      "developerName": "Eabusham2",
+      "subtitle": "移动侦测录像相机",
+      "localizedDescription": "Motion Camera 是开源相机应用，检测到画面移动时自动录制片段。",
+      "iconURL": "https://raw.githubusercontent.com/Eabusham2/MotionCamera/main/MotionCamera/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#2FD8A0",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-05T07:50:17Z",
+          "size": 249040,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "MoviePilot",
       "bundleIdentifier": "org.moviepilot.app",
       "developerName": "jxxghp",
@@ -4505,6 +4523,24 @@
           "date": "2026-12-24T00:19:39Z",
           "size": 4912862,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "PocketPilot",
+      "bundleIdentifier": "com.eyad.pocketpilot",
+      "developerName": "Eabusham2",
+      "subtitle": "本地 AI 助手",
+      "localizedDescription": "PocketPilot 是开源本地 AI 助手应用，可调用 iPhone 本机工具完成任务。",
+      "iconURL": "https://raw.githubusercontent.com/Eabusham2/PocketPilot/main/PocketPilot/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#3CC8A8",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-05T10:55:56Z",
+          "size": 649388,
+          "minOSVersion": "26.0"
         }
       ]
     },

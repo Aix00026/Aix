@@ -63,6 +63,8 @@ ZH_INTRO = {
     "T-Box": ("TorBox 非官方客户端", "T-Box 是开源的 TorBox 非官方 iPhone 客户端（SwiftUI），管理种子与网络下载。"),
     "Motion Camera": ("移动侦测录像相机", "Motion Camera 是开源相机应用，检测到画面移动时自动录制片段。"),
     "PocketPilot": ("本地 AI 助手", "PocketPilot 是开源本地 AI 助手应用，可调用 iPhone 本机工具完成任务。"),
+    "Motion Camera": ("移动侦测录像相机", "Motion Camera 是开源相机应用，检测到画面移动时自动录制片段。"),
+    "PocketPilot": ("本地 AI 助手", "PocketPilot 是开源本地 AI 助手应用，可调用 iPhone 本机工具完成任务。"),
 }
 # 无官方源、逐个核实过的开源应用种子（版本由下方 GitHub release 检查自动更新）
 EXTRA_APPS = [{

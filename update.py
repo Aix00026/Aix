@@ -175,6 +175,9 @@ def update_signers():
             item["latest_version"] = rel.get("tag_name") or item.get("latest_version", "")
             item["release_url"] = rel.get("html_url") or item.get("release_url", "")
             item["release_date"] = rel.get("published_at") or item.get("release_date", "")
+            ipas = [a for a in rel.get("assets", []) if a.get("name", "").lower().endswith(".ipa")]
+            if ipas:
+                item["download_url"] = ipas[0].get("browser_download_url") or item.get("download_url", "")
             print(f"签名软件 {name}: 最新 {item['latest_version']}")
         except Exception as e:  # noqa: BLE001
             print(f"签名软件 {name} 查 release 失败，保留旧数据: {e}", file=sys.stderr)

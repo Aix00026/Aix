@@ -167,6 +167,7 @@
     flex:none; border:0; border-radius:11px; cursor:pointer; background:var(--chip);
     color:var(--muted); padding:10px 12px; font-size:14px;
   }
+  .logout.activated{background:rgba(48,209,88,.18);color:#30d158;font-weight:700}
 
   .ticker{
     margin:0 0 10px; border-radius:999px; background:var(--chip);
@@ -299,9 +300,6 @@
       <button class="gate-btn" id="bind-source" type="button">验证卡密拿源地址</button>
     </div>
   </div>
- </div>
- <div class="page" id="page-tutorial" hidden>
-  <div class="page-head"><h2>教程</h2><p>描述文件怎么装、没有证书怎么免费签名，照着一步步来。</p></div>
   <div class="doc" id="tutorial-doc">
     <h3>描述文件安装教程</h3>
     <p>描述文件只装一次，用来获取设备ID；之后验证卡密不用再装。</p>
@@ -328,15 +326,18 @@
       <li><b>提示设备ID对不上/已绑定其他设备</b>：先确认填的是买卡时那台设备的ID；一张卡只绑一台，换手机联系管理员解绑。</li>
     </ul>
   </div>
+ </div>
+ <div class="page" id="page-certificate" hidden>
+  <div class="page-head"><h2>证书</h2><p>签名软件直接下载 IPA，用自己的 Apple ID 免费签名，不放共享证书。</p></div>
 <div class="doc" id="signers-doc">
-    <h3>免费签名安装</h3>
-    <p>没有证书也能装：用<b>你自己的 Apple ID</b> 免费签名，有效期 <b>7 天</b>，到期打开签名软件点续签/重签即可；免费 ID 同时最多装 <b>3 个</b>应用。这里只放开源签名软件的官方链接，<b>不提供共享证书/他人证书</b>，别用陌生人发的证书，容易掉签还不安全。</p>
-    <h4>签名软件（官方最新版，每日自动检查更新）</h4>
+    <h3>签名软件下载（点开直接下载 IPA）</h3>
+    <p>没有证书也能装：用<b>你自己的 Apple ID</b> 免费签名，有效期 <b>7 天</b>，到期打开签名软件点续签/重签即可；免费 ID 同时最多装 <b>3 个</b>应用。下面是开源签名软件官方 IPA 直链，点「下载 IPA」直接下载，<b>不提供共享证书/他人证书</b>，别用陌生人发的证书，容易掉签还不安全。</p>
+    <h4>下载区（官方最新版，每日自动检查更新）</h4>
     <div id="signers-list"><p>正在加载最新版本…</p></div>
     <p id="signers-updated" style="font-size:12px"></p>
-    <h4>简要步骤</h4>
+    <h4>怎么签名安装（自己的 Apple ID）</h4>
     <ol>
-      <li>按上面官方链接装一个签名软件（AltStore 首次需电脑装 AltServer；SideStore 装好后可脱离电脑续签）。</li>
+      <li>点上面「下载 IPA」下载一个签名软件，再用已有签名工具/电脑 AltServer 把它装到手机（AltStore 首次需电脑；SideStore 装好后可脱离电脑续签）。</li>
       <li>在签名软件里用<b>自己的 Apple ID</b> 登录（只在官方软件里填，别发给任何人）。</li>
       <li>添加 Aix 源：源卡绑定后拿到的专属源地址，粘贴到签名软件的「源」里。</li>
       <li>在源里选应用点下载安装，签名软件会自动用你的 ID 签名。</li>
@@ -373,7 +374,7 @@
 <nav class="tabbar" id="tabbar" aria-label="页面导航">
   <button type="button" data-tab="apps" class="active"><span class="tab-icon">▦</span>软件</button>
   <button type="button" data-tab="activate"><span class="tab-icon">🔑</span>激活</button>
-  <button type="button" data-tab="tutorial"><span class="tab-icon">📖</span>教程</button>
+  <button type="button" data-tab="certificate"><span class="tab-icon">📜</span>证书</button>
   <button type="button" data-tab="buy"><span class="tab-icon">🛒</span>购买</button>
 </nav>
 
@@ -404,7 +405,7 @@
   function showTab(name){
     if (currentTab === "apps") appsScrollY = window.scrollY;
     currentTab = name;
-    ["apps","activate","tutorial","buy"].forEach(function(t){
+    ["apps","activate","certificate","buy"].forEach(function(t){
       document.getElementById("page-" + t).hidden = t !== name;
     });
     document.querySelectorAll("#tabbar button").forEach(function(b){
@@ -413,7 +414,7 @@
     document.getElementById("apps-head").hidden = name !== "apps";
     indexEl.hidden = name !== "apps";
     document.body.style.paddingRight = name === "apps" ? "" : "0";
-    if (name === "tutorial" && typeof loadSigners === "function") loadSigners();
+    if (name === "certificate" && typeof loadSigners === "function") loadSigners();
     window.scrollTo(0, name === "apps" ? appsScrollY : 0);
     if (name === "apps") updateActive();
   }
@@ -601,8 +602,7 @@
             '<div class="p-name"><b style="color:var(--text);font-size:15px">' + esc(x.name) + '</b>' +
             (x.latest_version ? ' · 最新 ' + esc(x.latest_version) : '') + '</div>' +
             '<p style="margin:4px 0 8px">' + esc(x.note || "") + '</p>' +
-            '<a class="download" href="' + esc(x.release_url || x.github) + '" target="_blank" rel="noopener">官方下载</a> ' +
-            '<a class="download" style="background:var(--chip);color:var(--text)" href="' + esc(x.homepage || x.github) + '" target="_blank" rel="noopener">官网/GitHub</a>' +
+            (x.download_url ? '<a class="download" href="' + esc(x.download_url) + '">下载 IPA</a>' : '<span>直链更新中，刷新试试</span>') +
             '</div>';
         }).join("");
         document.getElementById("signers-list").innerHTML = html || "<p>清单暂时为空，刷新试试。</p>";
@@ -614,7 +614,7 @@
           "<p>清单加载失败，刷新本页再试。官方仓库：AltStore / SideStore / Feather / Ksign（GitHub 搜索同名）。</p>";
       });
   }
-  // 教程页整页展开，无弹窗需关闭
+  // 证书页整页展开，无弹窗需关闭
 
   // ---------- 购买动态飘条（后端真实发卡记录，脱敏） ----------
   function agoText(iso){
@@ -682,12 +682,18 @@
   }
   function hasSource(){ return !!(read("aix-source-key") && read("aix-st")); }
   function hasWeb(){ return !!(read("aix-web-key") && read("aix-wt")); }
+  function updateActivateBtn(){
+    var btn = document.getElementById("logout");
+    var on = unlocked || hasWeb() || hasSource();
+    btn.textContent = on ? "已激活" : "激活";
+    btn.classList.toggle("activated", on);
+  }
 
   function showGate(){
     gateEl.hidden = false;
     toolsEl.hidden = false;
     statusEl.hidden = false;
-    document.getElementById("logout").textContent = "激活";
+    updateActivateBtn();
     if (!apps.length) loadPreview();
     sourcePanel.hidden = !hasSource();
     if (hasSource()) sourceUrlEl.value = sourceUrl();
@@ -704,7 +710,7 @@
     gateEl.hidden = false;
     toolsEl.hidden = false;
     statusEl.hidden = false;
-    document.getElementById("logout").textContent = "退出";
+    updateActivateBtn();
     copyBtn.hidden = !hasSource(); // 网页卡用户看不到源地址
   }
   function sortApps(data){
@@ -814,16 +820,12 @@
     startBind(read("aix-source-key"), "source", this);
   });
   document.getElementById("logout").addEventListener("click", function(){
-    if (!unlocked){
+    if (unlocked || hasWeb() || hasSource()){
+      gateMsg("已激活：状态和专属源地址都在本页，续期填设备ID+原卡点验证即可。", false);
+    } else {
       gateMsg("先获取设备ID（只装一次描述文件），之后填设备ID+卡密验证激活。价格在「购买」页。", false);
-      showTab("activate");
-      return;
     }
-    drop("aix-web-key"); drop("aix-wt");
-    unlocked = false;
-    apps = [];
-    gateMsg("已退出网页卡，回到预览模式。源卡地址（如有）仍保留在激活页。", false);
-    showGate();
+    showTab("activate");
   });
 
   function copyText(text, btn){

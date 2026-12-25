@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:47:13Z",
+  "updated_at": "2026-12-25T12:39:33Z",
   "note": "用自己的 Apple ID 免费签名，7天有效、到期重签；免费ID同时最多装3个应用。不提供共享证书。",
   "signers": [
     {
@@ -10,7 +10,8 @@
       "latest_version": "v2.3",
       "release_url": "https://github.com/altstoreio/AltStore/releases/tag/v2.3",
       "release_date": "2026-09-30T20:16:23Z",
-      "note": "经典免费签名，需电脑装 AltServer 首次安装，同一 Wi-Fi 下自动续签。"
+      "note": "经典免费签名，需电脑装 AltServer 首次安装，同一 Wi-Fi 下自动续签。",
+      "download_url": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa"
     },
     {
       "name": "SideStore",
@@ -20,7 +21,8 @@
       "latest_version": "0.7.0-alpha",
       "release_url": "https://github.com/SideStore/SideStore/releases/tag/0.7.0-alpha",
       "release_date": "2026-09-15T11:12:49Z",
-      "note": "AltStore 的分支，装好后可脱离电脑在手机上续签。"
+      "note": "AltStore 的分支，装好后可脱离电脑在手机上续签。",
+      "download_url": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa"
     },
     {
       "name": "Feather",
@@ -30,7 +32,8 @@
       "latest_version": "v2.10.1",
       "release_url": "https://github.com/claration/feather/releases/tag/v2.10.1",
       "release_date": "2026-12-09T05:49:34Z",
-      "note": "开源签名工具，导入自己的证书或 Apple ID 签名安装 IPA。"
+      "note": "开源签名工具，导入自己的证书或 Apple ID 签名安装 IPA。",
+      "download_url": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa"
     },
     {
       "name": "Ksign",
@@ -40,7 +43,8 @@
       "latest_version": "v1.6",
       "release_url": "https://github.com/Nyasami/Ksign/releases/tag/v1.6",
       "release_date": "2026-05-24T22:10:32Z",
-      "note": "开源签名工具，支持添加源、签名安装。"
+      "note": "开源签名工具，支持添加源、签名安装。",
+      "download_url": "https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa"
     }
   ]
 }

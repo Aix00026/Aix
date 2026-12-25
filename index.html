@@ -561,28 +561,21 @@
       .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
       .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
   }
-  // 下载 IPA：隐藏 iframe 触发，不导航离开当前页、不打开 GitHub 页面
-  function triggerDownload(url){
-    if (!url) return;
-    try {
-      var old = document.getElementById("ipa-download-frame");
-      if (old) old.remove();
-      var frame = document.createElement("iframe");
-      frame.id = "ipa-download-frame";
-      frame.hidden = true;
-      frame.setAttribute("aria-hidden", "true");
-      frame.style.display = "none";
-      document.body.appendChild(frame);
-      frame.src = url;
-    } catch (e) {
-      window.open(url, "_blank", "noopener");
-    }
-  }
+  // 下载 IPA：用真实链接触发。iOS Safari 会拦隐藏 iframe 的下载（点了没反应），
+  // 真实 <a href> 点按 .ipa 直链时 Safari 直接弹下载确认、留在当前页，不打开 GitHub 页面。
+  // 这里只做按钮反馈，不 preventDefault，让浏览器原生下载走通。
   document.addEventListener("click", function(e){
     var btn = e.target.closest ? e.target.closest(".ipa-download") : null;
     if (!btn) return;
-    e.preventDefault();
-    triggerDownload(btn.getAttribute("data-url"));
+    if (!btn.getAttribute("href")) { e.preventDefault(); return; }
+    if (btn.dataset.busy) { e.preventDefault(); return; }
+    btn.dataset.busy = "1";
+    var oldText = btn.textContent;
+    btn.textContent = "正在开始下载…看 Safari 下载列表";
+    setTimeout(function(){
+      btn.textContent = oldText;
+      delete btn.dataset.busy;
+    }, 4000);
   });
   function letterOf(app){
     var c = (app.name || "").trim().charAt(0).toUpperCase();
@@ -693,8 +686,8 @@
           '<div class="detail">' +
             '<p>' + esc(app.localizedDescription || app.subtitle || "暂无说明") + '</p>' +
             (app.developerName ? '<p class="dev">开发者：' + esc(app.developerName) + '</p>' : '') +
-            (v.downloadURL ? '<button class="download ipa-download" type="button" data-url="' + esc(v.downloadURL) +
-              '">下载 IPA</button>'
+            (v.downloadURL ? '<a class="download ipa-download" href="' + esc(v.downloadURL) +
+              '" download>下载 IPA</a>'
               : '<button class="download activate-download" type="button" style="border:0;cursor:pointer;font:inherit">激活后下载</button>') +
           '</div></div>';
       });
@@ -789,7 +782,7 @@
             '<div class="p-name"><b style="color:var(--text);font-size:15px">' + esc(x.name) + '</b>' +
             (x.latest_version ? ' · 最新 ' + esc(x.latest_version) : '') + '</div>' +
             '<p style="margin:4px 0 8px">' + esc(x.note || "") + '</p>' +
-            (x.download_url ? '<button class="download ipa-download" type="button" data-url="' + esc(x.download_url) + '">下载 IPA</button>' : '<span>直链更新中，刷新试试</span>') +
+            (x.download_url ? '<a class="download ipa-download" href="' + esc(x.download_url) + '" download>下载 IPA</a>' : '<span>直链更新中，刷新试试</span>') +
             '</div>';
         }).join("");
         document.getElementById("signers-list").innerHTML = html || "<p>清单暂时为空，刷新试试。</p>";

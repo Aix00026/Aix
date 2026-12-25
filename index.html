@@ -525,7 +525,7 @@
       var sales = (d && d.sales) || [];
       if (!sales.length) return; // 无真实记录时保留默认真实文案
       var html = sales.map(function(s){
-        return "<span><b>" + esc(s.buyer) + "</b> 已购买 " + esc(s.product) +
+        return "<span><b>设备" + esc(s.device || "****") + "</b> 已购买 " + esc(s.product) +
                (agoText(s.created_at) ? " · " + agoText(s.created_at) : "") + "</span>";
       }).join("");
       document.getElementById("ticker-track").innerHTML = html;

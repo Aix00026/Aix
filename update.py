@@ -44,6 +44,8 @@ UPSTREAM_SOURCES = [
       "VeneraX", "Vesper"}, set()),
     ("https://raw.githubusercontent.com/aloosely/bluebox/main/source.json", {"Bluebox"}, set()),
     # vaeann 源混有改版/成人/无许可证条目，只收逐个核实许可证+正式release的
+    ("https://raw.githubusercontent.com/Eabusham2/altsource/main/apps.json",
+     {"Motion Camera", "PocketPilot"}, set()),
     ("https://raw.githubusercontent.com/vaeann/AltSource/main/apps-all.json",
      {'Pinna', 'Livebox', 'AetherPS4', '盒签', 'EchoKeep', 'AltBridge', 'NS Connect', 'XMGO', 'Tamio', 'Lyric Float', 'Enji', 'Radar', '屏幕翻译', 'TiebaArc', 'Lyrenne', 'StarScout', '再漫画X', 'Plozz', 'Harbor', 'OpenCode', 'DarkSpeed', 'iPlay5', 'Bangumi', 'Roost', 'PiPixiv', 'Songloft', 'Prisim', 'VelaIPA', 'Shazarr', 'MTune', '拾云 Shiyun', 'Spektra Cam', 'Kite Maps', '净窗', 'FlyEQ', 'OmniDive', 'DF Download Manager', 'Proxly', 'EvictLib', '墨阅', 'iosdm', 'PiliPod', 'TailRemote', 'EirenYu', 'Klover', 'BattLab', 'RoyM音乐', 'Tether', 'Spanani Store', '仪表投屏 DashCast', 'AltLoad', 'CyIME', '媒体魔盒', 'Aloha', 'Pilah', 'Chogumi', 'Local Typeless', 'Phonebox for iOS', 'iLoader X', 'Polaris', '知简', 'Blazify', 'HuaSideload', '乌龙', 'Skerry', 'Sonalis', '小特盒子', 'Appwright', 'iDesk', '天使动漫 TSDM', 'Bookself', 'NinebotMirror', 'Signer', 'Lily', 'LumiTV', 'Uaena Music', 'Pexiov'}, set()),
 ]
@@ -59,6 +61,8 @@ ZH_INTRO = {
     "Vesper": ("支持扩展的媒体播放器", "Vesper 是开源 iOS 媒体内容中心/播放器，支持扩展源，适用于 iPhone 与 iPad。"),
     "Bluebox": ("自有片源影视播放器", "Bluebox 是开源影视播放器，播放自己的片源：支持 Stremio 插件、种子、Jellyfin 与本地文件。"),
     "T-Box": ("TorBox 非官方客户端", "T-Box 是开源的 TorBox 非官方 iPhone 客户端（SwiftUI），管理种子与网络下载。"),
+    "Motion Camera": ("移动侦测录像相机", "Motion Camera 是开源相机应用，检测到画面移动时自动录制片段。"),
+    "PocketPilot": ("本地 AI 助手", "PocketPilot 是开源本地 AI 助手应用，可调用 iPhone 本机工具完成任务。"),
 }
 # 无官方源、逐个核实过的开源应用种子（版本由下方 GitHub release 检查自动更新）
 EXTRA_APPS = [{

@@ -14,6 +14,7 @@ import sys
 import urllib.request
 
 SOURCE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "source.json")
+PREVIEW_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "preview.json")
 SOURCE_NAME = "Aix"
 SOURCE_ICON_URL = "https://raw.githubusercontent.com/Aix00026/Aix/main/icon.jpg"
 # 每日合并的免费开源源：(网址, 只收这些应用名或 None=全收, 额外屏蔽名)
@@ -92,6 +93,52 @@ def pick_ipa(assets, old_url):
 def version_from_tag(tag):
     v = tag.strip().lstrip("vV")
     return v if re.match(r"^\d+(\.\d+)*([.\-_].*)?$", v) else None
+
+
+# ---------- 预览版 preview.json：只留展示字段，剥离一切下载链接 ----------
+_PREVIEW_APP_KEYS = ("name", "bundleIdentifier", "developerName", "subtitle",
+                     "localizedDescription", "iconURL", "screenshots", "screenshotURLs",
+                     "tintColor", "category")
+_PREVIEW_VERSION_KEYS = ("version", "date", "size", "minOSVersion")
+_DOWNLOAD_LINK_PAT = re.compile(
+    r"https?://\S*(?:\.ipa\b|/releases/download/)\S*", re.I)
+
+
+def _scrub_text(text):
+    if not isinstance(text, str):
+        return text
+    return _DOWNLOAD_LINK_PAT.sub("（激活后可见下载链接）", text)
+
+
+def make_preview(source):
+    """从完整 source 生成公开预览：无 downloadURL、无仓库字段、正文下载链接打码。"""
+    apps = []
+    for app in source.get("apps", []):
+        item = {k: app[k] for k in _PREVIEW_APP_KEYS if k in app}
+        if "localizedDescription" in item:
+            item["localizedDescription"] = _scrub_text(item["localizedDescription"])
+        versions = []
+        for v in (app.get("versions") or [])[:1]:
+            versions.append({k: v[k] for k in _PREVIEW_VERSION_KEYS if k in v})
+        if versions:
+            item["versions"] = versions
+        apps.append(item)
+    return {
+        "name": source.get("name", SOURCE_NAME),
+        "subtitle": source.get("subtitle", ""),
+        "description": _scrub_text(source.get("description", "")),
+        "iconURL": source.get("iconURL", SOURCE_ICON_URL),
+        "tintColor": source.get("tintColor", "#3B82F6"),
+        "preview": True,
+        "apps": apps,
+    }
+
+
+def write_preview(source):
+    with open(PREVIEW_PATH, "w", encoding="utf-8") as f:
+        json.dump(make_preview(source), f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print(f"已写入 {PREVIEW_PATH}，共 {len(source.get('apps', []))} 个应用（无下载链接）")
 
 
 def main():
@@ -200,6 +247,7 @@ def main():
         changed = True
 
     apps.sort(key=sort_key)
+    write_preview(source)
     if changed:
         with open(SOURCE_PATH, "w", encoding="utf-8") as f:
             json.dump(source, f, ensure_ascii=False, indent=2)

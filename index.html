@@ -218,18 +218,20 @@
     <img class="source-icon" src="icon.jpg" alt="Aix 图标">
     <h1>Aix</h1>
   </div>
-  <p class="sub">开源 iOS 应用 · 中文简介 · 每日自动更新<br>按住右边字母上下滑动快速找软件，点应用看说明和下载。</p>
+  <p class="sub">开源 iOS 应用 · 中文简介 · 每日自动更新<br>先逛逛看：233 个应用免费预览，点下载或添加源时再激活。按住右边字母上下滑动快速找软件。</p>
   <div class="ticker" id="ticker" aria-label="购买动态">
     <div class="ticker-track" id="ticker-track"><span>233 个开源应用 · 中文简介 · 每日自动更新 · 一卡一机</span></div>
   </div>
-  <div class="tools" id="tools" hidden>
+  <div class="tools" id="tools">
     <input class="search" id="search" type="search" placeholder="搜索应用名或用途" autocomplete="off">
     <button class="copy" id="copy" type="button" hidden>复制源网址</button>
-    <button class="logout" id="logout" type="button">退出</button>
+    <button class="logout" id="logout" type="button">激活</button>
   </div>
 </header>
 
 <main>
+  <div class="status" id="status">正在加载应用…</div>
+  <div id="list"></div>
   <div class="gate" id="gate">
     <div class="gate-msg" id="gate-msg"></div>
     <div class="gate-card" id="source-panel" hidden>
@@ -246,7 +248,7 @@
     <button class="tutorial-btn" id="open-tutorial" type="button">不会装描述文件？点我看教程</button>
     <div class="gate-card" id="price-card">
       <h3>卡密价格</h3>
-      <p>233 个开源应用、中文简介、每日自动更新。网页卡看列表，源卡添加源到签名软件，<b>双卡不互通</b>；每张卡只绑一台设备，换设备需联系管理员。证书自备，不含破解应用，卖的是整理与更新维护。</p>
+      <p>233 个开源应用、中文简介、每日自动更新。预览免费看，网页卡激活后下载，源卡添加源到签名软件，<b>双卡不互通</b>；每张卡只绑一台设备，换设备需联系管理员。证书自备，不含破解应用，卖的是整理与更新维护。</p>
       <div class="price-grid">
         <div class="price-item"><div class="p-name">网页天卡</div><div class="p-val">¥3</div></div>
         <div class="price-item"><div class="p-name">网页月卡</div><div class="p-val">¥9.9</div></div>
@@ -269,25 +271,23 @@
       <a class="gate-btn" id="get-device" href="https://rbenfaykuxukjcojbves.supabase.co/functions/v1/aix-bind?action=show-profile">下载描述文件获取设备ID</a>
     </div>
     <div class="gate-card" id="web-card">
-      <h3>网页卡 · 看应用列表</h3>
-      <p>输入网页卡（AIXW- 开头），绑定本机后看列表。网页卡不能添加源，添加源需源卡。每张卡只绑一台设备。</p>
+      <h3>网页卡 · 激活下载</h3>
+      <p>输入网页卡（AIXW- 开头），绑定本机后解锁下载。网页卡不能添加源，添加源需源卡。每张卡只绑一台设备。</p>
       <input class="key-input" id="web-key" type="text" placeholder="AIXW-XXXX-XXXX-XXXX"
              autocomplete="off" autocapitalize="characters" spellcheck="false">
-      <button class="gate-btn" id="bind-web" type="button">绑定本机并看列表</button>
+      <button class="gate-btn" id="bind-web" type="button">绑定本机激活下载</button>
     </div>
     <div class="gate-card" id="source-card">
       <h3>源卡 · 拿专属源地址</h3>
-      <p>输入源卡（AIXS- 开头），绑定本机后发放专属源地址。源卡不能开网页列表。绑定需在 Safari 打开本页，安装描述文件时按提示操作（会显示未验证，点安装并输入锁屏密码）。</p>
+      <p>输入源卡（AIXS- 开头），绑定本机后发放专属源地址。源卡不能解锁网页下载。绑定需在 Safari 打开本页，安装描述文件时按提示操作（会显示未验证，点安装并输入锁屏密码）。</p>
       <input class="key-input" id="source-key" type="text" placeholder="AIXS-XXXX-XXXX-XXXX"
              autocomplete="off" autocapitalize="characters" spellcheck="false">
       <button class="gate-btn" id="bind-source" type="button">绑定本机拿源地址</button>
     </div>
   </div>
-  <div class="status" id="status" hidden></div>
-  <div id="list"></div>
 </main>
 
-<nav class="index" id="index" aria-label="按字母查找" hidden></nav>
+<nav class="index" id="index" aria-label="按字母查找"></nav>
 
 
 <div class="modal-mask" id="tutorial-mask" hidden>
@@ -334,6 +334,7 @@
   var indexEl = document.getElementById("index");
   var searchEl = document.getElementById("search");
   var apps = [];
+  var unlocked = false; // 网页卡激活后才有下载链接
   var indexButtons = {};
 
   function esc(s){
@@ -447,7 +448,8 @@
             '<p>' + esc(app.localizedDescription || app.subtitle || "暂无说明") + '</p>' +
             (app.developerName ? '<p class="dev">开发者：' + esc(app.developerName) + '</p>' : '') +
             (v.downloadURL ? '<a class="download" href="' + esc(v.downloadURL) +
-              '" rel="noopener">下载 IPA</a>' : '') +
+              '" rel="noopener">下载 IPA</a>'
+              : '<button class="download activate-download" type="button" style="border:0;cursor:pointer;font:inherit">激活后下载</button>') +
           '</div></div>';
       });
       html += "</div></section>";
@@ -458,6 +460,7 @@
     statusEl.textContent = (q
       ? ("找到 " + shown + " 个应用")
       : ("共 " + apps.length + " 个应用，按 A-Z 排列")) +
+      (unlocked ? "" : " · 预览模式，激活后可下载") +
       (read("aix-device-id") ? (" · 绑定设备ID：" + read("aix-device-id")) : "");
 
     // 点应用展开/收起说明
@@ -467,6 +470,12 @@
         var app = row.parentElement;
         var open = app.classList.toggle("open");
         row.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    });
+    listEl.querySelectorAll(".activate-download").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        gateMsg("下载需要先激活：先在下方获取设备ID发给卖家购买网页卡（或双卡），拿到卡密后输入绑定本机即可解锁下载。已有卡密直接在下方输入。", false);
+        document.getElementById("price-card").scrollIntoView({behavior:"smooth", block:"start"});
       });
     });
     updateActive();
@@ -572,11 +581,13 @@
   function hasWeb(){ return !!(read("aix-web-key") && read("aix-wt")); }
 
   function showGate(){
+    // 预览模式：列表照常看，激活区在列表下方
     gateEl.hidden = false;
-    toolsEl.hidden = true;
-    indexEl.hidden = true;
-    statusEl.hidden = true;
-    listEl.innerHTML = "";
+    toolsEl.hidden = false;
+    indexEl.hidden = false;
+    statusEl.hidden = false;
+    document.getElementById("logout").textContent = "激活";
+    if (!apps.length) loadPreview();
     sourcePanel.hidden = !hasSource();
     if (hasSource()) sourceUrlEl.value = sourceUrl();
     showDevice(read("aix-device-id"), read("aix-device-product"), read("aix-device-version"));
@@ -593,7 +604,26 @@
     toolsEl.hidden = false;
     indexEl.hidden = false;
     statusEl.hidden = false;
+    document.getElementById("logout").textContent = "退出";
     copyBtn.hidden = !hasSource(); // 网页卡用户看不到源地址
+  }
+  function sortApps(data){
+    return (data.apps || []).slice().sort(function(a,b){
+      var la = letterOf(a), lb = letterOf(b);
+      if (la !== lb) return LETTERS.indexOf(la) - LETTERS.indexOf(lb);
+      return String(a.name||"").localeCompare(String(b.name||""), "en", {sensitivity:"base"});
+    });
+  }
+  function loadPreview(){
+    statusEl.className = "status";
+    statusEl.textContent = "正在加载应用…";
+    fetch("preview.json", { cache: "no-store" })
+      .then(function(r){ if (!r.ok) throw new Error("preview"); return r.json(); })
+      .then(function(data){ if (!unlocked){ apps = sortApps(data); render(); if (gateMsgEl.textContent) gateEl.scrollIntoView({block:"start"}); } })
+      .catch(function(){
+        statusEl.className = "status error";
+        statusEl.textContent = "应用列表加载失败，刷新一下试试。";
+      });
   }
 
   function showDevice(id, product, version){
@@ -627,7 +657,7 @@
       else { store("aix-source-key", key); store("aix-st", pendingToken); }
       drop("aix-pending-token"); drop("aix-pending-type"); drop("aix-pending-key");
       if (hasWeb()) loadList();
-      else { showGate(); gateMsg("配对成功，专属源地址在下方。", false); }
+      else { showGate(); gateMsg("配对成功，专属源地址在下方。", false); document.getElementById("source-panel").scrollIntoView({block:"start"}); }
       return;
     }
     btn.disabled = true;
@@ -645,7 +675,7 @@
       location.href = d.profile_url;
     }).catch(function(e){
       btn.disabled = false;
-      btn.textContent = type === "web" ? "绑定本机并看列表" : "绑定本机拿源地址";
+      btn.textContent = type === "web" ? "绑定本机激活下载" : "绑定本机拿源地址";
       gateMsg(errText(e), true);
     });
   }
@@ -660,9 +690,15 @@
     startBind(read("aix-source-key"), "source", this);
   });
   document.getElementById("logout").addEventListener("click", function(){
+    if (!unlocked){
+      gateMsg("在下方获取设备ID购买，或输入已有卡密绑定激活。", false);
+      document.getElementById("price-card").scrollIntoView({behavior:"smooth", block:"start"});
+      return;
+    }
     drop("aix-web-key"); drop("aix-wt");
+    unlocked = false;
     apps = [];
-    gateMsg("已退出网页卡。源卡地址（如有）仍保留在下方。", false);
+    gateMsg("已退出网页卡，回到预览模式。源卡地址（如有）仍保留在下方。", false);
     showGate();
   });
 
@@ -707,16 +743,15 @@
     }).then(function(r){
       return r.json().then(function(d){ if (!r.ok) throw d; return d; });
     }).then(function(data){
-      apps = (data.apps || []).slice().sort(function(a,b){
-        var la = letterOf(a), lb = letterOf(b);
-        if (la !== lb) return LETTERS.indexOf(la) - LETTERS.indexOf(lb);
-        return String(a.name||"").localeCompare(String(b.name||""), "en", {sensitivity:"base"});
-      });
+      unlocked = true;
+      apps = sortApps(data);
       render();
     }).catch(function(e){
       drop("aix-wt"); // 凭证失效清掉，卡密保留方便重新绑定
+      unlocked = false;
+      apps = [];
       showGate();
-      gateMsg(errText(e) + "。重新点「绑定本机并看列表」即可。", true);
+      gateMsg(errText(e) + "。重新点「绑定本机激活下载」即可，预览可继续看。", true);
     });
   }
 

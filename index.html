@@ -109,16 +109,6 @@
     background:var(--accent); color:var(--accent-text);
     padding:8px 14px; font-size:14px; font-weight:600;
   }
-  .download-toast{
-    position:fixed; left:50%; transform:translateX(-50%);
-    bottom:calc(env(safe-area-inset-bottom) + 84px); z-index:70;
-    width:min(92vw,480px); box-sizing:border-box;
-    background:var(--card); color:var(--text);
-    border:1px solid var(--border); border-radius:14px;
-    padding:12px 14px; font-size:14px; line-height:1.6;
-    box-shadow:0 10px 32px rgba(0,0,0,.28);
-  }
-  .download-toast a{color:var(--accent); font-weight:600}
   .download:active{opacity:.75}
   nav.index{
     position:fixed; right:1px; top:40dvh;
@@ -362,7 +352,6 @@
   </div>
  </div>
 </main>
-<div class="download-toast" id="download-toast" role="status" hidden></div>
 <nav class="tabbar" id="tabbar" aria-label="页面导航">
   <button type="button" data-tab="apps" class="active"><span class="tab-icon">▦</span>软件</button>
   <button type="button" data-tab="activate"><span class="tab-icon">🔑</span>激活</button>
@@ -420,16 +409,6 @@
       .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
   }
   // 下载 IPA：隐藏 iframe 触发，不导航离开当前页、不打开 GitHub 页面
-  var downloadToastTimer = null;
-  function showDownloadToast(url){
-    var toast = document.getElementById("download-toast");
-    if (!toast) return;
-    toast.innerHTML = "已开始下载，看 Safari 下载列表（地址栏右侧下载图标）。" +
-      ' 没开始？<a href="' + esc(url) + '" target="_blank" rel="noopener">点这里新窗口下载</a>';
-    toast.hidden = false;
-    clearTimeout(downloadToastTimer);
-    downloadToastTimer = setTimeout(function(){ toast.hidden = true; }, 8000);
-  }
   function triggerDownload(url){
     if (!url) return;
     try {
@@ -442,7 +421,6 @@
       frame.style.display = "none";
       document.body.appendChild(frame);
       frame.src = url;
-      showDownloadToast(url);
     } catch (e) {
       window.open(url, "_blank", "noopener");
     }

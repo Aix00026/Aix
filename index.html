@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>叶一恒的源</title>
+<meta name="description" content="收录 GitHub 上开源 iOS 应用的 AltStore 格式签名源，每日自动更新，带中文简介，按 A-Z 查找。">
+<style>
+  :root{
+    --bg:#f2f2f7; --card:#ffffff; --text:#1c1c1e; --muted:#6e6e73;
+    --border:rgba(60,60,67,.14); --accent:#0a84ff; --accent-text:#ffffff;
+    --chip:rgba(120,120,128,.14); --index:rgba(120,120,128,.85);
+    --header:rgba(242,242,247,.86);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#000000; --card:#1c1c1e; --text:#f5f5f7; --muted:#98989f;
+      --border:rgba(84,84,88,.45); --accent:#0a84ff;
+      --chip:rgba(120,120,128,.28); --index:rgba(174,174,178,.9);
+      --header:rgba(0,0,0,.82);
+    }
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;
+    padding-right:30px;
+  }
+  header{
+    position:sticky; top:0; z-index:20; background:var(--header);
+    -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px);
+    padding:calc(env(safe-area-inset-top) + 14px) 16px 12px;
+    border-bottom:1px solid var(--border);
+  }
+  h1{margin:0; font-size:26px; line-height:1.2; letter-spacing:.2px}
+  .sub{margin:5px 0 12px; color:var(--muted); font-size:13px; line-height:1.5}
+  .tools{display:flex; gap:8px}
+  .search{
+    flex:1; min-width:0; border:0; outline:0; border-radius:11px;
+    background:var(--chip); color:var(--text);
+    padding:10px 12px; font-size:16px;
+  }
+  .search::placeholder{color:var(--muted)}
+  .copy{
+    flex:none; border:0; border-radius:11px; cursor:pointer;
+    background:var(--accent); color:var(--accent-text);
+    padding:10px 14px; font-size:15px; font-weight:600;
+  }
+  .copy:active{opacity:.75}
+  main{max-width:760px; margin:0 auto; padding:6px 14px calc(env(safe-area-inset-bottom) + 36px)}
+  .status{color:var(--muted); font-size:13px; padding:12px 2px 2px; line-height:1.6}
+  .status.error{color:#ff453a}
+  section{scroll-margin-top:148px}
+  h2{
+    margin:22px 2px 8px; font-size:19px; line-height:1;
+  }
+  .group{
+    background:var(--card); border:1px solid var(--border);
+    border-radius:16px; overflow:hidden;
+  }
+  .app{border-top:1px solid var(--border)}
+  .app:first-child{border-top:0}
+  .row{
+    width:100%; display:flex; align-items:center; gap:12px;
+    padding:11px 13px; border:0; background:none; color:inherit;
+    text-align:left; cursor:pointer; font:inherit;
+  }
+  .row:active{background:var(--chip)}
+  .icon-wrap{
+    flex:none; width:48px; height:48px; border-radius:11px;
+    background:var(--chip); display:flex; align-items:center; justify-content:center;
+    overflow:hidden; color:var(--muted); font-size:20px; font-weight:700;
+  }
+  .icon-wrap img{width:100%; height:100%; object-fit:cover; display:block}
+  .meta{flex:1; min-width:0}
+  .name{
+    font-size:16px; font-weight:600; line-height:1.3;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  }
+  .desc{
+    margin-top:2px; color:var(--muted); font-size:13px; line-height:1.4;
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+  .ver{
+    flex:none; color:var(--muted); font-size:12px;
+    background:var(--chip); border-radius:999px; padding:3px 8px;
+    max-width:92px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  }
+  .detail{display:none; padding:0 13px 14px 73px}
+  .app.open .detail{display:block}
+  .detail p{
+    margin:0 0 10px; color:var(--muted); font-size:14px;
+    line-height:1.65; white-space:pre-wrap; word-break:break-word;
+  }
+  .detail .dev{font-size:12px; margin-bottom:10px}
+  .download{
+    display:inline-block; text-decoration:none; border-radius:10px;
+    background:var(--accent); color:var(--accent-text);
+    padding:8px 14px; font-size:14px; font-weight:600;
+  }
+  .download:active{opacity:.75}
+  nav.index{
+    position:fixed; right:2px; top:50%; transform:translateY(-50%);
+    z-index:30; width:26px;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    max-height:calc(100dvh - 24px);
+    user-select:none; -webkit-user-select:none;
+  }
+  nav.index button{
+    border:0; background:none; color:var(--index); cursor:pointer;
+    width:26px; padding:1.5px 0; font-size:11px; line-height:1.25;
+    font-weight:600; font-family:inherit;
+  }
+  nav.index button.active{color:var(--accent); transform:scale(1.25)}
+  nav.index button:disabled{opacity:.28; cursor:default}
+  @media (min-width:760px){
+    body{padding-right:0}
+    nav.index{right:max(8px, calc(50% - 420px))}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>叶一恒的源</h1>
+  <p class="sub">开源 iOS 应用 · 中文简介 · 每日自动更新<br>点右边字母快速找软件，点应用看说明和下载。</p>
+  <div class="tools">
+    <input class="search" id="search" type="search" placeholder="搜索应用名或用途" autocomplete="off">
+    <button class="copy" id="copy" type="button">复制源网址</button>
+  </div>
+</header>
+
+<main>
+  <div class="status" id="status">正在加载应用…</div>
+  <div id="list"></div>
+</main>
+
+<nav class="index" id="index" aria-label="按字母查找"></nav>
+
+<script>
+(function(){
+  "use strict";
+  var SOURCE_URL = "https://raw.githubusercontent.com/Aix00026/aix-source/main/source.json";
+  var LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ#".split("");
+  var listEl = document.getElementById("list");
+  var statusEl = document.getElementById("status");
+  var indexEl = document.getElementById("index");
+  var searchEl = document.getElementById("search");
+  var apps = [];
+  var indexButtons = {};
+
+  function esc(s){
+    return String(s == null ? "" : s)
+      .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+      .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+  }
+  function letterOf(app){
+    var c = (app.name || "").trim().charAt(0).toUpperCase();
+    return (c >= "A" && c <= "Z") ? c : "#";
+  }
+  function latest(app){
+    return (app.versions && app.versions[0]) || {};
+  }
+
+  // 右侧竖排索引
+  LETTERS.forEach(function(letter){
+    var b = document.createElement("button");
+    b.type = "button";
+    b.textContent = letter;
+    b.disabled = true;
+    b.setAttribute("aria-label", "跳到 " + letter);
+    b.addEventListener("click", function(){
+      var sec = document.getElementById("group-" + (letter === "#" ? "hash" : letter));
+      if (sec) sec.scrollIntoView({behavior:"smooth", block:"start"});
+    });
+    indexEl.appendChild(b);
+    indexButtons[letter] = b;
+  });
+
+  function render(){
+    var q = searchEl.value.trim().toLowerCase();
+    var groups = {};
+    var shown = 0;
+    apps.forEach(function(app){
+      var hay = ((app.name||"") + " " + (app.subtitle||"") + " " +
+                 (app.localizedDescription||"") + " " + (app.developerName||"")).toLowerCase();
+      if (q && hay.indexOf(q) === -1) return;
+      var letter = letterOf(app);
+      (groups[letter] = groups[letter] || []).push(app);
+      shown++;
+    });
+
+    var html = "";
+    LETTERS.forEach(function(letter){
+      var items = groups[letter];
+      indexButtons[letter].disabled = !items;
+      if (!items) return;
+      html += '<section id="group-' + (letter === "#" ? "hash" : letter) +
+              '" data-letter="' + letter + '"><h2>' + letter + '</h2><div class="group">';
+      items.forEach(function(app){
+        var v = latest(app);
+        var initial = esc((app.name || "?").trim().charAt(0).toUpperCase());
+        html += '<div class="app">' +
+          '<button class="row" type="button" aria-expanded="false">' +
+            '<span class="icon-wrap">' + initial +
+              (app.iconURL ? '<img alt="" loading="lazy" src="' + esc(app.iconURL) +
+                '" onerror="this.remove()">' : '') +
+            '</span>' +
+            '<span class="meta"><span class="name">' + esc(app.name) + '</span>' +
+            '<span class="desc">' + esc(app.subtitle || "") + '</span></span>' +
+            (v.version ? '<span class="ver">v' + esc(v.version) + '</span>' : '') +
+          '</button>' +
+          '<div class="detail">' +
+            '<p>' + esc(app.localizedDescription || app.subtitle || "暂无说明") + '</p>' +
+            (app.developerName ? '<p class="dev">开发者：' + esc(app.developerName) + '</p>' : '') +
+            (v.downloadURL ? '<a class="download" href="' + esc(v.downloadURL) +
+              '" rel="noopener">下载 IPA</a>' : '') +
+          '</div></div>';
+      });
+      html += "</div></section>";
+    });
+
+    listEl.innerHTML = html || '<div class="status">没找到这个应用，换个关键词试试。</div>';
+    statusEl.className = "status";
+    statusEl.textContent = q
+      ? ("找到 " + shown + " 个应用")
+      : ("共 " + apps.length + " 个应用，按 A-Z 排列");
+
+    // 点应用展开/收起说明
+    var rows = listEl.querySelectorAll(".row");
+    rows.forEach(function(row){
+      row.addEventListener("click", function(){
+        var app = row.parentElement;
+        var open = app.classList.toggle("open");
+        row.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    });
+    updateActive();
+  }
+
+  // 滚动时高亮当前分组字母
+  var ticking = false;
+  function updateActive(){
+    var current = null;
+    var sections = listEl.querySelectorAll("section");
+    sections.forEach(function(sec){
+      if (sec.getBoundingClientRect().top <= 170) current = sec.dataset.letter;
+    });
+    if (!current && sections.length) current = sections[0].dataset.letter;
+    LETTERS.forEach(function(letter){
+      indexButtons[letter].classList.toggle("active", letter === current);
+    });
+  }
+  window.addEventListener("scroll", function(){
+    if (!ticking){
+      ticking = true;
+      requestAnimationFrame(function(){ updateActive(); ticking = false; });
+    }
+  }, {passive:true});
+
+  searchEl.addEventListener("input", render);
+
+  // 复制源网址
+  document.getElementById("copy").addEventListener("click", function(){
+    var btn = this;
+    function done(){
+      btn.textContent = "已复制";
+      setTimeout(function(){ btn.textContent = "复制源网址"; }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(SOURCE_URL).then(done, function(){ fallback(); });
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = SOURCE_URL;
+      ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); done(); }
+      catch(e){ window.prompt("长按复制源网址：", SOURCE_URL); }
+      ta.remove();
+    }
+  });
+
+  // 加载同目录 source.json（跟每日更新自动同步）
+  fetch("source.json", {cache:"no-cache"})
+    .then(function(r){
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    })
+    .then(function(data){
+      apps = (data.apps || []).slice().sort(function(a,b){
+        var la = letterOf(a), lb = letterOf(b);
+        if (la !== lb) return LETTERS.indexOf(la) - LETTERS.indexOf(lb);
+        return String(a.name||"").localeCompare(String(b.name||""), "en", {sensitivity:"base"});
+      });
+      render();
+    })
+    .catch(function(){
+      statusEl.className = "status error";
+      statusEl.textContent = location.protocol === "file:"
+        ? "本地直接打开文件时浏览器不让读 source.json。把仓库推上 GitHub 并开启 Pages 后，用网页版地址打开就能正常看；源网址复制按钮照样能用。"
+        : "应用列表加载失败，刷新一下试试；还不行的话检查 source.json 是否在同一目录。";
+    });
+})();
+</script>
+</body>
+</html>

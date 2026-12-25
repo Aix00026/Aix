@@ -2,8 +2,8 @@
   "name": "叶一恒的源",
   "subtitle": "收录开源 iOS 应用，每日自动更新",
   "description": "叶一恒的 AltStore 源：收录 GitHub 上开源 iOS 应用的正式发布 IPA，每日自动检查更新。只收录开源免费应用，不收录破解付费应用。",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/assets/icon.webp",
-  "website": "https://github.com/Aix00026/aix-source",
+  "iconURL": "https://raw.githubusercontent.com/Aix00026/Aix/main/icon.jpg",
+  "website": "https://github.com/Aix00026/Aix",
   "tintColor": "#3B82F6",
   "apps": [
     {
@@ -181,6 +181,25 @@
           "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
           "size": 40616419,
           "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "Amgi",
+      "bundleIdentifier": "com.amgiapp.AmgiApp",
+      "developerName": "antigluten",
+      "subtitle": "Anki 兼容的离线记忆卡片应用，带 EPUB 阅读",
+      "localizedDescription": "用官方 Anki Rust 后端，FSRS 排程、离线优先、可连自建同步服务器（不支持 AnkiWeb 同步），内置 EPUB 阅读器加离线词典查词、图片遮挡、小组件与手表 App。iOS 18+，适合背单词/备考。",
+      "iconURL": "https://raw.githubusercontent.com/antigluten/amgi/main/AmgiApp/Resources/Assets.xcassets/Celadon.appiconset/AppIcon-1024.png",
+      "tintColor": "#5E8C7B",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-11-06T00:00:00Z",
+          "downloadURL": "https://github.com/antigluten/amgi/releases/download/v0.3.0/AmgiApp-unsigned.ipa",
+          "size": 39858824,
+          "minOSVersion": "18.0"
         }
       ]
     },
@@ -388,6 +407,25 @@
       ]
     },
     {
+      "name": "Aria",
+      "bundleIdentifier": "com.poppingmoon.aria",
+      "developerName": "poppingmoon",
+      "subtitle": "跨平台 Misskey 联邦社交客户端",
+      "localizedDescription": "Flutter 开发的 Misskey 客户端，支持时间线、反应、频道与多账号，是 iOS 上少有的成熟 Misskey 客户端。需要 Misskey 实例账号使用。iOS 15+。",
+      "iconURL": "https://raw.githubusercontent.com/poppingmoon/aria/main/assets/icons/aria.png",
+      "tintColor": "#86B300",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.5.17",
+          "date": "2026-11-16T20:37:11Z",
+          "downloadURL": "https://github.com/poppingmoon/aria/releases/download/v1.5.17/aria-v1.5.17.ipa",
+          "size": 53343152,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "ARMSX2",
       "bundleIdentifier": "com.armsx2.ios",
       "developerName": "ARMSX2",
@@ -434,6 +472,43 @@
           "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
           "size": 16458246,
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Audion",
+      "bundleIdentifier": "com.audionplayer.audion",
+      "developerName": "dupitydumb",
+      "subtitle": "本地优先的音乐播放器，支持同步歌词与主题",
+      "localizedDescription": "播放自己曲库里的本地音乐（无损格式），同步歌词、AutoMix 交叉淡化、自定义皮肤、插件、自建服务器串流，无账号无追踪。",
+      "iconURL": "https://raw.githubusercontent.com/dupitydumb/Audion/master/src-tauri/icons/icon.png",
+      "tintColor": "#1DB954",
+      "category": "music",
+      "versions": [
+        {
+          "version": "1.6.4-10",
+          "date": "2026-12-23T00:00:00Z",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.4-10/Audion-1.6.4-10-ios-unsigned.ipa",
+          "size": 15056254
+        }
+      ]
+    },
+    {
+      "name": "Azahar",
+      "bundleIdentifier": "com.jaxenisr.azaharipad",
+      "developerName": "jaxenisr",
+      "subtitle": "面向老 iPad 的 Nintendo 3DS 模拟器",
+      "localizedDescription": "基于 Azahar/Citra 核心的社区 iOS 版，主打让升不了系统的老 iPad（作者在 iPad 8 代 iPadOS 14.7.1 上测试）也能玩 3DS：双屏布局、下屏触摸、按游戏设置分辨率/布局/速度、金手指、纹理包。需自备 3DS 系统文件和游戏；新系统上的 JIT 情况作者未验证。",
+      "iconURL": "https://raw.githubusercontent.com/azahar-emu/azahar/master/dist/azahar.png",
+      "tintColor": "#5B8DEF",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-11-15T00:00:00Z",
+          "downloadURL": "https://github.com/jaxenisr/azahar-iOS14/releases/download/v0.2.0/Azahar-iOS.ipa",
+          "size": 12592903,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -588,6 +663,25 @@
           "localizedDescription": "BitChord has relocated. Add this new source (to AltStore, SideStore etc) and then delete the old source:\nhttps://bitchord.zolsia.com/source.json\n\nThis update adds amongst other things – access to your Spotify playlists, a re-designed lyrics display, touch and hold to open menus, Best Part functionality, new widgets and numerous music related improvements.\n\nSpotify\n- Log in to Spotify to access both your playlists and Liked Songs in BitChord (see under account settings). Once logged in, these will appear in your Library.\n- Open and play any playlist – BitChord locates songs on YouTube Music. Those songs which cannot be found are greyed out.\n- Import (from a public playlist) without needing to log in to Spotify. Long playlists are imported in one go.\n- Imports are added to your YouTube Music account. Whilst not logged into YouTube Music, imports are stored locally on your device. Here you can edit, delete and/or remove tracks from imported playlists.\n- Select the language for songs when importing.\n- Logging out of Spotify also logs you out of Spotify Canvas – as both use the same login facility.\n\nLyrics\n- A new design provides for notes to enlarge and illuminate, one character at a time. As each line of lyrics is sung, the relevant line rises gently. The page then automatically scrolls between lines.\n- The currently sung line is slightly lower than the others. This ensures that preceding lines remain visible.\n- Just prior to singing a line, the page scrolls onto that line – so that you are already on the correct line when singing begins.\n- Words continue to synchronise correctly when fast forwarding, adjusting playing speed and using Automix.\n- Specify which lyrics service to use for particular songs (this is remembered even when not connected to the internet).\n- Lyrics timing (offset) can now be set for just one song.\n- With menus hidden, simply tap on a line of lyrics to go to that line.\n- Hebrew, Arabic and Persian lyrics appear on the right hand side.\n- Lyrics are now displayed for MP3s that you have imported.\n- Added support for lrc.red. Support for Musixmatch, PaxSenix, SimpMusic and Megalobiz has been removed.\n\nNew\n- Touch and hold a song, album, playlist or Library item to open its menu, with the item shown as a small card above it. On Home, a card grows slightly as you hold it, then its menu opens.\n- Lines in Search and on Home light up beneath your finger.\n- Best Part allows you to quickly move to the most re-played section (or to the chorus) of a song – simply tap Best Part on the music player. Best Part can be disabled via Settings.\n- Lock Screen and bigger Home Screen widgets providing music controls.\n- Within song menus, details such as album, release date, and number of views/likes are provided.\n- Dolby Atmos and lossless songs carry the same marks as on Android, and the marks grow with larger text.\n- An ‘Unlimited’ option is available for setting the size of the song storage area. Prior to emptying this area BitChord prompts you to confirm.\n- Offline Backup displays information about where songs were imported from and how much storage space they take up.\n- Signing in to Last.fm now opens Last.fm’s website. If already logged into Last.fm, you remain logged in.\n- Failed scrobbles are stored and resent when you reconnect to the internet.\n- Genres for Replay are sourced from MusicBrainz. Only artist names are transmitted.\n- When a new version of BitChord is released, you are notified once each time you open the app. An arrow on the Home Screen allows you to re-view these notifications.\n- A start-up screen for newly installed BitChord.\n- Enable to send crash data – details of both the crash and your device (but not of the music you listen to).\n\nFixed\n- Closing BitChord’s music player (with animated front cover), or changing the lyrics timing, could cause BitChord to crash.\n- Sometimes, lists of songs did not scroll well when rapidly swiped.\n- With crossfade and/or Automix activated, the ending song could cut out for a moment as the next one came in.\n- If YouTube restricts access to your network BitChord attempts to play music using alternative services (where possible). It will also pause and then try again to play music. If a VPN or DNS filter appears to be causing issues with accessing YouTube, BitChord notifies you of this.\n- Songs from alternative services now start playing more quickly.\n- Songs identified by YouTube as not being available are skipped – allowing music playback to continue.\n- Previously, a higher quality version of a song (which failed to load) would interrupt music playback. This has now been resolved.\n- With Prefer Dolby Atmos activated BitChord continues to search for Atmos versions of songs even if a lossless version starts playing first.\n- Songs from alternative services which pre-load are fully stored once they start playing.\n- Low and High quality no longer pick a lossless copy from an alternative service when there's another choice.\n- Better results are achieved for searching songs with special characters and/or non-English titles.\n- Occasionally songs received cover and/or alternate version lyrics.\n- The final word(s) on a line of lyrics no longer illuminate all at once.\n- Chinese translation of lyrics is supported.\n- Deleting downloaded albums and/or playlists does not delete songs which you have also stored in other locations.\n- Widgets function correctly for sideloaded BitChord (those previously stuck with the message ‘Nothing played yet’).\n- Listen Together again uses the same server as Android.\n- Your Discord online status continues to display the correct time after skipping forwards or changing playback speed.\n- Alternating between a song and its video no longer registers as a new play instance.\n- Links to open BitChord still function whilst menus are open.\n- Albums, playlists and artists’ pages now scroll easily. Pulling down causes the music cover to stretch.\n- The notification ‘Song added to queue’ reappears when adding songs to your queue.\n- When opening an album, the album name – not song name – is displayed.\n- Scrolling in Search hides the on-screen keyboard.\n- On iPads, following a Search operation the music player expands to fill the screen (in landscape orientation). The speaker is referred to as ‘iPad’ (rather than ‘Phone’).\n- On iPads, the small music player no longer shows through the bottom of menus.\n- Menu icons line up with their labels.\n- Text that isn't translated yet shows in English.\n\nInstall over the previous app. Downloads, Library & Settings are kept.\n\nInstall from the sideload source `https://bitchord.zolsia.com/source.json`. The attached IPA is build 10, the same file as on the source. SHA-256: a675bb59a970fa2c55e170d0f09dbccb819f0460a9c615f33bc305cb088448b4.",
           "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3/BitChord-1.3-10.ipa",
           "size": 58283576,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "BlindRSS",
+      "bundleIdentifier": "org.serrebidev.BlindRSS",
+      "developerName": "serrebidev",
+      "subtitle": "RSS 与播客二合一阅读器",
+      "localizedDescription": "订阅 RSS/Atom/JSON Feed、OPML 导入导出、播客流式播放与下载、播放队列、锁屏控制，还支持 Miniflux 等自建/托管服务；主打 VoiceOver 无障碍，普通用户也能用。iOS 17+，项目较新。",
+      "iconURL": "https://raw.githubusercontent.com/serrebidev/BlindRSS-iOS/main/BlindRSS/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#F97316",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.1.42",
+          "date": "2026-12-23T00:00:00Z",
+          "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.42/BlindRSS-0.1.42-iOS.ipa",
+          "size": 7167776,
           "minOSVersion": "17.0"
         }
       ]
@@ -1381,6 +1475,25 @@
       ]
     },
     {
+      "name": "Empo",
+      "bundleIdentifier": "sh.mateo.empo",
+      "developerName": "Mateo M.",
+      "subtitle": "在 iPhone 上运行 RPG Maker 和 PSDK 游戏的启动器",
+      "localizedDescription": "原生 SwiftUI 游戏库，支持 RPG Maker XP/VX/VX Ace、MV/MZ、Pokémon Essentials、PSDK 游戏，自动匹配引擎和 Ruby 版本，可导入文件夹/zip/7z/rar，触屏按键可按游戏自定义布局。游戏需自备，项目仍在早期阶段。需 iOS 17+。",
+      "iconURL": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/empo-icon.png",
+      "tintColor": "#FA8F29",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.14.1",
+          "date": "2026-12-21T00:00:00Z",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.1/Empo-ios.ipa",
+          "size": 102352454,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "EmuPC",
       "bundleIdentifier": "io.github.emupc.EmuPC",
       "developerName": "EmuPC",
@@ -1543,6 +1656,25 @@
       ]
     },
     {
+      "name": "Fila",
+      "bundleIdentifier": "wiki.qaq.fila",
+      "developerName": "owngoal-dev",
+      "subtitle": "iPhone 文件管理器，支持 SMB 网络共享与压缩包",
+      "localizedDescription": "浏览、整理、编辑文件，多标签、收藏/最近、文本与 plist 编辑、图片/PDF 预览、音视频播放、ZIP/TAR/7z/RAR 等压缩包浏览解压，SMB 共享像本地文件夹一样浏览，还能把文件夹经浏览器/WebDAV 分享出去。IPA 版无 root，只能管自己的文件、导入文件和网络共享；侧载时主 App 与扩展要配同一 App Group。iOS 15+。",
+      "iconURL": "https://raw.githubusercontent.com/owngoal-dev/Fila/main/Documentation/Site/icon.png",
+      "tintColor": "#3B82F6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.12",
+          "date": "2026-12-22T00:00:00Z",
+          "downloadURL": "https://github.com/owngoal-dev/Fila/releases/download/v0.8.12/Fila_0.8.12.ipa",
+          "size": 21228688,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Firebird Emu",
       "bundleIdentifier": "com.adriweb.firebird-emu",
       "developerName": "nspire-emus",
@@ -1647,6 +1779,24 @@
           "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.2/flectar-mail-0.1.0-beta.2-ios-arm64.ipa",
           "localizedDescription": "Automatically tracked IPA from flectar/mail, upstream release v0.1.0-beta.2 (embedded app version 0.1.0). Requires iOS 17.0 or later.",
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Flycast",
+      "bundleIdentifier": "com.chachirie.FlycastiOS",
+      "developerName": "Chachirie",
+      "subtitle": "Sega Dreamcast / Naomi / Atomiswave 街机模拟器",
+      "localizedDescription": "Flycast 的社区 iOS 移植（非官方），模拟 Dreamcast 主机和 Naomi、Naomi 2、Atomiswave 街机基板，配合 StikDebug 开 JIT 运行，游戏和 BIOS 需自备。",
+      "iconURL": "https://raw.githubusercontent.com/chachillie/Flycast-iOS/main/shell/linux/flycast.png",
+      "tintColor": "#9B54FD",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-01-22T00:00:00Z",
+          "downloadURL": "https://github.com/chachillie/Flycast-iOS/releases/download/v1.0/Flycast-iOS.ipa",
+          "size": 8292812
         }
       ]
     },
@@ -1764,6 +1914,24 @@
           "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa",
           "size": 7878284,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Gopeed",
+      "bundleIdentifier": "com.gopeed.gopeed",
+      "developerName": "GopeedLab",
+      "subtitle": "支持 HTTP、磁力、种子、HLS 的高速下载器",
+      "localizedDescription": "国产开源下载管理器，支持 HTTP、FTP、HLS(m3u8)、BitTorrent 种子、磁力链接和 ed2k，多连接加速，界面现代、有中文。",
+      "iconURL": "https://raw.githubusercontent.com/GopeedLab/gopeed/main/ui/flutter/assets/icon/icon_ios_1024.png",
+      "tintColor": "#2563EB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-11-25T00:00:00Z",
+          "downloadURL": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-ios.ipa",
+          "size": 41142054
         }
       ]
     },
@@ -1936,6 +2104,61 @@
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
           "size": 8208212,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Hiddify",
+      "bundleIdentifier": "apple.hiddify.com",
+      "developerName": "hiddify",
+      "subtitle": "支持多协议与订阅格式的开源代理/VPN 客户端",
+      "localizedDescription": "基于 sing-box，支持 VLESS、VMess、Trojan、Reality、Shadowsocks、Hysteria2、TUIC、WireGuard 等协议和 sing-box/V2Ray/Clash 订阅格式，自动测速选最快节点，有简体中文。含 Packet Tunnel 网络扩展，个人免费 Apple ID 重签后隧道权限能否正常启用需真机验证。节点/订阅需自备。",
+      "iconURL": "https://raw.githubusercontent.com/hiddify/hiddify-app/main/fastlane/metadata/android/en-US/images/icon.png",
+      "tintColor": "#F5C518",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "5.9.15",
+          "date": "2026-11-19T00:00:00Z",
+          "downloadURL": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-iOS.ipa",
+          "size": 117699653
+        }
+      ]
+    },
+    {
+      "name": "Hinoki",
+      "bundleIdentifier": "org.vita3k.ios",
+      "developerName": "oledz-i",
+      "subtitle": "PS Vita / 3DS / Switch 三合一模拟器",
+      "localizedDescription": "基于 Vita3K、Azahar、Eden 核心，导入游戏自动选对应模拟器。PS Vita 风格主屏、即时存档、云存档、可自定义触屏按键、手柄支持、外置存储；3.0 新增实验性 Switch 游戏和原生 Metal 渲染。需 A12 以上芯片、通过 StikDebug 等开 JIT，游戏/固件/密钥需自备。原名 Vita3KiOS。",
+      "iconURL": "https://raw.githubusercontent.com/oledz-i/Hinoki/main/dist/altstore/icon.png",
+      "tintColor": "#22392E",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2026-12-24T00:00:00Z",
+          "downloadURL": "https://github.com/oledz-i/Hinoki/releases/download/v3.0.0/Hinoki-3.0.0.ipa",
+          "size": 39575262,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Hubblarr",
+      "bundleIdentifier": "dev.giraycoskun.hubblarr",
+      "developerName": "Giray Coskun",
+      "subtitle": "自建家庭媒体栈的原生 iOS 客户端",
+      "localizedDescription": "配合自托管的 Hubblarr 网关使用，在 iPhone 上浏览和管理自己的媒体库，另有可安装的 PWA 版本。需要自备服务器部署网关，普通用户门槛较高。",
+      "iconURL": "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/ios/altstore/icon-512.png",
+      "tintColor": "#6366F1",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.5.3",
+          "date": "2026-12-24T08:31:50Z",
+          "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.5.3/Hubblarr.ipa",
+          "size": 1342300
         }
       ]
     },
@@ -2313,6 +2536,24 @@
       ]
     },
     {
+      "name": "iWish",
+      "bundleIdentifier": "com.decent.iWish",
+      "developerName": "John Buckman",
+      "subtitle": "在 iPhone 上运行 Tcl/Tk 程序的解释器",
+      "localizedDescription": "AndroWish/undroidwish 的 iOS 移植，内置 Tcl/Tk 与 SDL2，可运行完整的 Tk 图形界面程序。因可加载第三方代码无法上架 App Store，只能侧载，适合 Tcl 开发者与极客在移动端跑脚本和 GUI 工具。",
+      "iconURL": "https://raw.githubusercontent.com/johnbuckman/iwish/main/assets/iwish-icon-1024.png",
+      "tintColor": "#2563EB",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "0.2.3",
+          "date": "2026-11-01T09:29:16Z",
+          "downloadURL": "https://github.com/johnbuckman/iwish/releases/download/v0.2.3/iWish.ipa",
+          "size": 27240296
+        }
+      ]
+    },
+    {
       "name": "i短剧",
       "bundleIdentifier": "com.local.STV",
       "developerName": "my-name-is-alan",
@@ -2477,6 +2718,25 @@
           "localizedDescription": "## What's Changed\n\n- feat: Add assistant subtask delegation with concurrent subagents, favorite model selection, follow-ups, and promotion to standalone chats.\n- feat: Add assistant-scoped app control to inspect and update Kelivo settings in chat with approval prompts and undo.\n- feat: Redesign the mobile provider details page.\n- feat: Add an optional two-line layout and scrubbable right-side provider index to the mobile model picker.\n- feat: Support per-request context-length pricing tiers and fixed per-request model pricing.\n- feat: Add options to show cumulative conversation cost in token details and display the message usage footer in English.\n- feat: Support GPT-6.3 Astra audio and hosted video inputs in the OpenAI Responses API.\n- feat: Add Volcengine Doubao Speech 3.0 and 2.0 text-to-speech services.\n- feat: Support Nano Banana 3 image generation options in Creation, including 8K resolution, transparent backgrounds, and output formats.\n- feat: Allow previewing draft reference images in the Creation workbench.\n- feat: Add a setting to choose whether chat titles generate after the first message or the first reply.\n- feat: Add long-press image actions in the Android built-in browser to save, copy, copy image address, or open externally.\n- feat: Allow revisiting the current version's release notes from the About header.\n- feat: Show confirmation feedback after duplicating a conversation and add haptic feedback when copying translations.\n- fix: Honor OpenAI Codex reasoning effort presets and enable Fast mode for GPT-6.3 Astra.\n- fix: Preserve original message timestamps across context compression, edits, and conversation copies, and show the configured model display name in compression settings.\n- fix: Preserve decimal precision for partial cache hit rates so they are not rounded to 0% or 100%.\n- fix: Honor aspect ratios and custom sizes on OpenAI-compatible image endpoints, show friendly model names, and sharpen high-density covers in Creation.\n- fix: Restore chat reading position when returning from Creation and keep the Android navigation bar transparent on the Creation page.\n- fix: Fix desktop input focus after sending, keyboard paging when replies scroll off-screen, and duplicate reasoning titles during rapid slider drags.\n- fix: Keep keyboard-shared stickers in the focused chat composer on Android.\n- fix: Refine mobile chat font size adjustment to 1% steps and fix mobile assistant tab sizing and tool detail header alignment.\n- fix: Isolate orphan session cleanup failures, recover inaccessible orphan directories, and protect active terminal sessions.\n- fix: Skip unreadable entries, sockets, and pipes during recursive workspace grep and glob searches.\n- fix: Recognize additional OpenRouter model families and Dots with updated grouping and icons.\n- fix: Reword the shared skill prompt to avoid triggering HTTP 429 errors on Antigravity.\n\nFull Changelog: https://github.com/Chevey339/kelivo/compare/v1.3.9...v1.3.10",
           "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.10/Kelivo_ios_1.3.10%2B95.ipa",
           "size": 55740946,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Ketch",
+      "bundleIdentifier": "com.linroid.ketch.app",
+      "developerName": "linroid",
+      "subtitle": "多连接并行下载管理器，支持 WebDAV 与种子",
+      "localizedDescription": "把每个下载拆成多条并行连接，支持普通链接、FTP/FTPS、WebDAV（Nextcloud/NAS）、种子和磁力，断点续传；有简体中文，iOS 15+。项目未到 1.0，可能有粗糙之处。",
+      "iconURL": "https://raw.githubusercontent.com/linroid/Ketch/main/app/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#0EA5E9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.10.5",
+          "date": "2026-11-14T00:00:00Z",
+          "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
+          "size": 29921372,
           "minOSVersion": "15.0"
         }
       ]
@@ -2776,6 +3036,25 @@
       ]
     },
     {
+      "name": "lodesong",
+      "bundleIdentifier": "engineer.findmalek.lodesong.ios",
+      "developerName": "FindMalek",
+      "subtitle": "连接自建 Navidrome/Subsonic 音乐库的播放器",
+      "localizedDescription": "原生 SwiftUI 音乐客户端，连接自己的 lodesong/Navidrome/Subsonic 服务器，音乐库存在手机上、支持锁屏播放与歌单下载。需要 iOS 26 以上且自备音乐服务器，体积很小。",
+      "iconURL": "https://raw.githubusercontent.com/FindMalek/lodesong/main/apps/ios/altstore/icon.png",
+      "tintColor": "#EC4899",
+      "category": "music",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-24T04:06:13Z",
+          "downloadURL": "https://github.com/FindMalek/lodesong/releases/download/v2.3.0/lodesong-ios.ipa",
+          "size": 2446402,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "LSX4",
       "bundleIdentifier": "com.llayerlinux.LSX4RuntimeProbe",
       "developerName": "lpfoj",
@@ -2906,6 +3185,24 @@
           "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
           "size": 326348407,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Mattermost",
+      "bundleIdentifier": "com.mattermost.rnbeta",
+      "developerName": "Mattermost",
+      "subtitle": "自建 Mattermost 团队协作服务器的官方客户端",
+      "localizedDescription": "频道、话题、私信、文件分享，连接自己或公司搭建的 Mattermost 服务器。需有服务器才用得上；个人重签后推送通知大概率受限。",
+      "iconURL": "https://raw.githubusercontent.com/mattermost/mattermost-mobile/main/fastlane/metadata/android/en-US/images/icon.png",
+      "tintColor": "#1C58D9",
+      "category": "social",
+      "versions": [
+        {
+          "version": "2.47.1",
+          "date": "2026-12-19T00:00:00Z",
+          "downloadURL": "https://github.com/mattermost/mattermost-mobile/releases/download/v2.47.1/Mattermost-unsigned.ipa",
+          "size": 48856453
         }
       ]
     },
@@ -3409,6 +3706,25 @@
       "category": "utilities"
     },
     {
+      "name": "Onion Browser",
+      "bundleIdentifier": "com.miketigas.OnionBrowser",
+      "developerName": "Mike Tigas",
+      "subtitle": "通过 Tor 网络浏览网页的隐私浏览器",
+      "localizedDescription": "iOS 上历史最久的 Tor 浏览器，流量经 Tor 网络转发、可访问 .onion 站点，带安全等级与脚本控制。速度受 Tor 网络影响，适合注重隐私的浏览场景。iOS 15+。",
+      "iconURL": "https://raw.githubusercontent.com/OnionBrowser/OnionBrowser/3.X/misc/appicon.png",
+      "tintColor": "#7D4698",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.5.0",
+          "date": "2026-12-04T15:23:08Z",
+          "downloadURL": "https://github.com/OnionBrowser/OnionBrowser/releases/download/v3.5.0/OnionBrowser.ipa",
+          "size": 36397930,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Opaline",
       "bundleIdentifier": "com.verback.YTLite",
       "developerName": "verback2308",
@@ -3480,6 +3796,25 @@
       ]
     },
     {
+      "name": "Orbot",
+      "bundleIdentifier": "org.torproject.orbot",
+      "developerName": "Guardian Project",
+      "subtitle": "把整机流量走 Tor 网络的 VPN 工具",
+      "localizedDescription": "Tor 官方生态的 iOS 客户端，以 VPN 模式将其他应用流量经 Tor 转发，支持网桥与雪花（Snowflake）抗审查传输。与 Onion Browser 搭配或单独使用均可。iOS 15+。",
+      "iconURL": "https://raw.githubusercontent.com/guardianproject/orbot-apple/main/Shared/Assets.xcassets/App%20Icons/AppIcon.appiconset/orbot-ios-1024.png",
+      "tintColor": "#7D4698",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.14.3",
+          "date": "2026-12-05T01:33:14Z",
+          "downloadURL": "https://github.com/guardianproject/orbot-apple/releases/download/v1.14.3/Orbot.ipa",
+          "size": 44292715,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Orca",
       "bundleIdentifier": "com.thm.orcaios",
       "developerName": "huami1314",
@@ -3524,6 +3859,24 @@
           "downloadURL": "https://github.com/MakrSas/orchard-ios/releases/download/v0.2/Orchard.ipa",
           "size": 18477287,
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "osu!",
+      "bundleIdentifier": "sh.ppy.osulazer",
+      "developerName": "ppy Pty Ltd",
+      "subtitle": "开源节奏游戏 osu! 的 lazer 客户端",
+      "localizedDescription": "免费节奏游戏，点圈、滑条、转盘玩法，包含 osu!/taiko/catch/mania 四种模式，支持在线谱面库、多人、排行榜，需登录 osu! 账号联网游玩。体积约 257MiB，更新频繁。",
+      "iconURL": "https://raw.githubusercontent.com/ppy/osu/master/osu.iOS/AppIcon76x76@2x~ipad.png",
+      "tintColor": "#ED8EA6",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2026.1223.1",
+          "date": "2026-12-23T00:00:00Z",
+          "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1223.1-lazer/osu.iOS.ipa",
+          "size": 269844589
         }
       ]
     },
@@ -3963,6 +4316,25 @@
       ]
     },
     {
+      "name": "Readahead",
+      "bundleIdentifier": "dev.readahead.app",
+      "developerName": "TimurCravtov",
+      "subtitle": "能打开 EPUB、PDF、MOBI 等多种格式的电子书阅读器",
+      "localizedDescription": "打开 EPUB、PDF、MOBI、AZW3、FB2、CBZ 漫画、TXT、Markdown、Word 等文件，记住阅读位置、高亮与书签，可经 Google Drive/WebDAV/文件夹同步。iOS 16.4+，项目较新。",
+      "iconURL": "https://raw.githubusercontent.com/TimurCravtov/Readahead/main/src-tauri/icons/icon.png",
+      "tintColor": "#0F766E",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.17.0",
+          "date": "2026-12-24T00:00:00Z",
+          "downloadURL": "https://github.com/TimurCravtov/Readahead/releases/download/v0.17.0/Readahead-v0.17.0-ios-unsigned.ipa",
+          "size": 7949246,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Ready",
       "bundleIdentifier": "at.spiderlab.c64",
       "developerName": "T-Pau",
@@ -4014,6 +4386,25 @@
           "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.7/Recon_Bolt-v2.7-Widgets.ipa",
           "size": 25302477,
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "RemoteFiles",
+      "bundleIdentifier": "com.oexi.RemoteFiles",
+      "developerName": "oexi",
+      "subtitle": "多协议远程文件管理器，中文界面",
+      "localizedDescription": "一个 App 管 FTP/FTPS、SFTP、SMB、WebDAV、NFS，接入系统「文件」App，跨服务器复制、后台断点续传、音视频边下边播、代码编辑器、压缩包解压、离线文件、面容 ID 锁。iOS 17+，项目较新。",
+      "iconURL": "https://raw.githubusercontent.com/oexi/RemoteFiles/main/RemoteFiles/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#0284C7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.7.4",
+          "date": "2026-09-29T00:00:00Z",
+          "downloadURL": "https://github.com/oexi/RemoteFiles/releases/download/v0.7.4/RemoteFiles-0.7.4-build35-unsigned.ipa",
+          "size": 44587370,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -4302,6 +4693,24 @@
       ]
     },
     {
+      "name": "SameBoy",
+      "bundleIdentifier": "com.github.liji32.sameboy.ios",
+      "developerName": "Lior Halphon",
+      "subtitle": "高精度 Game Boy / Game Boy Color 模拟器，体积只有 3MB",
+      "localizedDescription": "以准确度著称的 GB/GBC 模拟器，自带开源开机 ROM、即时存档、电池存档、实时时钟、多种缩放算法和调色板，iOS 版支持触屏回溯/快进和手柄。游戏需自备。",
+      "iconURL": "https://raw.githubusercontent.com/LIJI32/SameBoy/master/iOS/AppIcon76x76@2x.png",
+      "tintColor": "#8BAC0F",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-11-02T00:00:00Z",
+          "downloadURL": "https://github.com/LIJI32/SameBoy/releases/download/v1.0.5/sameboy_ios_v1.0.5.ipa",
+          "size": 3179164
+        }
+      ]
+    },
+    {
       "name": "SceneBox",
       "bundleIdentifier": "app.scenebox.SceneBox",
       "developerName": "donbytyqi",
@@ -4509,6 +4918,43 @@
       ]
     },
     {
+      "name": "SkyEmu",
+      "bundleIdentifier": "SkyEmu",
+      "developerName": "Skyler Saleh",
+      "subtitle": "GB / GBC / GBA / DS 四合一高精度模拟器",
+      "localizedDescription": "主打 GBA 高精度模拟，带高质量放大着色器、色彩校正、残影模拟、4 槽即时存档、长时间回溯/快进、金手指、手柄与震动支持、中文界面；自带开源 BIOS 替代，不强制要官方 BIOS。游戏需自备。",
+      "iconURL": "https://raw.githubusercontent.com/skylersaleh/SkyEmu/dev/src/resources/icons/icon.png",
+      "tintColor": "#4FC3F7",
+      "category": "games",
+      "versions": [
+        {
+          "version": "5",
+          "date": "2026-02-12T00:00:00Z",
+          "downloadURL": "https://github.com/skylersaleh/SkyEmu/releases/download/v5/SkyEmu-v5-iOS.ipa",
+          "size": 17545453
+        }
+      ]
+    },
+    {
+      "name": "SoundOne",
+      "bundleIdentifier": "dev.daming.MusicStudio",
+      "developerName": "DaMingD",
+      "subtitle": "网易云音乐与 QQ 音乐双平台原生播放器（仅 iOS 26+）",
+      "localizedDescription": "SwiftUI 原生界面，分别登录自己的网易云/QQ 音乐账号，双平台综合搜索、音源选择、逐字歌词、AutoMix 智能衔接、缓存与离线下载管理。不含破解/会员绕过，会员权益以所选账号为准。仅 iOS 26+。",
+      "iconURL": "https://raw.githubusercontent.com/DaMingD/SoundOne/main/Music/Assets.xcassets/AppIcon.appiconset/SoundOne.png",
+      "tintColor": "#E60026",
+      "category": "music",
+      "versions": [
+        {
+          "version": "0.2.3",
+          "date": "2026-12-24T00:00:00Z",
+          "downloadURL": "https://github.com/DaMingD/SoundOne/releases/download/v0.2.3/SoundOne-0.2.3-unsigned.ipa",
+          "size": 6008791,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Spotube",
       "bundleIdentifier": "org.spotube.spotube.Spotube",
       "developerName": "team-spotube",
@@ -4650,6 +5096,25 @@
       "category": "utilities"
     },
     {
+      "name": "Streamyfin",
+      "bundleIdentifier": "com.fredrikburmester.streamyfin",
+      "developerName": "streamyfin",
+      "subtitle": "Jellyfin 媒体库的现代 iOS 客户端",
+      "localizedDescription": "连接自己搭建的 Jellyfin 服务器看电影、剧集，手机上还能听音乐和有声书；用 mpv 播放、减少服务器转码，支持下载离线看、跳过片头片尾。前提是有自己的 Jellyfin 服务器，不自带片源。需 iOS 16.4+。",
+      "iconURL": "https://raw.githubusercontent.com/streamyfin/streamyfin/develop/assets/images/icon.png",
+      "tintColor": "#7C3AED",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.55.2",
+          "date": "2026-10-16T00:00:00Z",
+          "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.2/streamyfin-ios.ipa",
+          "size": 73761532,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "SUMEE! Lite",
       "bundleIdentifier": "GetzemaniCruz.sumee.lite",
       "developerName": "getzemani63",
@@ -4770,6 +5235,43 @@
       "category": "utilities"
     },
     {
+      "name": "ThoughtEcho",
+      "bundleIdentifier": "com.shangjin.thoughtecho",
+      "developerName": "Shangjin-Xiao",
+      "subtitle": "本地优先的灵感摘录与 AI 笔记本（心迹）",
+      "localizedDescription": "随手记灵感、摘录文章，富文本加图片/音频/视频附件，数据存本地、敏感笔记可生物识别隐藏，支持局域网/WebDAV 同步与 ZIP 备份；AI 问答/整理需自备 API Key（DeepSeek、OpenAI、Ollama 等）。",
+      "iconURL": "https://raw.githubusercontent.com/Shangjin-Xiao/ThoughtEcho/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#8B5CF6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.1.5",
+          "date": "2026-11-15T00:00:00Z",
+          "downloadURL": "https://github.com/Shangjin-Xiao/ThoughtEcho/releases/download/4.1.5/ThoughtEcho-unsigned.ipa",
+          "size": 24503611
+        }
+      ]
+    },
+    {
+      "name": "Thunder",
+      "bundleIdentifier": "com.hjiangsu.thunder",
+      "developerName": "hjiangsu",
+      "subtitle": "跨平台开源 Lemmy 客户端",
+      "localizedDescription": "Flutter 开发的 Lemmy/PieFed 客户端，功能全面、更新活跃，支持多账号、社区订阅与丰富的显示设置。需要 Lemmy 实例账号。iOS 15+。",
+      "iconURL": "https://raw.githubusercontent.com/thunder-app/thunder/develop/fastlane/metadata/android/en-US/images/icon.png",
+      "tintColor": "#F59E0B",
+      "category": "social",
+      "versions": [
+        {
+          "version": "0.9.0",
+          "date": "2026-12-22T17:45:39Z",
+          "downloadURL": "https://github.com/thunder-app/thunder/releases/download/0.9.0/thunder-v0.9.0.ipa",
+          "size": 36424620,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "TiebaPure",
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "developerName": "infinityf4p",
@@ -4863,6 +5365,24 @@
           "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.2_980.ipa",
           "size": 590536949,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Unbill",
+      "bundleIdentifier": "computer.unbill.apple",
+      "developerName": "Unbill contributors",
+      "subtitle": "离线优先的小团体分账工具",
+      "localizedDescription": "面向朋友间小额分摊的记账应用，离线可用、不依赖中心服务器，适合聚餐、合租等场景记录谁付了多少、谁欠谁。版本尚早，功能仍在快速迭代。",
+      "iconURL": "https://raw.githubusercontent.com/unbill-project/unbill/main/crates/unbill-tauri/icons/icon.png",
+      "tintColor": "#10B981",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "0.0.10",
+          "date": "2026-11-06T05:05:59Z",
+          "downloadURL": "https://github.com/unbill-project/unbill/releases/download/v0.0.10/unbill-apple-ios.ipa",
+          "size": 10531610
         }
       ]
     },
@@ -4983,6 +5503,25 @@
       ]
     },
     {
+      "name": "Voyager",
+      "bundleIdentifier": "app.vger.voyager",
+      "developerName": "aeharding",
+      "subtitle": "Lemmy 联邦社区的 Apollo 风格客户端",
+      "localizedDescription": "刷 Lemmy/PieFed 社区帖子、评论、投票、私信，多账号、手势操作、深浅色模式。需要 Lemmy 实例账号。",
+      "iconURL": "https://raw.githubusercontent.com/aeharding/voyager/main/public/logo-1024.png",
+      "tintColor": "#5B8DEF",
+      "category": "social",
+      "versions": [
+        {
+          "version": "2.49.1",
+          "date": "2026-09-13T00:00:00Z",
+          "downloadURL": "https://github.com/aeharding/voyager/releases/download/2.49.1/Voyager-iOS-2.49.1.ipa",
+          "size": 8232319,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "VRCM",
       "bundleIdentifier": "io.github.vrcmteam.vrcm",
       "developerName": "vrcm-team",
@@ -5028,6 +5567,24 @@
           "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
           "size": 1152643,
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Winston for Reddit",
+      "bundleIdentifier": "lo.cafe.winston",
+      "developerName": "Kinark",
+      "subtitle": "原生 SwiftUI 的 Reddit 第三方客户端",
+      "localizedDescription": "为 iOS 设计的 Reddit 客户端，界面流畅原生，支持浏览帖子、评论与社区。Reddit 官方 API 政策变化可能影响第三方客户端可用性，登录与发帖功能以实际账号权限为准。",
+      "iconURL": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/images/0.png",
+      "tintColor": "#FF4500",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.1.5",
+          "date": "2024-06-24T08:53:08Z",
+          "downloadURL": "https://github.com/lo-cafe/winston/releases/download/v1.1.5/winston.ipa",
+          "size": 50003343
         }
       ]
     },
@@ -5323,7 +5880,7 @@
       "date": "2026-12-25T10:00:00Z",
       "tintColor": "#3B82F6",
       "notify": true,
-      "url": "https://github.com/Aix00026/aix-source"
+      "url": "https://github.com/Aix00026/Aix"
     }
   ]
 }

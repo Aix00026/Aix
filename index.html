@@ -1036,9 +1036,21 @@
       delete btn.dataset.busy;
     }, 4000);
   });
+  var PINYIN_BOUNDS = [["A","阿"],["B","芭"],["C","擦"],["D","搭"],["E","蛾"],["F","发"],["G","噶"],["H","哈"],["J","击"],["K","喀"],["L","垃"],["M","妈"],["N","拿"],["O","哦"],["P","啪"],["Q","期"],["R","然"],["S","撒"],["T","塌"],["W","挖"],["X","昔"],["Y","压"],["Z","匝"]];
+  var pinyinCollator = null;
+  try { pinyinCollator = new Intl.Collator("zh-u-co-pinyin"); } catch(e) {}
   function letterOf(app){
     var c = (app.name || "").trim().charAt(0).toUpperCase();
-    return (c >= "A" && c <= "Z") ? c : "#";
+    if (c >= "A" && c <= "Z") return c;
+    if (pinyinCollator && c >= "\u4e00" && c <= "\u9fff") {
+      var result = "#";
+      for (var i = 0; i < PINYIN_BOUNDS.length; i++) {
+        if (pinyinCollator.compare(c, PINYIN_BOUNDS[i][1]) >= 0) result = PINYIN_BOUNDS[i][0];
+        else break;
+      }
+      return result;
+    }
+    return "#";
   }
   function latest(app){
     return (app.versions && app.versions[0]) || {};

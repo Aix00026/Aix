@@ -794,9 +794,6 @@
         <input class="key-input" id="device-id-input" type="text" placeholder="获取后自动填入，也可以手动粘贴"
                autocomplete="off" autocapitalize="characters" spellcheck="false">
         <textarea class="device-id" id="device-id" rows="2" readonly hidden></textarea>
-        <p class="device-meta" id="device-meta"></p>
-        <button class="gate-btn" id="copy-device" type="button">复制设备ID</button>
-        <p style="margin-top:10px">买卡把ID发卖家；有卡直接下面验证。</p>
       </div>
       <a class="gate-btn" id="get-device" href="https://rbenfaykuxukjcojbves.supabase.co/functions/v1/aix-bind?action=show-profile">下载描述文件获取设备ID</a>
     </div>
@@ -1462,7 +1459,6 @@
     if (id) input.value = id;
     else if (!input.value) input.value = read("aix-device-id");
     var meta = [product, version ? ("iOS " + version) : ""].filter(Boolean).join(" · ");
-    document.getElementById("device-meta").textContent = meta;
     document.getElementById("get-device").textContent = "重新获取设备ID";
   }
 
@@ -1587,9 +1583,6 @@
   });
   document.getElementById("copy-source").addEventListener("click", function(){
     copyText(sourceUrl(), this);
-  });
-  document.getElementById("copy-device").addEventListener("click", function(){
-    copyText((document.getElementById("device-id-input").value || document.getElementById("device-id").value).trim().toUpperCase(), this);
   });
 
   function loadList(){

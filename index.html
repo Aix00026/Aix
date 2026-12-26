@@ -446,6 +446,7 @@
     </div>
     <button class="tutorial-btn" id="buy-get-device" type="button">先获取设备ID去购买</button>
     <button class="tutorial-btn qq-join" type="button" style="margin-top:10px">加入QQ群 1046179553</button>
+    <p id="ref-owner" style="text-align:center;color:var(--muted);font-size:12px;margin:12px 0 0"></p>
   </div>
  </div>
 </main>
@@ -871,6 +872,29 @@
     if (!sortMenu.hidden && !sortMenu.contains(e.target) && e.target !== sortBtn) closeSortMenu();
   });
   setSortMode("alpha", false);
+
+  // ---------- 三人专属链接 ?ref=Aix / Bix / Cix（共用同一页面同一数据） ----------
+  var sellerRef = "Aix";
+  (function initRef(){
+    var raw = "";
+    try { raw = new URLSearchParams(location.search).get("ref") || ""; } catch(e){}
+    var norm = {"aix":"Aix","bix":"Bix","cix":"Cix"}[String(raw).trim().toLowerCase()];
+    if (norm) store("aix-ref", norm);
+    sellerRef = norm || read("aix-ref") || "Aix";
+    if (["Aix","Bix","Cix"].indexOf(sellerRef) === -1) sellerRef = "Aix";
+    var el = document.getElementById("ref-owner");
+    if (el) el.textContent = "专属链接：" + sellerRef;
+    // 购买页跳转发卡站（data-buy-url 或 .buy-link）时带上 ref 参数
+    document.querySelectorAll("[data-buy-url], a.buy-link").forEach(function(a){
+      var base = a.getAttribute("data-buy-url") || a.getAttribute("href") || "";
+      if (!base) return;
+      try {
+        var u = new URL(base, location.href);
+        u.searchParams.set("ref", sellerRef);
+        a.setAttribute("href", u.toString());
+      } catch(e){}
+    });
+  })();
 
 
   // ---------- 免费签名清单（signers.json 动态加载，每日更新防掉签） ----------

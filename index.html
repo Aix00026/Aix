@@ -554,7 +554,7 @@
     <div class="intro-eyebrow">Open Source · iOS</div>
     <h1 class="intro-title">Aix</h1>
     <p class="intro-slogan">把整个开源世界，装进口袋。</p>
-    <p class="intro-sub">535+ 开源 iOS 应用，一处收齐。全中文简介看得懂，每日自动更新跟得上，绑好设备，点一下就签名安装。</p>
+    <p class="intro-sub"><span class="app-count-num">635</span>+ 开源 iOS 应用，一处收齐。全中文简介看得懂，每日自动更新跟得上，绑好设备，点一下就签名安装。</p>
     <div class="intro-stats">
       <div class="intro-stat"><b><span id="intro-count">0</span>+</b><span>开源应用</span></div>
       <div class="intro-stat"><b>每日</b><span>自动更新</span></div>
@@ -574,7 +574,7 @@
      <p class="intro-reveal" style="--d:.12s">开源 iOS 应用散落各处，英文说明、版本过期、下载入口难找。Aix 把它们逐个核实、整理、翻译好，汇成一个源——你只管挑，剩下的交给我们。</p>
      <div class="intro-features">
        <div class="intro-card wide intro-reveal">
-         <div class="big">535+</div>
+         <div class="big"><span class="app-count-num">635</span>+</div>
          <h3>开源应用库</h3>
          <p>只收核实过许可证的开源免费应用，正式版 IPA，按 A–Z 与最近更新双排序，搜名字或用途都能找到。预览完全免费，点下载或添加源时才需要激活。</p>
        </div>
@@ -607,7 +607,7 @@
      <div class="intro-steps">
        <div class="intro-step intro-reveal"><span class="num">1</span><div>
          <h3>免费浏览，先挑喜欢的</h3>
-         <p>535+ 应用免费看、免费搜，中文简介帮你判断值不值得装，不花一分钱先逛个够。</p></div></div>
+         <p><span class="app-count-num">635</span>+ 应用免费看、免费搜，中文简介帮你判断值不值得装，不花一分钱先逛个够。</p></div></div>
        <div class="intro-step intro-reveal" style="--d:.07s"><span class="num">2</span><div>
          <h3>买卡绑定你的设备</h3>
          <p>描述文件只装一次拿到设备 ID，填卡密验证即绑定。网页卡管下载，源卡管源地址，双卡一次到位。</p></div></div>
@@ -648,7 +648,7 @@
    <section class="intro-final">
      <div class="halo"></div>
      <h2 class="intro-reveal">你的下一款<br>好应用，正在等你。</h2>
-     <p class="intro-reveal" style="--d:.08s">先免费逛逛 535+ 开源应用，看中了再激活也不迟。</p>
+     <p class="intro-reveal" style="--d:.08s">先免费逛逛 <span class="app-count-num">635</span>+ 开源应用，看中了再激活也不迟。</p>
    </section>
   </div>
  </div>
@@ -677,22 +677,25 @@
   var scroller = document.getElementById("intro-scroll");
   var reduce = false;
   try { reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch(e){}
-  // 数字滚动 0 → 535
+  // 应用数量以 preview.json 实际条数为准，扩到 1000 后自动跟上，不再写死
   var countEl = document.getElementById("intro-count");
-  if (countEl) {
-    if (reduce) { countEl.textContent = "535"; }
-    else {
-      var t0 = null;
-      var tick = function(ts){
-        if (!t0) t0 = ts;
-        var p = Math.min(1, (ts - t0) / 1300);
-        var eased = 1 - Math.pow(1 - p, 3);
-        countEl.textContent = String(Math.round(535 * eased));
-        if (p < 1 && document.body.contains(intro)) requestAnimationFrame(tick);
-      };
-      requestAnimationFrame(tick);
-    }
-  }
+  var animateCount = function(total){
+    document.querySelectorAll(".app-count-num").forEach(function(el){ el.textContent = String(total); });
+    if (!countEl) return;
+    if (reduce) { countEl.textContent = String(total); return; }
+    var t0 = null;
+    var tick = function(ts){
+      if (!t0) t0 = ts;
+      var p = Math.min(1, (ts - t0) / 1300);
+      var eased = 1 - Math.pow(1 - p, 3);
+      countEl.textContent = String(Math.round(total * eased));
+      if (p < 1 && document.body.contains(intro)) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+  fetch("preview.json", {cache:"no-store"}).then(function(r){ return r.json(); })
+    .then(function(d){ animateCount((d.apps||[]).length || 635); })
+    .catch(function(){ animateCount(635); });
   // 滚动浮现
   var reveals = intro.querySelectorAll(".intro-reveal");
   if ("IntersectionObserver" in window && !reduce) {

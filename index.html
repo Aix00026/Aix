@@ -324,9 +324,426 @@
     body{padding-right:0}
     nav.index{right:max(8px, calc(50% - 420px))}
   }
+  /* ===== Aix 产品介绍页（打开先看，上滑浏览 / 点按钮进入软件库） ===== */
+  #intro{position:fixed;inset:0;z-index:200;background:#05060a;color:#f5f7ff;
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;
+    transition:opacity .55s ease,transform .55s cubic-bezier(.32,.72,.24,1),filter .55s ease}
+  #intro.leaving{opacity:0;transform:translateY(-4%) scale(1.04);filter:blur(6px);pointer-events:none}
+  #intro-scroll{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;
+    overscroll-behavior:contain;scrollbar-width:none}
+  #intro-scroll::-webkit-scrollbar{display:none}
+  .intro-inner{max-width:680px;margin:0 auto;padding:0 22px calc(env(safe-area-inset-bottom) + 132px)}
+  /* 首屏 */
+  .intro-hero{position:relative;min-height:100dvh;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;text-align:center;
+    padding:calc(env(safe-area-inset-top) + 36px) 0 96px;overflow:hidden}
+  .intro-aurora{position:absolute;inset:-20% -30%;pointer-events:none;
+    background:
+      radial-gradient(42% 34% at 22% 18%,rgba(10,132,255,.50),transparent 70%),
+      radial-gradient(38% 32% at 82% 12%,rgba(150,80,255,.45),transparent 70%),
+      radial-gradient(46% 38% at 50% 88%,rgba(0,210,255,.30),transparent 72%),
+      radial-gradient(30% 26% at 88% 72%,rgba(255,90,170,.22),transparent 70%);
+    animation:introAurora 9s ease-in-out infinite alternate;will-change:transform,opacity}
+  @keyframes introAurora{from{transform:translate3d(-2%,-1%,0) scale(1);opacity:.85}
+    to{transform:translate3d(2%,2%,0) scale(1.08);opacity:1}}
+  .intro-grid{position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+               linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+    background-size:44px 44px;
+    -webkit-mask-image:radial-gradient(70% 60% at 50% 42%,#000 30%,transparent 78%);
+            mask-image:radial-gradient(70% 60% at 50% 42%,#000 30%,transparent 78%)}
+  .intro-stars{position:absolute;inset:0;pointer-events:none;
+    background-image:radial-gradient(1.5px 1.5px at 12% 22%,rgba(255,255,255,.9),transparent 60%),
+      radial-gradient(1px 1px at 28% 64%,rgba(255,255,255,.7),transparent 60%),
+      radial-gradient(1.5px 1.5px at 74% 30%,rgba(255,255,255,.85),transparent 60%),
+      radial-gradient(1px 1px at 88% 58%,rgba(255,255,255,.65),transparent 60%),
+      radial-gradient(1px 1px at 58% 14%,rgba(255,255,255,.75),transparent 60%),
+      radial-gradient(1.5px 1.5px at 40% 84%,rgba(255,255,255,.6),transparent 60%),
+      radial-gradient(1px 1px at 6% 78%,rgba(255,255,255,.7),transparent 60%),
+      radial-gradient(1px 1px at 94% 86%,rgba(255,255,255,.6),transparent 60%);
+    animation:introTwinkle 3.6s ease-in-out infinite alternate}
+  @keyframes introTwinkle{from{opacity:.45}to{opacity:1}}
+  .intro-orb-wrap{position:relative;width:148px;height:148px;margin-bottom:30px;
+    animation:introRise .9s cubic-bezier(.22,1,.36,1) both}
+  .intro-ring{position:absolute;inset:-14px;border-radius:50%;pointer-events:none;
+    background:conic-gradient(from 0deg,transparent 0 62%,rgba(0,210,255,.95) 78%,rgba(170,110,255,.95) 90%,transparent 100%);
+    -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1px));
+            mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1px));
+    animation:introSpin 5.5s linear infinite;will-change:transform}
+  .intro-ring.r2{inset:-30px;opacity:.45;animation-duration:11s;animation-direction:reverse;
+    background:conic-gradient(from 180deg,transparent 0 70%,rgba(255,255,255,.8) 86%,transparent 100%)}
+  @keyframes introSpin{to{transform:rotate(360deg)}}
+  .intro-orb{position:absolute;inset:0;border-radius:38px;overflow:hidden;
+    background:linear-gradient(150deg,rgba(255,255,255,.20),rgba(255,255,255,.04) 45%,rgba(10,132,255,.18));
+    border:1px solid rgba(255,255,255,.35);
+    box-shadow:0 30px 70px rgba(10,110,255,.45),0 8px 24px rgba(0,0,0,.5),
+      inset 0 1.5px 0 rgba(255,255,255,.65),inset 0 -18px 34px rgba(10,90,255,.25);
+    display:flex;align-items:center;justify-content:center}
+  .intro-orb::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.45) 48%,transparent 62%);
+    transform:translateX(-130%);animation:introShine 3.2s ease-in-out 1s infinite;will-change:transform}
+  @keyframes introShine{0%,55%{transform:translateX(-130%)}85%,100%{transform:translateX(130%)}}
+  .intro-a{font-size:88px;font-weight:800;line-height:1;letter-spacing:-4px;
+    background:linear-gradient(160deg,#ffffff 15%,#9fd8ff 48%,#7a5cff 82%,#ff7ac0);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 6px 22px rgba(80,160,255,.55))}
+  .intro-tile{position:absolute;width:40px;height:40px;border-radius:12px;z-index:2;
+    display:flex;align-items:center;justify-content:center;
+    font-size:13px;font-weight:700;color:#eaf4ff;
+    background:linear-gradient(150deg,rgba(255,255,255,.22),rgba(255,255,255,.05));
+    border:1px solid rgba(255,255,255,.32);
+    box-shadow:0 12px 28px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.55);
+    animation:introFloat 4.6s ease-in-out infinite;will-change:transform}
+  .intro-tile.t1{left:-58px;top:6px;animation-delay:.1s}
+  .intro-tile.t2{right:-60px;top:22px;animation-delay:.7s;font-size:11px}
+  .intro-tile.t3{left:-48px;bottom:2px;animation-delay:1.2s}
+  .intro-tile.t4{right:-50px;bottom:14px;animation-delay:1.7s}
+  @keyframes introFloat{0%,100%{transform:translateY(0) rotate(-3deg)}
+    50%{transform:translateY(-11px) rotate(3deg)}}
+  @keyframes introRise{from{opacity:0;transform:translateY(34px) scale(.92)}
+    to{opacity:1;transform:none}}
+  .intro-eyebrow{position:relative;font-size:12px;font-weight:700;letter-spacing:.42em;
+    text-indent:.42em;color:#8fd2ff;text-transform:uppercase;
+    animation:introRise .9s .12s cubic-bezier(.22,1,.36,1) both}
+  .intro-title{position:relative;margin:10px 0 0;font-size:clamp(72px,21vw,118px);
+    font-weight:800;line-height:1;letter-spacing:-3px;
+    background:linear-gradient(165deg,#fff 25%,#bfe3ff 52%,#8f7bff 80%,#ff8ac6);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    animation:introRise .9s .22s cubic-bezier(.22,1,.36,1) both}
+  .intro-slogan{position:relative;margin:16px 0 0;font-size:clamp(21px,6vw,28px);
+    font-weight:700;letter-spacing:.04em;
+    animation:introRise .9s .34s cubic-bezier(.22,1,.36,1) both}
+  .intro-sub{position:relative;margin:12px auto 0;max-width:430px;color:rgba(226,235,255,.72);
+    font-size:15px;line-height:1.75;
+    animation:introRise .9s .46s cubic-bezier(.22,1,.36,1) both}
+  .intro-stats{position:relative;display:flex;gap:10px;margin-top:30px;width:100%;max-width:460px;
+    animation:introRise .9s .58s cubic-bezier(.22,1,.36,1) both}
+  .intro-stat{flex:1;padding:14px 6px 12px;border-radius:18px;
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+  .intro-stat b{display:block;font-size:23px;font-weight:800;letter-spacing:-.5px;
+    background:linear-gradient(160deg,#fff,#9fd8ff);-webkit-background-clip:text;
+    background-clip:text;color:transparent}
+  .intro-stat span{display:block;margin-top:3px;font-size:12px;color:rgba(226,235,255,.62)}
+  .intro-scroll-hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 104px);
+    display:flex;flex-direction:column;align-items:center;gap:2px;
+    color:rgba(226,235,255,.55);font-size:12px;letter-spacing:.3em;text-indent:.3em;
+    animation:introHint 2.2s ease-in-out infinite;pointer-events:none}
+  .intro-scroll-hint svg{width:18px;height:18px}
+  @keyframes introHint{0%,100%{transform:translateY(0);opacity:.55}
+    50%{transform:translateY(7px);opacity:1}}
+  /* 跑马灯 */
+  .intro-marquee{overflow:hidden;margin:6px -22px 0;padding:13px 0;
+    border-top:1px solid rgba(255,255,255,.09);border-bottom:1px solid rgba(255,255,255,.09);
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
+            mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+  .intro-marquee-track{display:flex;width:max-content;gap:0;white-space:nowrap;
+    font-size:13px;font-weight:700;letter-spacing:.34em;color:rgba(200,222,255,.55);
+    animation:introMarquee 26s linear infinite;will-change:transform}
+  @keyframes introMarquee{to{transform:translateX(-50%)}}
+  /* 区块 */
+  .intro-sec{padding:64px 0 4px}
+  .intro-sec-eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.4em;color:#8fd2ff;
+    text-transform:uppercase}
+  .intro-sec h2{margin:12px 0 0;font-size:clamp(30px,8.4vw,42px);font-weight:800;
+    line-height:1.22;letter-spacing:-.5px}
+  .intro-sec h2 .grad{background:linear-gradient(160deg,#9fd8ff,#8f7bff 60%,#ff8ac6);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .intro-sec>p{margin:14px 0 0;color:rgba(226,235,255,.68);font-size:15px;line-height:1.8}
+  .intro-reveal{opacity:0;transform:translateY(30px);
+    transition:opacity .8s ease var(--d,0s),transform .8s cubic-bezier(.22,1,.36,1) var(--d,0s)}
+  .intro-reveal.in{opacity:1;transform:none}
+  .intro-features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+  .intro-card{padding:20px 17px;border-radius:22px;
+    background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));
+    border:1px solid rgba(255,255,255,.12);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 18px 40px rgba(0,0,0,.35)}
+  .intro-card.wide{grid-column:1/-1}
+  .intro-card .ic{width:42px;height:42px;border-radius:13px;display:flex;
+    align-items:center;justify-content:center;color:#cfeaff;
+    background:linear-gradient(150deg,rgba(10,132,255,.55),rgba(140,90,255,.45));
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 10px 22px rgba(40,110,255,.35)}
+  .intro-card .ic svg{width:22px;height:22px}
+  .intro-card h3{margin:14px 0 0;font-size:17px;font-weight:700}
+  .intro-card p{margin:7px 0 0;color:rgba(226,235,255,.64);font-size:13.5px;line-height:1.7}
+  .intro-card .big{font-size:34px;font-weight:800;letter-spacing:-1px;line-height:1.1;
+    background:linear-gradient(160deg,#fff,#9fd8ff 55%,#8f7bff);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  /* 步骤 */
+  .intro-steps{margin-top:30px;display:flex;flex-direction:column;gap:0}
+  .intro-step{display:flex;gap:16px;position:relative;padding-bottom:30px}
+  .intro-step:last-child{padding-bottom:2px}
+  .intro-step::before{content:"";position:absolute;left:20px;top:48px;bottom:2px;width:1px;
+    background:linear-gradient(180deg,rgba(143,210,255,.55),rgba(143,210,255,.05))}
+  .intro-step:last-child::before{display:none}
+  .intro-step .num{flex:none;width:41px;height:41px;border-radius:50%;z-index:1;
+    display:flex;align-items:center;justify-content:center;
+    font-size:16px;font-weight:800;color:#06121f;
+    background:linear-gradient(150deg,#bfe9ff,#5db4ff);
+    box-shadow:0 10px 24px rgba(50,150,255,.45),inset 0 1px 0 rgba(255,255,255,.8)}
+  .intro-step h3{margin:8px 0 0;font-size:17px}
+  .intro-step p{margin:6px 0 0;color:rgba(226,235,255,.64);font-size:14px;line-height:1.75}
+  /* 价格 */
+  .intro-prices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+  .intro-price{position:relative;text-align:left;cursor:pointer;font:inherit;color:#f5f7ff;
+    padding:19px 17px 17px;border-radius:22px;
+    background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));
+    border:1px solid rgba(255,255,255,.12);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 18px 40px rgba(0,0,0,.35);
+    transition:transform .2s ease,border-color .2s ease}
+  .intro-price:active{transform:scale(.97)}
+  .intro-price.hot{border-color:rgba(120,200,255,.65);
+    background:linear-gradient(160deg,rgba(10,132,255,.30),rgba(140,90,255,.18))}
+  .intro-price .tag{position:absolute;top:14px;right:14px;padding:3px 9px;border-radius:999px;
+    font-size:11px;font-weight:800;color:#06121f;
+    background:linear-gradient(150deg,#bfe9ff,#5db4ff)}
+  .intro-price .pn{font-size:16px;font-weight:700}
+  .intro-price .pd{margin-top:5px;font-size:12.5px;line-height:1.6;color:rgba(226,235,255,.60);
+    min-height:40px}
+  .intro-price .pv{margin-top:8px;font-size:29px;font-weight:800;letter-spacing:-.5px}
+  .intro-price .pv small{font-size:14px;font-weight:700;color:rgba(226,235,255,.6)}
+  .intro-note{margin-top:18px;padding:15px 17px;border-radius:18px;font-size:13px;
+    line-height:1.8;color:rgba(226,235,255,.66);
+    background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10)}
+  .intro-note b{color:#eaf4ff}
+  .intro-final{text-align:center;padding:76px 0 26px;position:relative}
+  .intro-final .halo{position:absolute;left:50%;top:8px;width:340px;height:340px;
+    transform:translateX(-50%);border-radius:50%;pointer-events:none;
+    background:radial-gradient(circle,rgba(30,140,255,.34),transparent 68%)}
+  .intro-final h2{position:relative;margin:0;font-size:clamp(32px,9vw,46px);font-weight:800;
+    line-height:1.25;letter-spacing:-.5px}
+  .intro-final p{position:relative;margin:14px auto 0;max-width:400px;
+    color:rgba(226,235,255,.68);font-size:15px;line-height:1.8}
+  /* 底部常驻进入栏 */
+  #intro-bar{position:absolute;left:0;right:0;bottom:0;z-index:5;
+    padding:14px max(18px,calc((100% - 680px)/2)) calc(env(safe-area-inset-bottom) + 14px);
+    background:linear-gradient(180deg,rgba(5,6,10,0),rgba(5,6,10,.82) 38%,rgba(5,6,10,.94));
+    display:flex;gap:10px}
+  #intro-enter{flex:1;border:0;cursor:pointer;font:inherit;
+    padding:16px 18px;border-radius:999px;font-size:16.5px;font-weight:800;color:#06121f;
+    background:linear-gradient(150deg,#d6f2ff,#5db4ff 55%,#8f7bff);
+    box-shadow:0 16px 38px rgba(50,150,255,.5),inset 0 1.5px 0 rgba(255,255,255,.85);
+    transition:transform .18s ease}
+  #intro-enter:active{transform:scale(.97)}
+  #intro-pricing-btn{flex:none;border:1px solid rgba(255,255,255,.28);cursor:pointer;font:inherit;
+    padding:16px 18px;border-radius:999px;font-size:15px;font-weight:700;color:#eaf4ff;
+    background:rgba(255,255,255,.08);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    transition:transform .18s ease}
+  #intro-pricing-btn:active{transform:scale(.97)}
+  @media (prefers-reduced-motion:reduce){
+    .intro-aurora,.intro-stars,.intro-ring,.intro-tile,.intro-orb::after,
+    .intro-scroll-hint,.intro-marquee-track{animation:none !important}
+    .intro-reveal{opacity:1;transform:none;transition:none}
+    #intro{transition:opacity .2s ease}
+  }
 </style>
 </head>
 <body>
+<div id="intro" role="dialog" aria-label="Aix 产品介绍">
+ <div id="intro-scroll">
+  <div class="intro-inner">
+   <section class="intro-hero">
+    <div class="intro-aurora"></div><div class="intro-grid"></div><div class="intro-stars"></div>
+    <div class="intro-orb-wrap" aria-hidden="true">
+      <span class="intro-ring"></span><span class="intro-ring r2"></span>
+      <span class="intro-tile t1">&lt;/&gt;</span><span class="intro-tile t2">IPA</span>
+      <span class="intro-tile t3">中</span><span class="intro-tile t4">↻</span>
+      <div class="intro-orb"><span class="intro-a">A</span></div>
+    </div>
+    <div class="intro-eyebrow">Open Source · iOS</div>
+    <h1 class="intro-title">Aix</h1>
+    <p class="intro-slogan">把整个开源世界，装进口袋。</p>
+    <p class="intro-sub">535+ 开源 iOS 应用，一处收齐。全中文简介看得懂，每日自动更新跟得上，绑好设备，点一下就签名安装。</p>
+    <div class="intro-stats">
+      <div class="intro-stat"><b><span id="intro-count">0</span>+</b><span>开源应用</span></div>
+      <div class="intro-stat"><b>每日</b><span>自动更新</span></div>
+      <div class="intro-stat"><b>中文</b><span>全量简介</span></div>
+    </div>
+    <div class="intro-scroll-hint">上滑了解<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></div>
+   </section>
+
+   <div class="intro-marquee" aria-hidden="true"><div class="intro-marquee-track">
+     <span>开源免费&nbsp;&nbsp;·&nbsp;&nbsp;中文简介&nbsp;&nbsp;·&nbsp;&nbsp;每日更新&nbsp;&nbsp;·&nbsp;&nbsp;双卡绑设备&nbsp;&nbsp;·&nbsp;&nbsp;签名安装&nbsp;&nbsp;·&nbsp;&nbsp;免费预览&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+     <span>开源免费&nbsp;&nbsp;·&nbsp;&nbsp;中文简介&nbsp;&nbsp;·&nbsp;&nbsp;每日更新&nbsp;&nbsp;·&nbsp;&nbsp;双卡绑设备&nbsp;&nbsp;·&nbsp;&nbsp;签名安装&nbsp;&nbsp;·&nbsp;&nbsp;免费预览&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+   </div></div>
+
+   <section class="intro-sec">
+     <div class="intro-sec-eyebrow intro-reveal">Why Aix</div>
+     <h2 class="intro-reveal" style="--d:.06s">好应用很多，<br><span class="grad">找到它，不该靠运气。</span></h2>
+     <p class="intro-reveal" style="--d:.12s">GitHub 上的开源 iOS 应用散落各处，英文说明、版本过期、下载入口难找。Aix 把它们逐个核实、整理、翻译好，汇成一个源——你只管挑，剩下的交给我们。</p>
+     <div class="intro-features">
+       <div class="intro-card wide intro-reveal">
+         <div class="big">535+</div>
+         <h3>开源应用库</h3>
+         <p>只收核实过许可证的开源免费应用，正式版 IPA，按 A–Z 与最近更新双排序，搜名字或用途都能找到。预览完全免费，点下载或添加源时才需要激活。</p>
+       </div>
+       <div class="intro-card intro-reveal">
+         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h9M8.5 3v2c0 4-2.2 7.4-5 9.5M6 8.5c1.2 2.6 3.6 5 6.5 6.5"/><path d="m13 21 4.5-10L22 21M14.8 17h5.4"/></svg></div>
+         <h3>全中文简介</h3>
+         <p>每个应用都有中文说明，干什么用、适不适合你，一眼看清，不用猜英文。</p>
+       </div>
+       <div class="intro-card intro-reveal" style="--d:.07s">
+         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 1 1-2.5-6"/><path d="M21 3.5V8h-4.5"/></svg></div>
+         <h3>每日自动更新</h3>
+         <p>每天清晨自动合并上游新版、同步收藏与更新，打开就是最新版，不吃过期包。</p>
+       </div>
+       <div class="intro-card intro-reveal">
+         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.8 18.8h2.4"/></svg></div>
+         <h3>双卡绑设备</h3>
+         <p>网页卡解锁下载，源卡拿专属源地址；每张卡只绑一台设备，专属地址带水印防分享，安心不被盗用。</p>
+       </div>
+       <div class="intro-card intro-reveal" style="--d:.07s">
+         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v10.5M7.5 9.5 12 14l4.5-4.5"/><path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/></svg></div>
+         <h3>签名安装</h3>
+         <p>证书页直达 AltStore、SideStore、Feather、Ksign，用自己的 Apple ID 免费签名，教程精简到几步。</p>
+       </div>
+     </div>
+   </section>
+
+   <section class="intro-sec">
+     <div class="intro-sec-eyebrow intro-reveal">How It Works</div>
+     <h2 class="intro-reveal" style="--d:.06s">三步，<span class="grad">装好你的第一款。</span></h2>
+     <div class="intro-steps">
+       <div class="intro-step intro-reveal"><span class="num">1</span><div>
+         <h3>免费浏览，先挑喜欢的</h3>
+         <p>535+ 应用免费看、免费搜，中文简介帮你判断值不值得装，不花一分钱先逛个够。</p></div></div>
+       <div class="intro-step intro-reveal" style="--d:.07s"><span class="num">2</span><div>
+         <h3>买卡绑定你的设备</h3>
+         <p>描述文件只装一次拿到设备 ID，填卡密验证即绑定。网页卡管下载，源卡管源地址，双卡一次到位。</p></div></div>
+       <div class="intro-step intro-reveal" style="--d:.14s"><span class="num">3</span><div>
+         <h3>下载，或加源一键安装</h3>
+         <p>网页里直接下载 IPA，或把专属源地址加进签名软件，选应用点安装，用自己的 Apple ID 签名。</p></div></div>
+     </div>
+   </section>
+
+   <section class="intro-sec" id="intro-pricing">
+     <div class="intro-sec-eyebrow intro-reveal">Pricing</div>
+     <h2 class="intro-reveal" style="--d:.06s">应用免费开源，<br><span class="grad">你付的是整理与更新。</span></h2>
+     <p class="intro-reveal" style="--d:.12s">点任意档位，直接跳到购买页选好它。付款后自动发卡密，激活页填设备 ID + 卡密即可绑定。</p>
+     <div class="intro-prices">
+       <button type="button" class="intro-price intro-reveal" data-intro-buy="web-day">
+         <div class="pn">网页天卡</div><div class="pd">激活网页下载 1 天<br>每个设备只能购买一次</div>
+         <div class="pv"><small>¥</small>3</div></button>
+       <button type="button" class="intro-price intro-reveal" style="--d:.05s" data-intro-buy="web-month">
+         <div class="pn">网页月卡</div><div class="pd">激活网页下载 30 天<br>想下什么下什么</div>
+         <div class="pv"><small>¥</small>9.9</div></button>
+       <button type="button" class="intro-price intro-reveal" data-intro-buy="source-month">
+         <div class="pn">源月卡</div><div class="pd">专属源地址 30 天<br>加进签名软件用</div>
+         <div class="pv"><small>¥</small>19.9</div></button>
+       <button type="button" class="intro-price hot intro-reveal" style="--d:.05s" data-intro-buy="dual-month">
+         <span class="tag">推荐</span>
+         <div class="pn">双卡月卡</div><div class="pd">网页卡 + 源卡 30 天<br>下载与加源全都有</div>
+         <div class="pv"><small>¥</small>24.9</div></button>
+       <button type="button" class="intro-price intro-reveal" data-intro-buy="dual-year">
+         <div class="pn">双卡年卡</div><div class="pd">网页卡 + 源卡 365 天<br>一整年不用惦记续费</div>
+         <div class="pv"><small>¥</small>99</div></button>
+       <button type="button" class="intro-price intro-reveal" style="--d:.05s" data-intro-buy="dual-permanent">
+         <div class="pn">双卡永久</div><div class="pd">网页卡 + 源卡永久<br>一次买断，长期使用</div>
+         <div class="pv"><small>¥</small>199</div></button>
+     </div>
+     <div class="intro-note intro-reveal"><b>说清楚，不玩套路：</b>网页卡与源卡不互通；每张卡只绑一台设备，换设备联系管理员；签名证书自备（可用自己的 Apple ID 免费签），不含破解应用，不放共享证书。</div>
+   </section>
+
+   <section class="intro-final">
+     <div class="halo"></div>
+     <h2 class="intro-reveal">你的下一款<br>好应用，正在等你。</h2>
+     <p class="intro-reveal" style="--d:.08s">先免费逛逛 535+ 开源应用，看中了再激活也不迟。</p>
+   </section>
+  </div>
+ </div>
+ <div id="intro-bar">
+   <button type="button" id="intro-enter">进入软件库&nbsp;&nbsp;→</button>
+   <button type="button" id="intro-pricing-btn">看价格</button>
+ </div>
+</div>
+<script>
+(function(){
+  "use strict";
+  var intro = document.getElementById("intro");
+  if (!intro) return;
+  // 只在第一次打开时显示：看过并进入后 localStorage 记住，之后不再出现
+  try {
+    if (localStorage.getItem("aix-intro-seen-v1")) { intro.remove(); return; }
+  } catch(e){}
+  // 绑卡/设备ID 回调跳回时不挡路，直接进激活流程（也不算看过介绍页）
+  try {
+    var q = new URLSearchParams(location.search);
+    if (q.get("bound") || q.get("device_id") || q.get("device_error")) {
+      intro.remove();
+      return;
+    }
+  } catch(e){}
+  var scroller = document.getElementById("intro-scroll");
+  var reduce = false;
+  try { reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch(e){}
+  // 数字滚动 0 → 535
+  var countEl = document.getElementById("intro-count");
+  if (countEl) {
+    if (reduce) { countEl.textContent = "535"; }
+    else {
+      var t0 = null;
+      var tick = function(ts){
+        if (!t0) t0 = ts;
+        var p = Math.min(1, (ts - t0) / 1300);
+        var eased = 1 - Math.pow(1 - p, 3);
+        countEl.textContent = String(Math.round(535 * eased));
+        if (p < 1 && document.body.contains(intro)) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }
+  }
+  // 滚动浮现
+  var reveals = intro.querySelectorAll(".intro-reveal");
+  if ("IntersectionObserver" in window && !reduce) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, {root: scroller, threshold: 0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add("in"); });
+  }
+  var gone = false;
+  function enter(tab, slug){
+    if (gone) return;
+    gone = true;
+    try { localStorage.setItem("aix-intro-seen-v1", "1"); } catch(e){}
+    intro.classList.add("leaving");
+    setTimeout(function(){ intro.remove(); }, reduce ? 220 : 580);
+    if (tab) {
+      var tabBtn = document.querySelector('#tabbar button[data-tab="' + tab + '"]');
+      if (tabBtn) tabBtn.click();
+      if (slug) {
+        var item = document.querySelector('.price-item[data-slug="' + slug + '"]');
+        if (item) item.click();
+      }
+    }
+  }
+  document.getElementById("intro-enter").addEventListener("click", function(){ enter(); });
+  document.getElementById("intro-pricing-btn").addEventListener("click", function(){
+    var target = document.getElementById("intro-pricing");
+    if (target) target.scrollIntoView({behavior: reduce ? "auto" : "smooth", block: "start"});
+  });
+  intro.querySelectorAll("[data-intro-buy]").forEach(function(btn){
+    btn.addEventListener("click", function(){ enter("buy", btn.getAttribute("data-intro-buy")); });
+  });
+  // 滑到底后再上滑一次，进入软件库
+  var touchY = null;
+  scroller.addEventListener("touchstart", function(e){
+    touchY = e.touches[0].clientY;
+  }, {passive: true});
+  scroller.addEventListener("touchend", function(e){
+    if (touchY == null) return;
+    var dy = touchY - e.changedTouches[0].clientY;
+    touchY = null;
+    var atBottom = scroller.scrollTop + scroller.clientHeight >= scroller.scrollHeight - 4;
+    if (atBottom && dy > 70) enter();
+  }, {passive: true});
+})();
+</script>
+
 <header>
   <div class="title-row">
     <img class="source-icon" src="icon.jpg" alt="Aix 图标">

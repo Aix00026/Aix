@@ -41,7 +41,33 @@
   .source-icon{width:52px; height:52px; border-radius:50%; object-fit:cover; flex:none; border:1px solid var(--border)}
   h1{margin:0; font-size:26px; line-height:1.2; letter-spacing:.2px}
   .sub{margin:5px 0 12px; color:var(--muted); font-size:13px; line-height:1.5}
-  .tools{display:flex; gap:8px}
+  .tools{display:flex; gap:8px; position:relative}
+  .sort-btn{
+    flex:none; width:46px; border:0; border-radius:11px; cursor:pointer;
+    background:var(--chip); color:var(--text);
+    display:flex; align-items:center; justify-content:center;
+    -webkit-backdrop-filter:blur(16px) saturate(1.6); backdrop-filter:blur(16px) saturate(1.6);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.35), inset 0 0 0 1px var(--border);
+  }
+  .sort-btn:active{opacity:.75}
+  .sort-btn svg{width:21px; height:21px}
+  .sort-menu{
+    position:absolute; top:calc(100% + 8px); right:0; z-index:40; width:196px;
+    border-radius:16px; padding:6px;
+    background:var(--header); border:1px solid var(--border);
+    -webkit-backdrop-filter:blur(22px) saturate(1.8); backdrop-filter:blur(22px) saturate(1.8);
+    box-shadow:0 14px 36px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.35);
+  }
+  .sort-menu[hidden]{display:none}
+  .sort-menu button{
+    width:100%; display:flex; align-items:center; gap:8px;
+    border:0; border-radius:11px; background:none; color:var(--text);
+    padding:11px 12px; font:inherit; font-size:15px; text-align:left; cursor:pointer;
+  }
+  .sort-menu button:active{background:var(--chip)}
+  .sort-menu .check{width:18px; flex:none; color:var(--accent); font-weight:700; visibility:hidden}
+  .sort-menu button[aria-checked="true"] .check{visibility:visible}
+  .sort-menu .sort-sub{margin-left:auto; color:var(--muted); font-size:12px}
   .search{
     flex:1; min-width:0; border:0; outline:0; border-radius:11px;
     background:var(--chip); color:var(--text);
@@ -305,7 +331,12 @@
   </div>
   <div class="tools" id="tools">
     <input class="search" id="search" type="search" placeholder="搜索应用名或用途" autocomplete="off">
+    <button class="sort-btn" id="sort-btn" type="button" aria-label="排序方式" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h7M4 18h4"/><path d="M17 4v13M13.5 13.5 17 17l3.5-3.5"/></svg></button>
     <button class="logout" id="logout" type="button">激活</button>
+    <div class="sort-menu" id="sort-menu" role="menu" aria-label="排序方式" hidden>
+      <button type="button" role="menuitemradio" data-sort="alpha" aria-checked="true"><span class="check">✓</span>按字母排序<span class="sort-sub">A-Z</span></button>
+      <button type="button" role="menuitemradio" data-sort="recent" aria-checked="false"><span class="check">✓</span>按最近更新<span class="sort-sub">新→旧</span></button>
+    </div>
   </div>
   </div>
 </header>
@@ -444,6 +475,9 @@
   var unlocked = false; // 网页卡激活后才有下载链接
   var indexButtons = {};
   var currentTab = "apps";
+  var sortMode = "alpha"; // alpha=按字母 A-Z（默认）；recent=按最近更新
+  var sortBtn = document.getElementById("sort-btn");
+  var sortMenu = document.getElementById("sort-menu");
   var appsScrollY = 0;
   // 顶部自动收起：下滑翻列表时让开，上滑或回顶部再显示
   var headerHidden = false;
@@ -481,8 +515,8 @@
     });
     moveTabSlider(name);
     document.getElementById("apps-head").hidden = name !== "apps";
-    indexEl.hidden = name !== "apps";
-    document.body.style.paddingRight = name === "apps" ? "" : "0";
+    indexEl.hidden = name !== "apps" || sortMode !== "alpha";
+    document.body.style.paddingRight = (name === "apps" && sortMode === "alpha") ? "" : "0";
     if (name === "certificate" && typeof loadSigners === "function") loadSigners();
     mainEl.scrollTop = name === "apps" ? appsScrollY : 0;
     setHeaderHidden(false);
@@ -650,56 +684,88 @@
   indexEl.addEventListener("pointercancel", endScrub);
   indexEl.addEventListener("contextmenu", function(e){ e.preventDefault(); });
 
+  function alphaCompare(a, b){
+    var la = letterOf(a), lb = letterOf(b);
+    if (la !== lb) return LETTERS.indexOf(la) - LETTERS.indexOf(lb);
+    return String(a.name||"").localeCompare(String(b.name||""), "en", {sensitivity:"base"});
+  }
+  function updatedAt(app){
+    var d = latest(app).date;
+    var t = d ? Date.parse(d) : NaN;
+    return isNaN(t) ? null : t;
+  }
+  function recentCompare(a, b){
+    var ta = updatedAt(a), tb = updatedAt(b);
+    if (ta === null && tb === null) return alphaCompare(a, b);
+    if (ta === null) return 1;   // 无日期排最后
+    if (tb === null) return -1;
+    if (tb !== ta) return tb - ta; // 最近更新在前
+    return alphaCompare(a, b);
+  }
+  function appHtml(app){
+    var v = latest(app);
+    var initial = esc((app.name || "?").trim().charAt(0).toUpperCase());
+    return '<div class="app">' +
+      '<button class="row" type="button" aria-expanded="false">' +
+        '<span class="icon-wrap"><span class="initial">' + initial + '</span>' +
+          (app.iconURL ? '<img alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + esc(app.iconURL) +
+            '" onerror="if(!this.dataset.retry){this.dataset.retry=1;var s=this.src;this.removeAttribute(\'src\');setTimeout(()=>{this.src=s},800)}else{this.remove()}">' : '') +
+        '</span>' +
+        '<span class="meta"><span class="name">' + esc(app.name) + '</span>' +
+        '<span class="desc">' + esc(app.subtitle || "") + '</span></span>' +
+        (v.version ? '<span class="ver">v' + esc(v.version) + '</span>' : '') +
+      '</button>' +
+      '<div class="detail">' +
+        '<p>' + esc(app.localizedDescription || app.subtitle || "暂无说明") + '</p>' +
+        (app.developerName ? '<p class="dev">开发者：' + esc(app.developerName) + '</p>' : '') +
+        (v.downloadURL ? '<a class="download ipa-download" href="' + esc(v.downloadURL) +
+          '" download>下载 IPA</a>'
+          : '<button class="download activate-download" type="button" style="border:0;cursor:pointer;font:inherit">激活后下载</button>') +
+      '</div></div>';
+  }
+
   function render(){
     var q = searchEl.value.trim().toLowerCase();
-    var groups = {};
-    var shown = 0;
-    apps.forEach(function(app){
+    var filtered = apps.filter(function(app){
       var hay = ((app.name||"") + " " + (app.subtitle||"") + " " +
                  (app.localizedDescription||"") + " " + (app.developerName||"")).toLowerCase();
-      if (q && hay.indexOf(q) === -1) return;
-      var letter = letterOf(app);
-      (groups[letter] = groups[letter] || []).push(app);
-      shown++;
+      return !q || hay.indexOf(q) !== -1;
     });
-
+    var shown = filtered.length;
     var html = "";
-    LETTERS.forEach(function(letter){
-      var items = groups[letter];
-      indexButtons[letter].classList.toggle("disabled", !items);
-      if (!items) return;
-      html += '<section id="group-' + (letter === "#" ? "hash" : letter) +
-              '" data-letter="' + letter + '"><h2>' + letter + '</h2><div class="group">';
-      items.forEach(function(app){
-        var v = latest(app);
-        var initial = esc((app.name || "?").trim().charAt(0).toUpperCase());
-        html += '<div class="app">' +
-          '<button class="row" type="button" aria-expanded="false">' +
-            '<span class="icon-wrap"><span class="initial">' + initial + '</span>' +
-              (app.iconURL ? '<img alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + esc(app.iconURL) +
-                '" onerror="if(!this.dataset.retry){this.dataset.retry=1;var s=this.src;this.removeAttribute(\'src\');setTimeout(()=>{this.src=s},800)}else{this.remove()}">' : '') +
-            '</span>' +
-            '<span class="meta"><span class="name">' + esc(app.name) + '</span>' +
-            '<span class="desc">' + esc(app.subtitle || "") + '</span></span>' +
-            (v.version ? '<span class="ver">v' + esc(v.version) + '</span>' : '') +
-          '</button>' +
-          '<div class="detail">' +
-            '<p>' + esc(app.localizedDescription || app.subtitle || "暂无说明") + '</p>' +
-            (app.developerName ? '<p class="dev">开发者：' + esc(app.developerName) + '</p>' : '') +
-            (v.downloadURL ? '<a class="download ipa-download" href="' + esc(v.downloadURL) +
-              '" download>下载 IPA</a>'
-              : '<button class="download activate-download" type="button" style="border:0;cursor:pointer;font:inherit">激活后下载</button>') +
-          '</div></div>';
+    if (sortMode === "recent"){
+      // 最近更新：单列表按 versions[0].date 降序，侧边字母索引隐藏避免误导
+      var items = filtered.slice().sort(recentCompare);
+      if (items.length){
+        html += '<section><h2>最近更新</h2><div class="group">';
+        items.forEach(function(app){ html += appHtml(app); });
+        html += "</div></section>";
+      }
+    } else {
+      var groups = {};
+      filtered.slice().sort(alphaCompare).forEach(function(app){
+        var letter = letterOf(app);
+        (groups[letter] = groups[letter] || []).push(app);
       });
-      html += "</div></section>";
-    });
+      LETTERS.forEach(function(letter){
+        var items = groups[letter];
+        indexButtons[letter].classList.toggle("disabled", !items);
+        if (!items) return;
+        html += '<section id="group-' + (letter === "#" ? "hash" : letter) +
+                '" data-letter="' + letter + '"><h2>' + letter + '</h2><div class="group">';
+        items.forEach(function(app){ html += appHtml(app); });
+        html += "</div></section>";
+      });
+    }
+    indexEl.hidden = currentTab !== "apps" || sortMode !== "alpha";
+    document.body.style.paddingRight = (currentTab === "apps" && sortMode === "alpha") ? "" : "0";
 
     document.querySelectorAll(".app-count").forEach(function(el){ el.textContent = apps.length; });
     listEl.innerHTML = html || '<div class="status">没找到这个应用，换个关键词试试。</div>';
     statusEl.className = "status";
     statusEl.textContent = (q
       ? ("找到 " + shown + " 个应用")
-      : ("共 " + apps.length + " 个应用，按 A-Z 排列")) +
+      : ("共 " + apps.length + " 个应用，" + (sortMode === "recent" ? "按最近更新排列" : "按 A-Z 排列"))) +
       (unlocked ? "" : " · 预览模式，激活后可下载") +
       (read("aix-device-id") ? (" · 绑定设备ID：****" + read("aix-device-id").slice(-4)) : "");
 
@@ -768,6 +834,36 @@
   measureHeader();
 
   searchEl.addEventListener("input", render);
+
+  // ---------- 排序筛选（字母 A-Z / 最近更新） ----------
+  function setSortMode(mode, rerender){
+    sortMode = mode === "recent" ? "recent" : "alpha";
+    sortMenu.querySelectorAll("[data-sort]").forEach(function(b){
+      b.setAttribute("aria-checked", b.dataset.sort === sortMode ? "true" : "false");
+    });
+    sortBtn.setAttribute("aria-label", sortMode === "recent" ? "排序方式：按最近更新" : "排序方式：按字母排序");
+    if (rerender){ render(); mainEl.scrollTop = 0; }
+  }
+  function closeSortMenu(){
+    sortMenu.hidden = true;
+    sortBtn.setAttribute("aria-expanded", "false");
+  }
+  sortBtn.addEventListener("click", function(e){
+    e.stopPropagation();
+    var open = sortMenu.hidden;
+    sortMenu.hidden = !open;
+    sortBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  sortMenu.addEventListener("click", function(e){
+    var b = e.target.closest ? e.target.closest("[data-sort]") : null;
+    if (!b) return;
+    setSortMode(b.dataset.sort, true);
+    closeSortMenu();
+  });
+  document.addEventListener("click", function(e){
+    if (!sortMenu.hidden && !sortMenu.contains(e.target) && e.target !== sortBtn) closeSortMenu();
+  });
+  setSortMode("alpha", false);
 
 
   // ---------- 免费签名清单（signers.json 动态加载，每日更新防掉签） ----------
@@ -881,11 +977,7 @@
     updateActivateBtn();
   }
   function sortApps(data){
-    return (data.apps || []).slice().sort(function(a,b){
-      var la = letterOf(a), lb = letterOf(b);
-      if (la !== lb) return LETTERS.indexOf(la) - LETTERS.indexOf(lb);
-      return String(a.name||"").localeCompare(String(b.name||""), "en", {sensitivity:"base"});
-    });
+    return (data.apps || []).slice().sort(alphaCompare);
   }
   function loadPreview(){
     statusEl.className = "status";

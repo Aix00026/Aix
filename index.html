@@ -945,7 +945,8 @@
       var sales = (d && d.sales) || [];
       if (!sales.length) return; // 无真实记录时保留默认真实文案
       var html = sales.map(function(s){
-        return "<span><b>" + esc(String(s.device || "****").replace(/^设备(尾号)?/, "")) + "</b> 已购买 " + esc(s.product) + "</span>";
+        var tail = String(s.device || "").replace(/[^0-9A-Za-z]/g, "").slice(-4) || "****";
+        return "<span><b>******" + esc(tail) + "</b> 已购买 " + esc(s.product) + "</span>";
       }).join("");
       document.getElementById("ticker-track").innerHTML = html;
     })

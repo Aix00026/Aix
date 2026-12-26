@@ -445,7 +445,6 @@
       <p style="margin:0 0 10px">点选档位后点「去购买」，跳转自助发卡付款，付款后自动发卡密；拿到卡密到「激活」页填设备ID+卡密绑定。每张卡只绑一台设备，分享会被冻结。</p>
       <a class="gate-btn buy-link" id="go-buy" href="https://cffk.mh779626.workers.dev/product/dual-month">去购买双卡月卡 ¥24.9</a>
     </div>
-    <button class="tutorial-btn" id="buy-get-device" type="button">先获取设备ID去购买</button>
     <button class="tutorial-btn qq-join" type="button" style="margin-top:10px">订单有问题或者代理请联系我们（QQ群 1046179553）</button>
     <p id="ref-owner" style="text-align:center;color:var(--muted);font-size:12px;margin:12px 0 0"></p>
   </div>
@@ -1154,10 +1153,6 @@
       ta.remove();
     }
   }
-  document.getElementById("buy-get-device").addEventListener("click", function(){
-    showTab("activate");
-    document.getElementById("device-card").scrollIntoView({block:"start"});
-  });
   document.querySelectorAll(".qq-join").forEach(function(btn){
     btn.addEventListener("click", function(){
       var jumped = false;

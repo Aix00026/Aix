@@ -5175,6 +5175,24 @@
       ]
     },
     {
+      "name": "LocalDevVPN",
+      "bundleIdentifier": "com.jkcoxson.LocalDevVPN",
+      "developerName": "jkcoxson",
+      "subtitle": "本地回环 VPN · 适用 iOS 15+ 系统",
+      "localizedDescription": "LocalDevVPN 是本地回环 VPN 工具，供 SideStore、StikJIT 等侧载工具在设备本机建立回环连接使用。官方开源版需自己签名安装，适用于 iOS 15+ 系统。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Aix00026/Aix@main/apps/localdevvpn/icon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-12-26T02:29:00Z",
+          "size": 5981318,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Locus",
       "bundleIdentifier": "com.chrismack.locus",
       "developerName": "ChrisMack32",

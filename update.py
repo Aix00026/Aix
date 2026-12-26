@@ -307,8 +307,24 @@ WLOC_APPS = [
                       "size": 2219788, "minOSVersion": "27.0"}],
     },
 ]
-# 这两个 bundleId 的条目由本文件维护，上游合并不得覆盖/吞掉
-PROTECTED_BUNDLES = {"com.yu9191.wloc"}
+# LocalDevVPN：官方 jkcoxson/LocalDevVPN（AGPL-3.0）CI 构建的 fakesigned IPA，
+# 托管在本仓库 apps/localdevvpn/，机制同 wloc。
+LOCALDEVVPN_APP = {
+    "name": "LocalDevVPN", "bundleIdentifier": "com.jkcoxson.LocalDevVPN",
+    "developerName": "jkcoxson",
+    "subtitle": "本地回环 VPN · 适用 iOS 15+ 系统",
+    "localizedDescription": "LocalDevVPN 是本地回环 VPN 工具，供 SideStore、StikJIT 等"
+                            "侧载工具在设备本机建立回环连接使用。官方开源版需自己签名安装，"
+                            "适用于 iOS 15+ 系统。",
+    "iconURL": "https://cdn.jsdelivr.net/gh/Aix00026/Aix@main/apps/localdevvpn/icon.png",
+    "tintColor": "#0A84FF", "category": "utilities",
+    "versions": [{"version": "1.4.0", "date": "2026-12-26T02:29:00Z",
+                  "downloadURL": "https://raw.githubusercontent.com/Aix00026/Aix/main/apps/localdevvpn/LocalDevVPN-fakesigned.ipa",
+                  "size": 5981318, "minOSVersion": "15.0"}],
+}
+SEED_APPS = WLOC_APPS + [LOCALDEVVPN_APP]
+# 这些 bundleId 的条目由本文件维护，上游合并不得覆盖/吞掉
+PROTECTED_BUNDLES = {"com.yu9191.wloc", "com.jkcoxson.LocalDevVPN"}
 
 
 def ensure_wloc_apps(apps):
@@ -319,7 +335,7 @@ def ensure_wloc_apps(apps):
     返回是否有变化。
     """
     changed = False
-    for seed in WLOC_APPS:
+    for seed in SEED_APPS:
         found = None
         for app in apps:
             if (app.get("name") == seed["name"]
@@ -351,18 +367,26 @@ def ensure_wloc_files():
     import base64
     import subprocess
     base = os.path.dirname(os.path.abspath(__file__))
-    wdir = os.path.join(base, "apps", "wloc")
-    pending = []
-    for fname in sorted(os.listdir(wdir)) if os.path.isdir(wdir) else []:
-        if fname.endswith(".b64"):
-            target = os.path.join(wdir, fname[:-4])
-            if not os.path.exists(target):
-                pending.append((os.path.join(wdir, fname), target))
+    apps_dir = os.path.join(base, "apps")
+    # 收集待解码文件：<target>.b64 单文件，或 <target>.b64.partNN 分片
+    groups = {}
+    if os.path.isdir(apps_dir):
+        for sub in sorted(os.listdir(apps_dir)):
+            wdir = os.path.join(apps_dir, sub)
+            if not os.path.isdir(wdir):
+                continue
+            for fname in sorted(os.listdir(wdir)):
+                m = re.match(r"(.+\.b64)(?:\.part\d+)?$", fname)
+                if m:
+                    target = os.path.join(wdir, m.group(1)[:-4])
+                    groups.setdefault(target, []).append(os.path.join(wdir, fname))
+    pending = [(sorted(srcs), target) for target, srcs in sorted(groups.items())
+               if not os.path.exists(target)]
     if not pending:
         return
-    for src, target in pending:
-        with open(src, encoding="ascii") as f:
-            data = base64.b64decode(f.read())
+    for srcs, target in pending:
+        text = "".join(open(s, encoding="ascii").read() for s in srcs)
+        data = base64.b64decode(text)
         with open(target, "wb") as f:
             f.write(data)
         print(f"已解码 {target}（{len(data)} 字节）")
@@ -370,13 +394,14 @@ def ensure_wloc_files():
         subprocess.run(["git", "-C", base, *args], check=True)
     git("config", "user.name", "github-actions[bot]")
     git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
-    for src, target in pending:
+    for srcs, target in pending:
         git("add", os.path.relpath(target, base))
-        git("rm", "-q", "--cached", os.path.relpath(src, base))
-        os.remove(src)
-    git("commit", "-m", "Add wloc IPA files (iOS 18-26 / iOS 27)")
+        for src in srcs:
+            git("rm", "-q", "--cached", os.path.relpath(src, base))
+            os.remove(src)
+    git("commit", "-m", "Add hosted IPA files (wloc / LocalDevVPN)")
     git("push", "origin", "HEAD:main")
-    print("wloc IPA 已提交到仓库")
+    print("托管 IPA 已提交到仓库")
 
 
 # 改版/破解类应用，不收录

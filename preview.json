@@ -1835,14 +1835,13 @@
       "developerName": "DDSRem-Dev",
       "subtitle": "远程桌面与终端",
       "localizedDescription": "CrossDesk Mobile 是开源远程桌面应用，支持 P2P 与 SSH 终端。",
-      "iconURL": "https://raw.githubusercontent.com/DDSRem-Dev/crossdesk-mobile/main/apps/ios/CrossDeskMobile/Assets.xcassets/AppIcon.appiconset/CrossDeskAppIcon-1024.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/DDSRem-Dev/crossdesk-mobile@main/apps/ios/CrossDeskMobile/Assets.xcassets/AppIcon.appiconset/CrossDeskAppIcon-1024.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "versions": [
         {
           "version": "1.7.13",
           "date": "2026-12-23T22:10:00Z",
-          "downloadURL": "https://github.com/DDSRem-Dev/crossdesk-mobile/releases/download/v1.7.13.9/crossdesk-mobile-ios-arm64-unsigned-v1.7.13-9-20261224.ipa",
           "size": 13623857,
           "minOSVersion": "16.0"
         }
@@ -1925,32 +1924,32 @@
       "iconURL": "https://saschb2b.github.io/Mega-Man-Battle-Network-Cyberworld-Endless/assets/icons/512.png",
       "screenshots": [
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.0/docs/screenshots/touch.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/touch.png",
           "width": 1200,
           "height": 540
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.0/docs/screenshots/title.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/title.png",
           "width": 240,
           "height": 160
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.0/docs/screenshots/net.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/net.png",
           "width": 240,
           "height": 160
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.0/docs/screenshots/battle.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/battle.png",
           "width": 240,
           "height": 160
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.0/docs/screenshots/guardian.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/guardian.png",
           "width": 240,
           "height": 160
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.0/docs/screenshots/custom.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/custom.png",
           "width": 240,
           "height": 160
         }
@@ -1959,9 +1958,9 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.30.0",
-          "date": "2026-12-25T22:02:32Z",
-          "size": 5111671,
+          "version": "0.30.1",
+          "date": "2026-12-26T02:13:59Z",
+          "size": 5114021,
           "minOSVersion": "14.0"
         }
       ]
@@ -2668,9 +2667,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.7.4",
-          "date": "2026-12-22T16:19:54Z",
-          "size": 15680730,
+          "version": "0.7.5",
+          "date": "2026-12-25T23:10:57Z",
+          "size": 15290758,
           "minOSVersion": "16.0"
         }
       ]
@@ -2955,9 +2954,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.8.12",
-          "date": "2026-12-22T00:00:00Z",
-          "size": 21228688,
+          "version": "0.8.13",
+          "date": "2026-12-25T17:09:33Z",
+          "size": 21228687,
           "minOSVersion": "15.0"
         }
       ]
@@ -3042,9 +3041,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "4.3",
-          "date": "2022-06-14T20:54:11Z",
-          "size": 2099365
+          "version": "4.5",
+          "date": "2026-09-10T17:53:41Z",
+          "size": 1238203
         }
       ]
     },
@@ -3151,9 +3150,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.9.20",
-          "date": "2026-12-22T13:16:46Z",
-          "size": 7885930,
+          "version": "0.9.21",
+          "date": "2026-12-26T01:21:55Z",
+          "size": 8171830,
           "minOSVersion": "18.0"
         }
       ]
@@ -3807,14 +3806,13 @@
       "developerName": "Eabusham2",
       "subtitle": "原生相机应用",
       "localizedDescription": "HorizonCamera 是开源原生 Swift 相机应用。",
-      "iconURL": "https://raw.githubusercontent.com/Eabusham2/HorizonCamera/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Eabusham2/HorizonCamera@main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "versions": [
         {
           "version": "1.0.0",
           "date": "2026-11-12T17:59:27Z",
-          "downloadURL": "https://github.com/Eabusham2/HorizonCamera/releases/download/build-62-275dacd7/HorizonCamera-unsigned.ipa",
           "size": 897791,
           "minOSVersion": "17.0"
         }
@@ -5285,7 +5283,6 @@
         {
           "version": "1.3.3",
           "date": "2026-11-08T19:46:51Z",
-          "downloadURL": "https://github.com/HongHuo0728/LogForge/releases/download/v1.3.3/LogForge-1.3.2-iOS-261023A-unsigned.ipa",
           "size": 7395016,
           "minOSVersion": "26.0"
         }
@@ -5878,7 +5875,6 @@
         {
           "version": "Build_iOS_1102",
           "date": "2026-10-26T12:29:56Z",
-          "downloadURL": "https://github.com/monal-im/Monal/releases/download/Build_iOS_1102/Monal.ipa",
           "size": 39970806,
           "minOSVersion": "14.0"
         }
@@ -5922,7 +5918,6 @@
         {
           "version": "3.2.0",
           "date": "2026-12-17T19:45:42Z",
-          "downloadURL": "https://github.com/Moonfin-Client/Moonfin-Core/releases/download/3.2.0/Moonfin_iOS_v3.2.0.ipa",
           "size": 73230892,
           "minOSVersion": "18.0"
         }
@@ -6251,7 +6246,6 @@
         {
           "version": "1.2.0",
           "date": "2026-12-09T06:16:10Z",
-          "downloadURL": "https://github.com/justshivv/Opentune/releases/download/v1.2.0/NepTune-iOS-v1.2.0-unsigned.ipa",
           "size": 1289204,
           "minOSVersion": "16.0"
         }
@@ -6289,7 +6283,6 @@
         {
           "version": "0.31.1",
           "date": "2026-12-18T05:27:03Z",
-          "downloadURL": "https://github.com/justacalico/newtube/releases/download/v0.31.1/newtube-0.31.1-ios.ipa",
           "size": 16372183,
           "minOSVersion": "15.0"
         }
@@ -6450,7 +6443,6 @@
         {
           "version": "1.7.2",
           "date": "2026-12-13T14:11:45Z",
-          "downloadURL": "https://github.com/Guanine000/novelia-swift/releases/download/v1.7.2-rc.1/novelia-1.7.2-build259-unsigned.ipa",
           "size": 16657819,
           "minOSVersion": "15.0"
         }
@@ -6654,7 +6646,6 @@
         {
           "version": "26.12.4",
           "date": "2026-12-23T09:58:31Z",
-          "downloadURL": "https://github.com/YuanDevTeam/OneXray/releases/download/v26.12.4/OneXray-ios.ipa",
           "size": 93104471,
           "minOSVersion": "16.0"
         }
@@ -7819,18 +7810,19 @@
     {
       "name": "Provenance Alpha",
       "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance Emu",
+      "developerName": "Provenance-EMU",
       "subtitle": "Provenance 预览版",
       "localizedDescription": "多系统模拟器 Provenance 的 Alpha 预览构建，可与正式版共存安装。",
-      "iconURL": "https://github.com/Provenance-Emu.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Provenance-Emu/Provenance@develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
       "screenshots": [],
-      "tintColor": "6E5CE6",
+      "screenshotURLs": [],
+      "tintColor": "FF6B35",
       "category": "games",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-24T22:17:55Z",
-          "size": 827447590,
+          "date": "2026-12-26",
+          "size": 827671747,
           "minOSVersion": "17.0"
         }
       ]
@@ -8861,9 +8853,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.7.0",
-          "date": "2026-12-24T21:44:56Z",
-          "size": 13499342,
+          "version": "2.7.1",
+          "date": "2026-12-25T19:20:21Z",
+          "size": 13495981,
           "minOSVersion": "17.4"
         }
       ]
@@ -9037,7 +9029,6 @@
         {
           "version": "2026.12.0",
           "date": "2026-12-14T22:58:01Z",
-          "downloadURL": "https://github.com/Fchat-Horizon/Solstice/releases/download/v2026.12.0/Solstice-2026.12.0.ipa",
           "size": 18080691,
           "minOSVersion": "15.0"
         }
@@ -9097,7 +9088,6 @@
         {
           "version": "2.0.2",
           "date": "2026-11-28T05:56:55Z",
-          "downloadURL": "https://github.com/Artyom151/sonara/releases/download/v2.0.2/Sonara-2.0.2-ios-unsigned.ipa",
           "size": 1644525,
           "minOSVersion": "15.0"
         }
@@ -9114,9 +9104,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.13.16",
-          "date": "2026-12-20T11:40:41Z",
-          "size": 31683475,
+          "version": "2.13.17",
+          "date": "2026-12-26T01:20:01Z",
+          "size": 31695233,
           "minOSVersion": "13.0"
         }
       ]
@@ -9484,7 +9474,6 @@
         {
           "version": "0.6.9",
           "date": "2026-12-06T10:09:45Z",
-          "downloadURL": "https://github.com/Sppqq/sweet-lyrics-ios/releases/download/v0.6.9/SpicyLyrics-0.6.9-unsigned.ipa",
           "size": 3826416,
           "minOSVersion": "17.0"
         }
@@ -9529,7 +9518,6 @@
         {
           "version": "4.1.0",
           "date": "2026-12-21T18:27:46Z",
-          "downloadURL": "https://github.com/analogcode/Swift-Radio-Pro/releases/download/v4.1.0/swift-radio-v4.1.0-unsigned.ipa",
           "size": 6620881,
           "minOSVersion": "17.0"
         }
@@ -9541,14 +9529,13 @@
       "developerName": "haikiseven",
       "subtitle": "哔哩哔哩第三方客户端",
       "localizedDescription": "SwiftPili 是开源哔哩哔哩第三方客户端。",
-      "iconURL": "https://raw.githubusercontent.com/haikiseven/SwiftPili/main/docs/images/app-icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/haikiseven/SwiftPili@main/docs/images/app-icon.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "versions": [
         {
           "version": "1.1.0",
           "date": "2026-12-24T19:53:47Z",
-          "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.0-rc4/SwiftPili-v1.1.0-rc4.ipa",
           "size": 71287794,
           "minOSVersion": "18.0"
         }
@@ -9631,7 +9618,6 @@
         {
           "version": "0.1.1",
           "date": "2026-12-04T00:00:00Z",
-          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.1.1/Swipterm.ipa",
           "size": 27280850,
           "minOSVersion": "15.0"
         }
@@ -9973,14 +9959,13 @@
       "developerName": "Eabusham2",
       "subtitle": "原生相机应用",
       "localizedDescription": "TrueCamera 是开源原生 iPhone 相机应用。",
-      "iconURL": "https://raw.githubusercontent.com/Eabusham2/TrueCamera/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Eabusham2/TrueCamera@main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "versions": [
         {
           "version": "0.1.0",
           "date": "2026-11-12T18:13:24Z",
-          "downloadURL": "https://github.com/Eabusham2/TrueCamera/releases/download/build-11-5fae68f1/TrueCamera-unsigned.ipa",
           "size": 1050167,
           "minOSVersion": "17.0"
         }
@@ -10020,9 +10005,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.4.2",
-          "date": "2026-12-25T08:27:32Z",
-          "size": 5762227,
+          "version": "3.5.1",
+          "date": "2026-12-26T00:15:36Z",
+          "size": 6294877,
           "minOSVersion": "16.0"
         }
       ]
@@ -10237,14 +10222,13 @@
       "developerName": "haukuen",
       "subtitle": "多图源漫画阅读器",
       "localizedDescription": "Venera 是开源多图源漫画阅读器，支持图源扩展、收藏、历史与 WebDAV 同步。",
-      "iconURL": "https://raw.githubusercontent.com/haukuen/venera/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/haukuen/venera@main/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "versions": [
         {
           "version": "1.17.2",
           "date": "2026-12-13T00:00:00Z",
-          "downloadURL": "https://github.com/haukuen/venera/releases/download/v1.17.2/venera-ios-1.17.2%2B213.ipa",
           "size": 16342332,
           "minOSVersion": "14.0"
         }
@@ -10852,7 +10836,6 @@
         {
           "version": "13.2.3",
           "date": "2026-10-12T00:00:00Z",
-          "downloadURL": "https://github.com/ZeusLN/zeus/releases/download/v13.2.3/zeus-v13.2.3.ipa",
           "size": 79812840,
           "minOSVersion": "15.1"
         }
@@ -11198,9 +11181,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.5.2",
-          "date": "2026-12-25T12:48:26Z",
-          "size": 9085603,
+          "version": "1.5.3",
+          "date": "2026-12-26T00:04:50Z",
+          "size": 9093979,
           "minOSVersion": "15.0"
         }
       ]
@@ -11211,14 +11194,13 @@
       "developerName": "z7786",
       "subtitle": "网盘聚合管理",
       "localizedDescription": "文析助手是开源网盘聚合工具，解析、搜索、传输和播放网盘文件。",
-      "iconURL": "https://raw.githubusercontent.com/z7786/wenxi/v2.6.0%2B260/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/z7786/wenxi@v2.6.0%2B260/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "versions": [
         {
           "version": "2.6.0",
           "date": "2026-12-05T00:00:00Z",
-          "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.6.0%2B260/asterlink-2.6.0%2B260-ios-arm64-unsigned.ipa",
           "size": 40347377,
           "minOSVersion": "13.0"
         }
@@ -11235,9 +11217,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.21.6",
-          "date": "2026-12-25T17:58:56Z",
-          "size": 2278653,
+          "version": "0.21.8",
+          "date": "2026-12-26T02:30:05Z",
+          "size": 2284999,
           "minOSVersion": "16.1"
         }
       ]

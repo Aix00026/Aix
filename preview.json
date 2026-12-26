@@ -1830,6 +1830,25 @@
       ]
     },
     {
+      "name": "CrossDesk Mobile",
+      "bundleIdentifier": "cn.crossdesk.mobile.ios",
+      "developerName": "DDSRem-Dev",
+      "subtitle": "远程桌面与终端",
+      "localizedDescription": "CrossDesk Mobile 是开源远程桌面应用，支持 P2P 与 SSH 终端。",
+      "iconURL": "https://raw.githubusercontent.com/DDSRem-Dev/crossdesk-mobile/main/apps/ios/CrossDeskMobile/Assets.xcassets/AppIcon.appiconset/CrossDeskAppIcon-1024.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.13",
+          "date": "2026-12-23T22:10:00Z",
+          "downloadURL": "https://github.com/DDSRem-Dev/crossdesk-mobile/releases/download/v1.7.13.9/crossdesk-mobile-ios-arm64-unsigned-v1.7.13-9-20261224.ipa",
+          "size": 13623857,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Cuda",
       "bundleIdentifier": "com.veikkaheiskanen.Cuda",
       "developerName": "veikkaheiskanen",
@@ -1906,32 +1925,32 @@
       "iconURL": "https://saschb2b.github.io/Mega-Man-Battle-Network-Cyberworld-Endless/assets/icons/512.png",
       "screenshots": [
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/touch.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.0/docs/screenshots/touch.png",
           "width": 1200,
           "height": 540
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/title.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.0/docs/screenshots/title.png",
           "width": 240,
           "height": 160
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/net.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.0/docs/screenshots/net.png",
           "width": 240,
           "height": 160
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/battle.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.0/docs/screenshots/battle.png",
           "width": 240,
           "height": 160
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/guardian.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.0/docs/screenshots/guardian.png",
           "width": 240,
           "height": 160
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/custom.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.0/docs/screenshots/custom.png",
           "width": 240,
           "height": 160
         }
@@ -1940,9 +1959,9 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.30.1",
-          "date": "2026-12-26T02:13:59Z",
-          "size": 5114021,
+          "version": "0.30.0",
+          "date": "2026-12-25T22:02:32Z",
+          "size": 5111671,
           "minOSVersion": "14.0"
         }
       ]
@@ -2649,9 +2668,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.7.5",
-          "date": "2026-12-25T23:10:57Z",
-          "size": 15290758,
+          "version": "0.7.4",
+          "date": "2026-12-22T16:19:54Z",
+          "size": 15680730,
           "minOSVersion": "16.0"
         }
       ]
@@ -2936,9 +2955,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.8.13",
-          "date": "2026-12-25T17:09:33Z",
-          "size": 21228687,
+          "version": "0.8.12",
+          "date": "2026-12-22T00:00:00Z",
+          "size": 21228688,
           "minOSVersion": "15.0"
         }
       ]
@@ -3023,9 +3042,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "4.5",
-          "date": "2026-09-10T17:53:41Z",
-          "size": 1238203
+          "version": "4.3",
+          "date": "2022-06-14T20:54:11Z",
+          "size": 2099365
         }
       ]
     },
@@ -3132,9 +3151,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.9.21",
-          "date": "2026-12-26T01:21:55Z",
-          "size": 8171830,
+          "version": "0.9.20",
+          "date": "2026-12-22T13:16:46Z",
+          "size": 7885930,
           "minOSVersion": "18.0"
         }
       ]
@@ -3414,8 +3433,8 @@
       "name": "GlassForSlabs",
       "bundleIdentifier": "com.vct.glassforslabs",
       "developerName": "VincentGan260",
-      "subtitle": "液态玻璃效果工具",
-      "localizedDescription": "GlassForSlabs 是开源液态玻璃视觉效果工具。",
+      "subtitle": "直板也要玻璃 · 液态玻璃效果工具",
+      "localizedDescription": "直板也要玻璃（GlassForSlabs）是开源液态玻璃视觉效果工具，适用 iOS 26+ 系统。",
       "iconURL": "https://cdn.jsdelivr.net/gh/ztoooooo/sidestore@main/icons/vincentgan260-glassforslabs.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
@@ -3779,6 +3798,25 @@
           "date": "2026-12-24T00:00:00Z",
           "size": 39575262,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "HorizonCamera",
+      "bundleIdentifier": "app.eyad.HorizonCamera",
+      "developerName": "Eabusham2",
+      "subtitle": "原生相机应用",
+      "localizedDescription": "HorizonCamera 是开源原生 Swift 相机应用。",
+      "iconURL": "https://raw.githubusercontent.com/Eabusham2/HorizonCamera/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-12T17:59:27Z",
+          "downloadURL": "https://github.com/Eabusham2/HorizonCamera/releases/download/build-62-275dacd7/HorizonCamera-unsigned.ipa",
+          "size": 897791,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -5235,6 +5273,25 @@
       ]
     },
     {
+      "name": "LogForge",
+      "bundleIdentifier": "Shizhihe.LogForge-For-iPhone",
+      "developerName": "HongHuo0728",
+      "subtitle": "ProRes Log转换工具",
+      "localizedDescription": "LogForge 是开源视频工具，把 HLG ProRes 转成 Apple Log 方便调色，适用 iOS 26+。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/Shizhihe.LogForge-For-iPhone.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.3",
+          "date": "2026-11-08T19:46:51Z",
+          "downloadURL": "https://github.com/HongHuo0728/LogForge/releases/download/v1.3.3/LogForge-1.3.2-iOS-261023A-unsigned.ipa",
+          "size": 7395016,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "LSX4",
       "bundleIdentifier": "com.llayerlinux.LSX4RuntimeProbe",
       "developerName": "lpfoj",
@@ -5809,6 +5866,25 @@
       ]
     },
     {
+      "name": "Monal",
+      "bundleIdentifier": "G7YU7X7KRJ.SworIM",
+      "developerName": "monal-im",
+      "subtitle": "XMPP即时通讯客户端",
+      "localizedDescription": "Monal 是开源 XMPP 聊天客户端，支持多账号与端到端加密。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/G7YU7X7KRJ.SworIM.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "Build_iOS_1102",
+          "date": "2026-10-26T12:29:56Z",
+          "downloadURL": "https://github.com/monal-im/Monal/releases/download/Build_iOS_1102/Monal.ipa",
+          "size": 39970806,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Monolith",
       "bundleIdentifier": "dev.naveed-gung.monolith",
       "developerName": "naveed-gung",
@@ -5830,6 +5906,25 @@
           "date": "2026-11-22T14:12:59Z",
           "size": 11258609,
           "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Moonfin",
+      "bundleIdentifier": "org.moonfin.app",
+      "developerName": "Moonfin-Client",
+      "subtitle": "Jellyfin/Emby/Plex客户端",
+      "localizedDescription": "Moonfin 是开源媒体客户端，连接自有 Jellyfin、Emby 或 Plex 服务器看片。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/org.moonfin.app.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.2.0",
+          "date": "2026-12-17T19:45:42Z",
+          "downloadURL": "https://github.com/Moonfin-Client/Moonfin-Core/releases/download/3.2.0/Moonfin_iOS_v3.2.0.ipa",
+          "size": 73230892,
+          "minOSVersion": "18.0"
         }
       ]
     },
@@ -6144,6 +6239,25 @@
       ]
     },
     {
+      "name": "NepTune",
+      "bundleIdentifier": "com.opentune.ios",
+      "developerName": "justshivv",
+      "subtitle": "YouTube Music客户端",
+      "localizedDescription": "NepTune 是开源 YouTube Music 第三方播放器。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.opentune.ios.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-09T06:16:10Z",
+          "downloadURL": "https://github.com/justshivv/Opentune/releases/download/v1.2.0/NepTune-iOS-v1.2.0-unsigned.ipa",
+          "size": 1289204,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "NeriPlayer",
       "bundleIdentifier": "moe.ouom.neriplayer",
       "developerName": "cwuom",
@@ -6159,6 +6273,25 @@
           "date": "2026-12-24T20:11:01Z",
           "size": 18194029,
           "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Newtube",
+      "bundleIdentifier": "gitlab.httpanimations.newtube",
+      "developerName": "justacalico",
+      "subtitle": "隐私友好的YouTube客户端",
+      "localizedDescription": "Newtube 是开源 YouTube 第三方客户端，订阅与历史只存本地。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/gitlab.httpanimations.newtube.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.31.1",
+          "date": "2026-12-18T05:27:03Z",
+          "downloadURL": "https://github.com/justacalico/newtube/releases/download/v0.31.1/newtube-0.31.1-ios.ipa",
+          "size": 16372183,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -6301,6 +6434,25 @@
           "date": "2026-10-14T23:11:16Z",
           "size": 572960,
           "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Novelia",
+      "bundleIdentifier": "cc.novelia.ios.port",
+      "developerName": "Guanine000",
+      "subtitle": "轻小说阅读客户端",
+      "localizedDescription": "Novelia 是开源轻小说客户端，浏览、下载和阅读 Novelia 文库。",
+      "iconURL": "https://github.com/Guanine000.png?size=256",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.2",
+          "date": "2026-12-13T14:11:45Z",
+          "downloadURL": "https://github.com/Guanine000/novelia-swift/releases/download/v1.7.2-rc.1/novelia-1.7.2-build259-unsigned.ipa",
+          "size": 16657819,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -6486,6 +6638,25 @@
           "date": "2026-08-27",
           "size": 23888609,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "OneXray",
+      "bundleIdentifier": "net.yuandev.onexray",
+      "developerName": "YuanDevTeam",
+      "subtitle": "Xray代理客户端",
+      "localizedDescription": "OneXray 是开源 Xray 内核代理客户端，需自备节点配置。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/net.yuandev.onexray.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "26.12.4",
+          "date": "2026-12-23T09:58:31Z",
+          "downloadURL": "https://github.com/YuanDevTeam/OneXray/releases/download/v26.12.4/OneXray-ios.ipa",
+          "size": 93104471,
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -7648,19 +7819,18 @@
     {
       "name": "Provenance Alpha",
       "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance-EMU",
+      "developerName": "Provenance Emu",
       "subtitle": "Provenance 预览版",
       "localizedDescription": "多系统模拟器 Provenance 的 Alpha 预览构建，可与正式版共存安装。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/Provenance-Emu/Provenance@develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "iconURL": "https://github.com/Provenance-Emu.png",
       "screenshots": [],
-      "screenshotURLs": [],
-      "tintColor": "FF6B35",
+      "tintColor": "6E5CE6",
       "category": "games",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-26",
-          "size": 827671747,
+          "date": "2026-12-24T22:17:55Z",
+          "size": 827447590,
           "minOSVersion": "17.0"
         }
       ]
@@ -8691,9 +8861,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.7.1",
-          "date": "2026-12-25T19:20:21Z",
-          "size": 13495981,
+          "version": "2.7.0",
+          "date": "2026-12-24T21:44:56Z",
+          "size": 13499342,
           "minOSVersion": "17.4"
         }
       ]
@@ -8855,6 +9025,25 @@
       ]
     },
     {
+      "name": "Solstice",
+      "bundleIdentifier": "net.flist.solstice",
+      "developerName": "Fchat-Horizon",
+      "subtitle": "F-Chat聊天客户端",
+      "localizedDescription": "Solstice 是开源 F-Chat 第三方聊天客户端。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/net.flist.solstice.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2026.12.0",
+          "date": "2026-12-14T22:58:01Z",
+          "downloadURL": "https://github.com/Fchat-Horizon/Solstice/releases/download/v2026.12.0/Solstice-2026.12.0.ipa",
+          "size": 18080691,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Sonalis",
       "bundleIdentifier": "io.github.giulio177.sonalis",
       "developerName": "giulio177",
@@ -8896,6 +9085,25 @@
       ]
     },
     {
+      "name": "Sonara",
+      "bundleIdentifier": "app.sonara.music",
+      "developerName": "Artyom151",
+      "subtitle": "音乐播放器",
+      "localizedDescription": "Sonara 是开源音乐应用，聚合 SoundCloud 与 YouTube 音乐并带同步歌词。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/app.sonara.music.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.2",
+          "date": "2026-11-28T05:56:55Z",
+          "downloadURL": "https://github.com/Artyom151/sonara/releases/download/v2.0.2/Sonara-2.0.2-ios-unsigned.ipa",
+          "size": 1644525,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Songloft",
       "bundleIdentifier": "com.songloft.songloftFlutter",
       "developerName": "songloft-org",
@@ -8906,9 +9114,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.13.17",
-          "date": "2026-12-26T01:20:01Z",
-          "size": 31695233,
+          "version": "2.13.16",
+          "date": "2026-12-20T11:40:41Z",
+          "size": 31683475,
           "minOSVersion": "13.0"
         }
       ]
@@ -9264,6 +9472,25 @@
       ]
     },
     {
+      "name": "Sweet Lyrics",
+      "bundleIdentifier": "com.spicylyrics.unofficial.ios",
+      "developerName": "Sppqq",
+      "subtitle": "Spotify逐字歌词",
+      "localizedDescription": "Sweet Lyrics 是开源歌词应用，为 Spotify 正在播放的歌曲显示逐字歌词。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.spicylyrics.unofficial.ios.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.6.9",
+          "date": "2026-12-06T10:09:45Z",
+          "downloadURL": "https://github.com/Sppqq/sweet-lyrics-ios/releases/download/v0.6.9/SpicyLyrics-0.6.9-unsigned.ipa",
+          "size": 3826416,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Swift C001APK",
       "bundleIdentifier": "app.asxw.s001.ios",
       "developerName": "AsrielXuwu",
@@ -9286,6 +9513,44 @@
           "date": "2026-12-22T02:08:57Z",
           "size": 11329022,
           "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Swift Radio",
+      "bundleIdentifier": "com.matthewfecher.SwiftRadio",
+      "developerName": "analogcode",
+      "subtitle": "网络电台播放器",
+      "localizedDescription": "Swift Radio 是开源网络电台播放器，支持 CarPlay。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.matthewfecher.SwiftRadio.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.1.0",
+          "date": "2026-12-21T18:27:46Z",
+          "downloadURL": "https://github.com/analogcode/Swift-Radio-Pro/releases/download/v4.1.0/swift-radio-v4.1.0-unsigned.ipa",
+          "size": 6620881,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "SwiftPili",
+      "bundleIdentifier": "com.swiftpili.app",
+      "developerName": "haikiseven",
+      "subtitle": "哔哩哔哩第三方客户端",
+      "localizedDescription": "SwiftPili 是开源哔哩哔哩第三方客户端。",
+      "iconURL": "https://raw.githubusercontent.com/haikiseven/SwiftPili/main/docs/images/app-icon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-24T19:53:47Z",
+          "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.0-rc4/SwiftPili-v1.1.0-rc4.ipa",
+          "size": 71287794,
+          "minOSVersion": "18.0"
         }
       ]
     },
@@ -9350,6 +9615,25 @@
           "date": "2026-12-25T18:04:32Z",
           "size": 71176231,
           "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Swipterm",
+      "bundleIdentifier": "io.nekohasekai.swipterm",
+      "developerName": "swipt-automation",
+      "subtitle": "终端与容器环境",
+      "localizedDescription": "Swipterm 是开源 iOS 终端应用，带容器环境可跑 Linux 发行版。",
+      "iconURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.1.1/icon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "date": "2026-12-04T00:00:00Z",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.1.1/Swipterm.ipa",
+          "size": 27280850,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -9684,6 +9968,25 @@
       ]
     },
     {
+      "name": "TrueCamera",
+      "bundleIdentifier": "app.eyad.TrueCamera",
+      "developerName": "Eabusham2",
+      "subtitle": "原生相机应用",
+      "localizedDescription": "TrueCamera 是开源原生 iPhone 相机应用。",
+      "iconURL": "https://raw.githubusercontent.com/Eabusham2/TrueCamera/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-11-12T18:13:24Z",
+          "downloadURL": "https://github.com/Eabusham2/TrueCamera/releases/download/build-11-5fae68f1/TrueCamera-unsigned.ipa",
+          "size": 1050167,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Tsumiru",
       "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
       "developerName": "Suwayomi",
@@ -9717,9 +10020,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.5.1",
-          "date": "2026-12-26T00:15:36Z",
-          "size": 6294877,
+          "version": "3.4.2",
+          "date": "2026-12-25T08:27:32Z",
+          "size": 5762227,
           "minOSVersion": "16.0"
         }
       ]
@@ -9925,6 +10228,25 @@
           "date": "2026-11-08T14:23:39Z",
           "size": 39357035,
           "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Venera",
+      "bundleIdentifier": "io.github.haukuen.venera",
+      "developerName": "haukuen",
+      "subtitle": "多图源漫画阅读器",
+      "localizedDescription": "Venera 是开源多图源漫画阅读器，支持图源扩展、收藏、历史与 WebDAV 同步。",
+      "iconURL": "https://raw.githubusercontent.com/haukuen/venera/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.17.2",
+          "date": "2026-12-13T00:00:00Z",
+          "downloadURL": "https://github.com/haukuen/venera/releases/download/v1.17.2/venera-ios-1.17.2%2B213.ipa",
+          "size": 16342332,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -10518,6 +10840,25 @@
       ]
     },
     {
+      "name": "Zeus",
+      "bundleIdentifier": "com.zeusln.zeus",
+      "developerName": "ZeusLN",
+      "subtitle": "比特币闪电网络钱包",
+      "localizedDescription": "Zeus 是开源比特币闪电网络钱包，可连接自有节点收发闪电支付。",
+      "iconURL": "https://github.com/ZeusLN.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "13.2.3",
+          "date": "2026-10-12T00:00:00Z",
+          "downloadURL": "https://github.com/ZeusLN/zeus/releases/download/v13.2.3/zeus-v13.2.3.ipa",
+          "size": 79812840,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "ZFeed",
       "bundleIdentifier": "com.mcxen.ZFeed",
       "developerName": "mcxen",
@@ -10857,10 +11198,29 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.5.3",
-          "date": "2026-12-26T00:04:50Z",
-          "size": 9093979,
+          "version": "1.5.2",
+          "date": "2026-12-25T12:48:26Z",
+          "size": 9085603,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "文析助手",
+      "bundleIdentifier": "com.asterlink.app",
+      "developerName": "z7786",
+      "subtitle": "网盘聚合管理",
+      "localizedDescription": "文析助手是开源网盘聚合工具，解析、搜索、传输和播放网盘文件。",
+      "iconURL": "https://raw.githubusercontent.com/z7786/wenxi/v2.6.0%2B260/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-05T00:00:00Z",
+          "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.6.0%2B260/asterlink-2.6.0%2B260-ios-arm64-unsigned.ipa",
+          "size": 40347377,
+          "minOSVersion": "13.0"
         }
       ]
     },
@@ -10875,9 +11235,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.21.8",
-          "date": "2026-12-26T02:30:05Z",
-          "size": 2284999,
+          "version": "0.21.6",
+          "date": "2026-12-25T17:58:56Z",
+          "size": 2278653,
           "minOSVersion": "16.1"
         }
       ]

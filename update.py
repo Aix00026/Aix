@@ -277,6 +277,108 @@ EXTRA_APPS = [{
                   "size": 3101157, "minOSVersion": "17.0"}],
 }]
 EXTRA_APPS += [{'name': 'Koda', 'bundleIdentifier': 'ivors.Koda', 'developerName': 'Ivorisnoob', 'subtitle': 'YouTube Music客户端', 'localizedDescription': 'Koda 是开源 YouTube Music 第三方客户端。', 'iconURL': 'https://github.com/Ivorisnoob.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '0.5', 'date': '2026-12-20T16:09:03Z', 'downloadURL': 'https://github.com/Ivorisnoob/iKoda/releases/download/v0.5/Koda.ipa', 'size': 21430541, 'minOSVersion': '26.0'}]}, {'name': 'Musike', 'bundleIdentifier': 'app.musike.ios', 'developerName': 'Ernani1234', 'subtitle': '音乐播放器', 'localizedDescription': 'Musike 是开源音乐播放应用。', 'iconURL': 'https://github.com/Ernani1234.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '1.6.0', 'date': '2026-12-02T22:57:49Z', 'downloadURL': 'https://github.com/Ernani1234/musike/releases/download/v1.6.0/Musike-Setup-1.6.0-iOS.ipa', 'size': 1131310, 'minOSVersion': '15.0'}]}, {'name': 'Pawse', 'bundleIdentifier': 'com.thenetaji.pawse', 'developerName': 'thenetaji', 'subtitle': '音乐播放器', 'localizedDescription': 'Pawse 是开源音乐播放应用。', 'iconURL': 'https://github.com/thenetaji.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '1.18.4', 'date': '2026-12-24T08:16:06Z', 'downloadURL': 'https://github.com/thenetaji/pawse-music/releases/download/v1.18.4/Pawse.ipa', 'size': 26944587, 'minOSVersion': '16.4'}]}, {'name': 'AyushMuzic', 'bundleIdentifier': 'com.ayush.muzic', 'developerName': 'jaatayushh', 'subtitle': '音乐播放器', 'localizedDescription': 'AyushMuzic 是开源音乐播放应用。', 'iconURL': 'https://github.com/jaatayushh.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '2.8.0', 'date': '2026-12-13T19:56:29Z', 'downloadURL': 'https://github.com/jaatayushh/ayushmuzic/releases/download/v2.8.0/AyushMuzic-v2.8.0.ipa', 'size': 33975276, 'minOSVersion': '16.0'}]}, {'name': 'OpenPlay', 'bundleIdentifier': 'com.openplay.mobile.openplayMobile', 'developerName': 'sakthiispeaks', 'subtitle': '本地媒体播放器', 'localizedDescription': 'OpenPlay 是开源本地媒体播放器。', 'iconURL': 'https://github.com/sakthiispeaks.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '1.1.0', 'date': '2026-12-21T09:15:23Z', 'downloadURL': 'https://github.com/sakthiispeaks/openplay/releases/download/mobile-v1.1.0/OpenPlay-Mobile-iOS-unsigned.ipa', 'size': 15448730, 'minOSVersion': '15.0'}]}, {'name': 'Limusic', 'bundleIdentifier': 'com.simohypers.limusic', 'developerName': 'exlgame', 'subtitle': '音乐播放器', 'localizedDescription': 'Limusic 是开源音乐播放应用。', 'iconURL': 'https://github.com/exlgame.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '0.3.1', 'date': '2026-12-24T20:08:44Z', 'downloadURL': 'https://github.com/exlgame/limusic-ios/releases/download/v0.3.1/Limusic-unsigned.ipa', 'size': 31406007, 'minOSVersion': '16.0'}]}, {'name': 'mixmusic', 'bundleIdentifier': 'app.mixmusic.desktop', 'developerName': 'fzn0x', 'subtitle': '音乐播放器', 'localizedDescription': 'mixmusic 是开源音乐播放应用。', 'iconURL': 'https://github.com/fzn0x.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '0.5.15', 'date': '2026-12-24T11:20:16Z', 'downloadURL': 'https://github.com/fzn0x/mixmusic/releases/download/v0.5.15/mixmusic-0.5.15-ios.ipa', 'size': 34537557, 'minOSVersion': '17.0'}]}, {'name': 'OpenSpot', 'bundleIdentifier': 'com.devx.openspot', 'developerName': 'BlackHatDevX', 'subtitle': '音乐播放器', 'localizedDescription': 'OpenSpot 是开源音乐播放应用。', 'iconURL': 'https://github.com/BlackHatDevX.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '3.1.5', 'date': '2026-06-02T19:35:09Z', 'downloadURL': 'https://github.com/BlackHatDevX/openspot-music-app/releases/download/v3.1.5/OpenSpot-3.1.5-release.ipa', 'size': 10881816, 'minOSVersion': '15.1'}]}, {'name': 'Melarka', 'bundleIdentifier': 'io.github.aaronsuns.melarka', 'developerName': 'aaronsuns', 'subtitle': '自托管音乐客户端', 'localizedDescription': 'Melarka 是开源自托管音乐服务器客户端。', 'iconURL': 'https://github.com/aaronsuns.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '0.2.35', 'date': '2026-12-19T22:19:56Z', 'downloadURL': 'https://github.com/aaronsuns/melarka/releases/download/v0.2.35/Melarka-0.2.35.ipa', 'size': 563005, 'minOSVersion': '17.0'}]}, {'name': 'Swimble', 'bundleIdentifier': 'com.swimble.Swimble.mobile', 'developerName': 'jurek-zsl', 'subtitle': 'Mumble语音客户端', 'localizedDescription': 'Swimble 是开源 Mumble 语音聊天客户端。', 'iconURL': 'https://github.com/jurek-zsl.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '1.8.0', 'date': '2026-12-24T16:43:34Z', 'downloadURL': 'https://github.com/jurek-zsl/Swimble/releases/download/v1.8.0/Swimble-1.8.0-ios-unsigned.ipa', 'size': 10785930, 'minOSVersion': '26.0'}]}, {'name': 'YatseRemote', 'bundleIdentifier': 'com.bpawnzz.yatseremote', 'developerName': 'bpawnzZ', 'subtitle': 'Kodi遥控器', 'localizedDescription': 'YatseRemote 是开源 Kodi 远程控制应用。', 'iconURL': 'https://github.com/bpawnzZ.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '1.0.0', 'date': '2026-12-17T15:53:39Z', 'downloadURL': 'https://github.com/bpawnzZ/yatse-ios/releases/download/build-98/YatseRemote-unsigned.ipa', 'size': 3525639, 'minOSVersion': '15.0'}]}, {'name': 'GlassSlate', 'bundleIdentifier': 'com.glassslate.app.dev', 'developerName': 'HongHuo0728', 'subtitle': '场记板工具', 'localizedDescription': 'GlassSlate 是开源影视场记板工具。', 'iconURL': 'https://github.com/HongHuo0728.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '1.0.1', 'date': '2026-10-31T20:57:07Z', 'downloadURL': 'https://github.com/HongHuo0728/GlassSlate/releases/download/v1.0.1/GlassSlate-1.0.1-build5-unsigned.ipa', 'size': 3141571, 'minOSVersion': '26.0'}]}, {'name': 'Apparition', 'bundleIdentifier': 'com.illixion.apparition', 'developerName': 'illixion', 'subtitle': '设备端侧载工具', 'localizedDescription': 'Apparition 是开源设备端侧载工具。', 'iconURL': 'https://github.com/illixion.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '1.2.3', 'date': '2026-12-05T08:09:08Z', 'downloadURL': 'https://github.com/illixion/Apparition/releases/download/v1.2.3/Apparition-1.2.3-iOS.ipa', 'size': 15653321, 'minOSVersion': '17.4'}]}, {'name': 'BlockADS', 'bundleIdentifier': 'vn.blockads.ios', 'developerName': 'zheedevVn', 'subtitle': '广告拦截工具', 'localizedDescription': 'BlockADS 是开源 Safari 广告拦截与 DNS 工具。', 'iconURL': 'https://github.com/zheedevVn.png', 'tintColor': '#0A84FF', 'category': 'utilities', 'versions': [{'version': '4.5.26', 'date': '2026-12-09T06:11:03Z', 'downloadURL': 'https://github.com/zheedevVn/BlockADS/releases/download/latest/BlockADS.ipa', 'size': 37600983, 'minOSVersion': '15.0'}]}]
+# wloc 虚拟定位：同一 bundleId 两个系统版本，必须并存、分别下载。
+# IPA 托管在本仓库 apps/wloc/（首次由下方 ensure_wloc_files 在 Actions 里
+# 把 .b64 解码成 .ipa 并提交，之后文件已在仓库里、该函数自动跳过）。
+WLOC_ICON = "https://cdn.jsdelivr.net/gh/Aix00026/Aix@main/apps/wloc/icon.png"
+WLOC_APPS = [
+    {
+        "name": "wloc（iOS 18–26）", "bundleIdentifier": "com.yu9191.wloc",
+        "developerName": "Yu9191",
+        "subtitle": "虚拟定位 · 适用 iOS 18–26 系统",
+        "localizedDescription": "wloc 是虚拟定位工具，在地图上选点后修改设备定位。"
+                                "本条为 1.2.2 版，适用于 iOS 18–26 系统；"
+                                "iOS 27 系统请下载另一条「wloc（iOS 27）」，不要装错版本。",
+        "iconURL": WLOC_ICON, "tintColor": "#0A84FF", "category": "utilities",
+        "versions": [{"version": "1.2.2", "date": "2026-12-26T02:26:00Z",
+                      "downloadURL": "https://raw.githubusercontent.com/Aix00026/Aix/main/apps/wloc/wloc-1.2.2-ios18-26.ipa",
+                      "size": 2225644, "minOSVersion": "18.0"}],
+    },
+    {
+        "name": "wloc（iOS 27）", "bundleIdentifier": "com.yu9191.wloc",
+        "developerName": "Yu9191",
+        "subtitle": "虚拟定位 · 适用 iOS 27 系统",
+        "localizedDescription": "wloc 是虚拟定位工具，在地图上选点后修改设备定位。"
+                                "本条为 1.3 版，适用于 iOS 27 系统；"
+                                "iOS 18–26 系统请下载另一条「wloc（iOS 18–26）」，不要装错版本。",
+        "iconURL": WLOC_ICON, "tintColor": "#0A84FF", "category": "utilities",
+        "versions": [{"version": "1.3", "date": "2026-12-26T02:26:00Z",
+                      "downloadURL": "https://raw.githubusercontent.com/Aix00026/Aix/main/apps/wloc/wloc-1.3-ios27.ipa",
+                      "size": 2219788, "minOSVersion": "27.0"}],
+    },
+]
+# 这两个 bundleId 的条目由本文件维护，上游合并不得覆盖/吞掉
+PROTECTED_BUNDLES = {"com.yu9191.wloc"}
+
+
+def ensure_wloc_apps(apps):
+    """保证两条 wloc（同 bundleId、不同系统）都在源里且标记正确。
+
+    按 name+bundleId 匹配，不走 by_bundle 去重，避免第二条被吞；
+    已存在的条目强制刷新名称/副标题/简介/版本，防止被上游改掉。
+    返回是否有变化。
+    """
+    changed = False
+    for seed in WLOC_APPS:
+        found = None
+        for app in apps:
+            if (app.get("name") == seed["name"]
+                    and app.get("bundleIdentifier") == seed["bundleIdentifier"]):
+                found = app
+                break
+        if found is None:
+            apps.append(json.loads(json.dumps(seed)))
+            changed = True
+            print(f"新增应用: {seed['name']}")
+        else:
+            fresh = json.loads(json.dumps(seed))
+            if found != fresh:
+                found.clear()
+                found.update(fresh)
+                changed = True
+                print(f"刷新应用: {seed['name']}")
+    return changed
+
+
+def ensure_wloc_files():
+    """首次在 GitHub Actions 里把 apps/wloc/*.b64 解码成 .ipa 并提交回仓库。
+
+    本地运行或 .ipa 已存在时直接跳过；解码后删除 .b64 并同提交推送，
+    之后每日更新 checkout 里已有 .ipa，本函数恒为无操作。
+    """
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return
+    import base64
+    import subprocess
+    base = os.path.dirname(os.path.abspath(__file__))
+    wdir = os.path.join(base, "apps", "wloc")
+    pending = []
+    for fname in sorted(os.listdir(wdir)) if os.path.isdir(wdir) else []:
+        if fname.endswith(".b64"):
+            target = os.path.join(wdir, fname[:-4])
+            if not os.path.exists(target):
+                pending.append((os.path.join(wdir, fname), target))
+    if not pending:
+        return
+    for src, target in pending:
+        with open(src, encoding="ascii") as f:
+            data = base64.b64decode(f.read())
+        with open(target, "wb") as f:
+            f.write(data)
+        print(f"已解码 {target}（{len(data)} 字节）")
+    def git(*args):
+        subprocess.run(["git", "-C", base, *args], check=True)
+    git("config", "user.name", "github-actions[bot]")
+    git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
+    for src, target in pending:
+        git("add", os.path.relpath(target, base))
+        git("rm", "-q", "--cached", os.path.relpath(src, base))
+        os.remove(src)
+    git("commit", "-m", "Add wloc IPA files (iOS 18-26 / iOS 27)")
+    git("push", "origin", "HEAD:main")
+    print("wloc IPA 已提交到仓库")
+
+
 # 改版/破解类应用，不收录
 BLOCKLIST = {"Apollo for Reddit", "NeoFreeBird", "Unbound", "YouProEXTRA"}
 BLOCK_PAT = re.compile(r"(\+\+|crack|tweak|reborn|unlocked|premium|解锁|破解|内购)", re.I)
@@ -592,7 +694,7 @@ def main():
             if name in BLOCKLIST or name in block or BLOCK_PAT.search(name):
                 continue
             bid = (app.get("bundleIdentifier") or "").strip()
-            if not bid:
+            if not bid or bid in PROTECTED_BUNDLES:
                 continue
             existing = by_bundle.get(bid)
             if existing is None:
@@ -639,6 +741,11 @@ def main():
             by_bundle[extra["bundleIdentifier"]] = apps[-1]
             changed = True
             print(f"新增应用: {extra['name']}")
+
+    # wloc 双系统版本（同 bundleId 并存，不走 by_bundle 去重）
+    ensure_wloc_files()
+    if ensure_wloc_apps(apps):
+        changed = True
 
     # 1.5 同步 Aix00026 的 GitHub 收藏
     if sync_starred(apps, by_bundle):

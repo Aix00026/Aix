@@ -10227,6 +10227,42 @@
       ]
     },
     {
+      "name": "wloc（iOS 18–26）",
+      "bundleIdentifier": "com.yu9191.wloc",
+      "developerName": "Yu9191",
+      "subtitle": "虚拟定位 · 适用 iOS 18–26 系统",
+      "localizedDescription": "wloc 是虚拟定位工具，在地图上选点后修改设备定位。本条为 1.2.2 版，适用于 iOS 18–26 系统；iOS 27 系统请下载另一条「wloc（iOS 27）」，不要装错版本。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Aix00026/Aix@main/apps/wloc/icon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2026-12-26T02:26:00Z",
+          "size": 2225644,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "wloc（iOS 27）",
+      "bundleIdentifier": "com.yu9191.wloc",
+      "developerName": "Yu9191",
+      "subtitle": "虚拟定位 · 适用 iOS 27 系统",
+      "localizedDescription": "wloc 是虚拟定位工具，在地图上选点后修改设备定位。本条为 1.3 版，适用于 iOS 27 系统；iOS 18–26 系统请下载另一条「wloc（iOS 18–26）」，不要装错版本。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Aix00026/Aix@main/apps/wloc/icon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3",
+          "date": "2026-12-26T02:26:00Z",
+          "size": 2219788,
+          "minOSVersion": "27.0"
+        }
+      ]
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",

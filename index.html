@@ -945,8 +945,7 @@
       var sales = (d && d.sales) || [];
       if (!sales.length) { document.getElementById("ticker").style.display = "none"; return; }
       var html = sales.map(function(s){
-        var tail = String(s.device || "").replace(/[^0-9A-Za-z]/g, "").slice(-4) || "****";
-        return "<span><b>******" + esc(tail) + "</b> 已购买 " + esc(s.product) + "</span>";
+        return "<span><b>**********</b> 已购买 " + esc(s.product) + "</span>";
       }).join("");
       document.getElementById("ticker-track").innerHTML = html;
     })

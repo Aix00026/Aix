@@ -877,24 +877,6 @@
       ]
     },
     {
-      "name": "Antidote",
-      "bundleIdentifier": "me.dvor.Antidote",
-      "developerName": "Antidote-for-Tox",
-      "subtitle": "Tox 通讯客户端",
-      "localizedDescription": "基于 Tox 协议的去中心化加密通讯客户端。",
-      "iconURL": "https://github.com/Antidote-for-Tox.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2016-10-31T00:00:00Z",
-          "size": 10124036,
-          "minOSVersion": "8.0"
-        }
-      ]
-    },
-    {
       "name": "Antunes",
       "bundleIdentifier": "com.antunes.app",
       "developerName": "Anyu1014",
@@ -1362,24 +1344,6 @@
           "version": "1.6.5-6",
           "date": "2026-12-26T16:31:19Z",
           "size": 12768937
-        }
-      ]
-    },
-    {
-      "name": "Aura",
-      "bundleIdentifier": "com.aura.goldian",
-      "developerName": "adrbn",
-      "subtitle": "Aura 应用",
-      "localizedDescription": "开源 iOS 应用 Aura。",
-      "iconURL": "https://github.com/adrbn.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.13.0",
-          "date": "2026-12-09T00:00:00Z",
-          "size": 18843364,
-          "minOSVersion": "18.0"
         }
       ]
     },
@@ -1886,24 +1850,6 @@
           "version": "1.12.2",
           "date": "2026-12-20T00:00:00Z",
           "size": 25930781,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "BiliMusic-Desktop",
-      "bundleIdentifier": "app.bilimusic.ios",
-      "developerName": "licpp",
-      "subtitle": "B站音乐播放器",
-      "localizedDescription": "把 B 站当音乐库用，搜索、收藏和整理歌单，跨设备同步播放。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/licpp/BiliMusic-Desktop@HEAD/src-tauri/icons/icon.png",
-      "tintColor": "#0A84FF",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.6.4",
-          "date": "2026-12-26T00:00:00Z",
-          "size": 14148803,
           "minOSVersion": "15.0"
         }
       ]
@@ -2448,24 +2394,6 @@
       ]
     },
     {
-      "name": "CaesarPad",
-      "bundleIdentifier": "com.chrissotraidis.caesarpad",
-      "developerName": "chrissotraidis",
-      "subtitle": "凯撒大帝3移植",
-      "localizedDescription": "基于开源 Augustus 引擎的凯撒大帝 III 移植。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.chrissotraidis.caesarpad.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.1.1",
-          "date": "2026-11-27T00:00:00Z",
-          "size": 24590605,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
       "name": "Cake Wallet",
       "bundleIdentifier": "com.fotolockr.cakewallet",
       "developerName": "cake-tech",
@@ -2646,24 +2574,6 @@
           "date": "2026-12-26T00:00:00Z",
           "size": 342852630,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Caterpillar",
-      "bundleIdentifier": "com.sytsu.caterpillar",
-      "developerName": "sytsu",
-      "subtitle": "iOS 跑 Windows 11",
-      "localizedDescription": "在 iPhone/iPad 上运行 ARM 版 Windows 11。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/sytsu/source@main/icons/com.sytsu.caterpillar-743572912.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.1",
-          "date": "2026-11-13T00:00:00Z",
-          "size": 2277193,
-          "minOSVersion": "17.0"
         }
       ]
     },
@@ -2855,9 +2765,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.2.4",
-          "date": "2026-12-22T12:01:28Z",
-          "size": 26321235,
+          "version": "2.3",
+          "date": "2026-12-27T04:52:11Z",
+          "size": 26951462,
           "minOSVersion": "26.1"
         }
       ]
@@ -3126,24 +3036,6 @@
           "date": "2026-11-23T10:08:11Z",
           "size": 386723038,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Code2Video",
-      "bundleIdentifier": "com.xel.code2video",
-      "developerName": "xexel-dev",
-      "subtitle": "代码渲染成视频",
-      "localizedDescription": "把 Remotion 项目或 HTML/JavaScript 代码在 iPhone 上直接渲染成 MP4。",
-      "iconURL": "https://github.com/xexel-dev.png?size=256",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.1.3",
-          "date": "2026-12-25T00:00:00Z",
-          "size": 1183362,
-          "minOSVersion": "17.0"
         }
       ]
     },
@@ -3544,32 +3436,32 @@
       "iconURL": "https://saschb2b.github.io/Mega-Man-Battle-Network-Cyberworld-Endless/assets/icons/512.png",
       "screenshots": [
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/touch.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.2/docs/screenshots/touch.png",
           "width": 1200,
           "height": 540
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/title.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.2/docs/screenshots/title.png",
           "width": 240,
           "height": 160
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/net.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.2/docs/screenshots/net.png",
           "width": 240,
           "height": 160
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/battle.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.2/docs/screenshots/battle.png",
           "width": 240,
           "height": 160
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/guardian.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.2/docs/screenshots/guardian.png",
           "width": 240,
           "height": 160
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.1/docs/screenshots/custom.png",
+          "imageURL": "https://raw.githubusercontent.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/v0.30.2/docs/screenshots/custom.png",
           "width": 240,
           "height": 160
         }
@@ -3578,9 +3470,9 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.30.1",
-          "date": "2026-12-26T02:13:59Z",
-          "size": 5114021,
+          "version": "0.30.2",
+          "date": "2026-12-27T04:08:42Z",
+          "size": 5119376,
           "minOSVersion": "14.0"
         }
       ]
@@ -3678,24 +3570,6 @@
           "date": "2026-10-13T01:28:21Z",
           "size": 4435542,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "DaggerPad",
-      "bundleIdentifier": "com.chrissotraidis.daggerpad",
-      "developerName": "chrissotraidis",
-      "subtitle": "上古卷轴2移植",
-      "localizedDescription": "基于 Daggerfall Unity 的上古卷轴 II iPad 移植。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.chrissotraidis.daggerpad.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "date": "2026-11-15T00:00:00Z",
-          "size": 61993962,
-          "minOSVersion": "15.0"
         }
       ]
     },
@@ -4368,24 +4242,6 @@
       ]
     },
     {
-      "name": "dsh-mobile",
-      "bundleIdentifier": "com.lichaofan.dshmobile",
-      "developerName": "Clarklevis1995",
-      "subtitle": "DeepSeek Harness 移动端",
-      "localizedDescription": "连接自己电脑上的 DeepSeek Harness，查看会话与执行过程。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/Clarklevis1995/dsh-mobile@HEAD/DeepSeekHarnessMobile/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-light.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.9.1",
-          "date": "2026-12-20T00:00:00Z",
-          "size": 41810489,
-          "minOSVersion": "16.1"
-        }
-      ]
-    },
-    {
       "name": "DSMgr",
       "bundleIdentifier": "com.iky.dsmgr",
       "developerName": "kuroyukihime0",
@@ -4700,24 +4556,6 @@
           "version": "2.0.0",
           "date": "2026-12-12T21:30:34Z",
           "size": 15545059,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Emerald Tablet",
-      "bundleIdentifier": "com.chrissotraidis.emeraldtablet",
-      "developerName": "chrissotraidis",
-      "subtitle": "法老王移植",
-      "localizedDescription": "基于开源 Akhenaten 引擎的法老王与克利奥帕特拉移植。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.chrissotraidis.emeraldtablet.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.1.1",
-          "date": "2026-12-11T00:00:00Z",
-          "size": 15578285,
           "minOSVersion": "15.0"
         }
       ]
@@ -5118,24 +4956,6 @@
           "version": "0.7.1",
           "date": "2024-06-14T17:05:47.342957+00:00",
           "size": 1671340
-        }
-      ]
-    },
-    {
-      "name": "Fetch",
-      "bundleIdentifier": "com.getfetchapp.Fetch",
-      "developerName": "TryFetch",
-      "subtitle": "快递包裹追踪",
-      "localizedDescription": "追踪快递包裹状态的开源应用。",
-      "iconURL": "https://github.com/TryFetch.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.0.2",
-          "date": "2017-11-27T00:00:00Z",
-          "size": 21946343,
-          "minOSVersion": "9.1"
         }
       ]
     },
@@ -6285,24 +6105,6 @@
           "version": "0.28.2",
           "date": "2024-06-03",
           "size": 6305751,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Hand Tracker",
-      "bundleIdentifier": "com.handtracker.app",
-      "developerName": "alexandermulholland92",
-      "subtitle": "手部动作捕捉",
-      "localizedDescription": "用摄像头实时追踪双手 21 个关节点，用于动捕与 3D 建模。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.handtracker.app.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-25T00:00:00Z",
-          "size": 63145631,
           "minOSVersion": "15.0"
         }
       ]
@@ -7581,9 +7383,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.2",
-          "date": "2026-12-24T19:53:41Z",
-          "size": 25403222
+          "version": "1.2.1",
+          "date": "2026-12-26T10:53:20Z",
+          "size": 19092560
         }
       ]
     },
@@ -7616,9 +7418,9 @@
       "category": "books",
       "versions": [
         {
-          "version": "1.6.5",
-          "date": "2026-12-14T00:00:00Z",
-          "size": 7803953,
+          "version": "1.6.8",
+          "date": "2026-12-26T19:54:32Z",
+          "size": 8652561,
           "minOSVersion": "16.0"
         }
       ]
@@ -8208,9 +8010,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.1.9",
-          "date": "2026-12-24T00:00:00Z",
-          "size": 20288276,
+          "version": "0.1.9.040",
+          "date": "2026-12-24T11:41:23Z",
+          "size": 20628283,
           "minOSVersion": "14.0"
         }
       ]
@@ -8249,9 +8051,9 @@
       "category": "books",
       "versions": [
         {
-          "version": "0.11.2",
-          "date": "2026-12-25T00:00:00Z",
-          "size": 138801786,
+          "version": "0.11.3",
+          "date": "2026-12-27T01:59:06Z",
+          "size": 138808148,
           "minOSVersion": "17.0"
         }
       ]
@@ -8919,24 +8721,6 @@
       ]
     },
     {
-      "name": "LIVI",
-      "bundleIdentifier": "dev.f-io.livi",
-      "developerName": "f-io",
-      "subtitle": "车载中控头单元",
-      "localizedDescription": "CarPlay Ultra 与 Android Auto 头单元应用，Rust 编写。",
-      "iconURL": "https://ipa.g201.com/assets/icon-placeholder.svg",
-      "tintColor": "#0A84FF",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "11.0.0",
-          "date": "2026-12-24T00:00:00Z",
-          "size": 42661234,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
       "name": "Local Typeless",
       "bundleIdentifier": "com.localtypeless.app",
       "developerName": "hyc1743",
@@ -9262,19 +9046,23 @@
     {
       "name": "Madeira",
       "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "willfaust",
+      "developerName": "Will Faust",
       "subtitle": "在 iPhone 玩 Windows 游戏",
       "localizedDescription": "在单个 iOS 应用内运行未修改的 x86-64 Windows 游戏，FEX-Emu 翻译、Wine 提供 Windows 环境。",
-      "iconURL": "https://github.com/willfaust.png",
-      "screenshots": [],
-      "tintColor": "4455AA",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Madeira/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/images/introduction.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/images/main.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/images/settings.webp"
+      ],
+      "tintColor": "#7B68EE",
       "category": "games",
       "versions": [
         {
-          "version": "0.3.19",
-          "date": "2026-12-26T22:30:52Z",
-          "size": 437829083,
-          "minOSVersion": "18.0"
+          "version": "0.3.23",
+          "date": "2026-12-27T03:29:03Z",
+          "size": 446446934,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -10625,9 +10413,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.14.0",
-          "date": "2026-12-25T20:29:03Z",
-          "size": 24348714,
+          "version": "2.14.1",
+          "date": "2026-12-27T03:23:03Z",
+          "size": 24359075,
           "minOSVersion": "17.2"
         }
       ]
@@ -10799,24 +10587,6 @@
           "date": "2026-12-24T20:11:01Z",
           "size": 18194029,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "nestvane",
-      "bundleIdentifier": "com.atomsprout.nestvane",
-      "developerName": "atomsprout",
-      "subtitle": "iOS 里跑 Android",
-      "localizedDescription": "无需 JIT 在 iOS 应用内运行 Android 系统环境。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/atomsprout/nestvane@HEAD/ios/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "tintColor": "#0A84FF",
-      "category": "games",
-      "versions": [
-        {
-          "version": "2.8.8",
-          "date": "2026-12-22T00:00:00Z",
-          "size": 1487797084,
-          "minOSVersion": "17.0"
         }
       ]
     },
@@ -11822,9 +11592,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.0.0",
-          "date": "2026-11-13T07:02:53Z",
-          "size": 4445097,
+          "version": "2.1.0",
+          "date": "2026-12-26T23:17:12Z",
+          "size": 2015703,
           "minOSVersion": "14.0"
         }
       ]
@@ -12138,24 +11908,6 @@
           "version": "3.91",
           "date": "2026-12-22T00:00:00Z",
           "size": 9585400,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Palettify",
-      "bundleIdentifier": "com.nathanhanapps.styleport",
-      "developerName": "nathanatgit",
-      "subtitle": "摄影风格移植工具",
-      "localizedDescription": "把新款 iPhone 的摄影风格移植到旧机型的实验工具。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.nathanhanapps.styleport.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.7.5",
-          "date": "2026-11-04T00:00:00Z",
-          "size": 47189085,
           "minOSVersion": "17.0"
         }
       ]
@@ -12476,9 +12228,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2026.1225.2143",
-          "date": "2026-12-25T21:59:48Z",
-          "size": 36196379,
+          "version": "2026.1227.0253",
+          "date": "2026-12-27T03:09:04Z",
+          "size": 36193313,
           "minOSVersion": "26.0"
         }
       ]
@@ -13322,9 +13074,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.0.9",
-          "date": "2026-12-26T16:24:42Z",
-          "size": 23358495,
+          "version": "1.0.10",
+          "date": "2026-12-27T03:50:58Z",
+          "size": 23371577,
           "minOSVersion": "16.0"
         }
       ]
@@ -14200,24 +13952,6 @@
       ]
     },
     {
-      "name": "RFVPLauncher",
-      "bundleIdentifier": "com.chino.rfvp",
-      "developerName": "xmoezzz",
-      "subtitle": "FVP 引擎实现",
-      "localizedDescription": "Rust 实现的 FVP 引擎与 IDE 非官方跨平台版本。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.chino.rfvp.png",
-      "tintColor": "#0A84FF",
-      "category": "games",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-11-21T00:00:00Z",
-          "size": 19899724,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "Rich4Renew",
       "bundleIdentifier": "pro.areu.rich4",
       "developerName": "iam567",
@@ -14854,24 +14588,6 @@
       ]
     },
     {
-      "name": "SealSkin",
-      "bundleIdentifier": "io.linuxserver.sealskinisolation",
-      "developerName": "selkies-project",
-      "subtitle": "容器桌面串流",
-      "localizedDescription": "把自建服务器上的容器化桌面应用串流到手机浏览器使用。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.linuxserver.sealskinisolation.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.1890",
-          "date": "2026-12-24T00:00:00Z",
-          "size": 1771696,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
       "name": "Seanime",
       "bundleIdentifier": "app.seanime.tenji",
       "developerName": "5rahim",
@@ -15297,9 +15013,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.3.0",
-          "date": "2026-12-20T23:14:15Z",
-          "size": 9590711,
+          "version": "0.3.2",
+          "date": "2026-12-27T03:04:40Z",
+          "size": 9687831,
           "minOSVersion": "17.0"
         }
       ]
@@ -16928,24 +16644,6 @@
       ]
     },
     {
-      "name": "Telegram",
-      "bundleIdentifier": "ph.telegra.Telegraph",
-      "developerName": "TelegramMessenger",
-      "subtitle": "Telegram 官方客户端",
-      "localizedDescription": "Telegram 官方开源 iOS 客户端，云同步即时通讯。",
-      "iconURL": "https://github.com/TelegramMessenger.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "10.0.3",
-          "date": "2023-09-13T00:00:00Z",
-          "size": 81788822,
-          "minOSVersion": "11.0"
-        }
-      ]
-    },
-    {
       "name": "Telegrive",
       "bundleIdentifier": "dev.ragoose.telegrive",
       "developerName": "daveragos",
@@ -17308,24 +17006,6 @@
           "date": "2026-12-25T00:00:00Z",
           "size": 67602508,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Tolkara",
-      "bundleIdentifier": "local.tolkara.app",
-      "developerName": "tolkara",
-      "subtitle": "在 iPad 跑 macOS 应用",
-      "localizedDescription": "在 iPad 上运行未修改的 arm64 macOS 应用。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/local.tolkara.app.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.1",
-          "date": "2026-12-23T00:00:00Z",
-          "size": 7240796,
-          "minOSVersion": "17.0"
         }
       ]
     },
@@ -18217,18 +17897,17 @@
       "localizedDescription": "Voxline 是开源字幕转录、翻译与校对工具。",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/dev.voxline.ios.png",
       "screenshotURLs": [
-        "https://cdn.jsdelivr.net/gh/yamakze/Voxline@master/docs/screenshots/screenshot-tasks.png",
-        "https://cdn.jsdelivr.net/gh/yamakze/Voxline@master/docs/screenshots/screenshot-config.png",
-        "https://cdn.jsdelivr.net/gh/yamakze/Voxline@master/docs/screenshots/screenshot-proofreading.png",
-        "https://cdn.jsdelivr.net/gh/yamakze/Voxline@master/docs/screenshots/screenshot-burnin.png"
+        "https://cdn.jsdelivr.net/gh/yamakze/Voxline@master/docs/screenshots/screenshot-ios-proofreading.png",
+        "https://cdn.jsdelivr.net/gh/yamakze/Voxline@master/docs/screenshots/screenshot-ios-resolvers.png",
+        "https://cdn.jsdelivr.net/gh/yamakze/Voxline@master/docs/screenshots/screenshot-ios-storage.png"
       ],
       "tintColor": "#4bb6f9",
       "category": "utilities",
       "versions": [
         {
-          "version": "1.8.0",
-          "date": "2026-12-25T15:12:22Z",
-          "size": 8430131,
+          "version": "1.8.1",
+          "date": "2026-12-27T03:18:38Z",
+          "size": 8599565,
           "minOSVersion": "18.0"
         }
       ]
@@ -18777,24 +18456,6 @@
           "date": "2026-12-21T00:00:00Z",
           "size": 14490193,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "xkcd Open Source",
-      "bundleIdentifier": "com.MikeAmaral.xkcdOpenSource",
-      "developerName": "mamaral",
-      "subtitle": "xkcd 漫画阅读器",
-      "localizedDescription": "浏览 xkcd 网络漫画的开源阅读器。",
-      "iconURL": "https://github.com/mamaral.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.2",
-          "date": "2016-08-27T00:00:00Z",
-          "size": 19666483,
-          "minOSVersion": "8.0"
         }
       ]
     },
@@ -19817,9 +19478,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.24.1",
-          "date": "2026-12-26T17:12:19Z",
-          "size": 2339668,
+          "version": "0.24.2",
+          "date": "2026-12-27T03:02:20Z",
+          "size": 2352546,
           "minOSVersion": "16.1"
         }
       ]

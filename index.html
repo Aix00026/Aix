@@ -537,6 +537,14 @@
     .intro-reveal{opacity:1;transform:none;transition:none}
     #intro{transition:opacity .2s ease}
   }
+.sheet-head{display:flex;align-items:center;gap:14px;margin:6px 0 14px}
+.sheet-head img{width:64px;height:64px;border-radius:15px}
+.sheet-head h3{font-size:22px}
+.sheet-meta{color:var(--muted);font-size:13px;margin-top:3px}
+.sheet-close{margin-left:auto;width:36px;height:36px;border-radius:50%;border:0;background:var(--chip);color:var(--text);font-size:18px;cursor:pointer}
+.sheet-box{background:var(--chip);border-radius:16px;padding:14px;margin-bottom:12px}
+.sheet-box h4{margin:0 0 6px}
+.sheet-desc{white-space:pre-wrap}
 </style>
 </head>
 <body>
@@ -1142,7 +1150,7 @@
   function appHtml(app){
     var v = latest(app);
     var initial = esc((app.name || "?").trim().charAt(0).toUpperCase());
-    return '<div class="app">' +
+    return '<div class="app" data-bundle="' + esc(app.bundleIdentifier||app.name||'') + '">' +
       '<button class="row" type="button" aria-expanded="false">' +
         '<span class="icon-wrap"><span class="initial">' + initial + '</span>' +
           (app.iconURL ? '<img alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + esc(app.iconURL) +
@@ -1161,6 +1169,22 @@
       '</div></div>';
   }
 
+
+  function fmtSize(n){ if(!n) return ""; var mb=n/1048576; return mb>=1024?(mb/1024).toFixed(1)+" GB":Math.round(mb)+" MB"; }
+  function openSheet(app){
+    var v=latest(app);
+    var mask=document.createElement("div"); mask.className="modal-mask";
+    var meta=[v.version?"v"+v.version:"",fmtSize(v.size),v.date?String(v.date).slice(0,10).replace(/-/g,"/"):"",v.minOSVersion?"iOS "+v.minOSVersion+"+":""].filter(Boolean).join(" · ");
+    mask.innerHTML='<div class="modal"><div style="text-align:center;color:var(--muted)">—</div><h3>应用详情</h3>'+
+    '<div class="sheet-head">'+(app.iconURL?'<img src="'+esc(app.iconURL)+'" alt="">':'')+'<div><h3>'+esc(app.name)+'</h3><div class="sheet-meta">'+esc(meta)+'</div></div><button class="sheet-close" type="button">×</button></div>'+
+    '<div class="sheet-box"><h4>应用介绍</h4><p class="sheet-desc">'+esc(app.localizedDescription||app.subtitle||"暂无说明")+'</p>'+
+    (app.developerName?'<p>开发者：'+esc(app.developerName)+'</p>':'')+'</div>'+
+    (v.downloadURL?'<a class="download ipa-download" href="'+esc(v.downloadURL)+'" download>下载 IPA</a>':'<button class="download sheet-activate" type="button" style="border:0;cursor:pointer;font:inherit;width:100%">激活后下载</button>')+'</div>';
+    document.body.appendChild(mask);
+    mask.addEventListener("click",function(e){ if(e.target===mask||e.target.closest(".sheet-close")) mask.remove(); });
+    var act=mask.querySelector(".sheet-activate");
+    if(act) act.addEventListener("click",function(){ mask.remove(); showTab("activate"); });
+  }
   function render(){
     var q = searchEl.value.trim().toLowerCase();
     var filtered = apps.filter(function(app){
@@ -1210,9 +1234,9 @@
     var rows = listEl.querySelectorAll(".row");
     rows.forEach(function(row){
       row.addEventListener("click", function(){
-        var app = row.parentElement;
-        var open = app.classList.toggle("open");
-        row.setAttribute("aria-expanded", open ? "true" : "false");
+        var id = row.parentElement.dataset.bundle;
+        var app = apps.find(function(a){ return (a.bundleIdentifier||a.name) === id; });
+        if (app) openSheet(app);
       });
     });
     listEl.querySelectorAll(".activate-download").forEach(function(btn){

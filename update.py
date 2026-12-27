@@ -513,6 +513,26 @@ def ensure_wloc_files():
 BLOCKLIST = {"Apollo for Reddit", "NeoFreeBird", "Unbound", "YouProEXTRA"}
 BLOCK_PAT = re.compile(r"(\+\+|crack|tweak|reborn|unlocked|premium|解锁|破解|内购)", re.I)
 
+# 2026-12-27 实用性复核剔除的 19 款：删种子不够，完整源 source.json 里已有条目
+# 必须在每次更新时主动移除，并阻止上游源/收藏同步重新加回。
+REMOVED_NAMES = {
+    "Antidote", "Aura", "Fetch", "xkcd Open Source", "Palettify",
+    "RFVPLauncher", "Hand Tracker", "dsh-mobile", "SealSkin", "Telegram",
+    "BiliMusic-Desktop", "Caterpillar", "nestvane", "Tolkara", "LIVI",
+    "CaesarPad", "DaggerPad", "Emerald Tablet", "Code2Video",
+}
+REMOVED_BUNDLES = {
+    "me.dvor.Antidote", "com.aura.goldian", "com.getfetchapp.Fetch",
+    "com.MikeAmaral.xkcdOpenSource", "com.nathanhanapps.styleport",
+    "com.chino.rfvp", "com.handtracker.app", "com.lichaofan.dshmobile",
+    "io.linuxserver.sealskinisolation", "ph.telegra.Telegraph",
+    "app.bilimusic.ios", "com.sytsu.caterpillar", "com.atomsprout.nestvane",
+    "local.tolkara.app", "dev.f-io.livi", "com.chrissotraidis.caesarpad",
+    "com.chrissotraidis.daggerpad", "com.chrissotraidis.emeraldtablet",
+    "com.xel.code2video",
+}
+BLOCKLIST |= REMOVED_NAMES
+
 
 def has_zh(text):
     return bool(re.search(r"[\u4e00-\u9fff]", text or ""))
@@ -732,7 +752,9 @@ def sync_starred(apps, by_bundle):
             continue
         asset = pick_ipa(rel["assets"], "") or ipas[0]
         meta = _ipa_bundle_id(asset["browser_download_url"], asset.get("size", 0))
-        if not meta or meta["bundleIdentifier"] in by_bundle:
+        if (not meta or meta["bundleIdentifier"] in by_bundle
+                or meta["bundleIdentifier"] in REMOVED_BUNDLES
+                or (r.get("name") or "") in REMOVED_NAMES):
             print(f"收藏跳过（bundleId 不可核实或已收录）: {full}")
             continue
         name = r.get("name") or full.split("/")[-1]
@@ -1193,6 +1215,14 @@ def main():
         source["iconURL"] = SOURCE_ICON_URL
         changed_icon = True
     apps = source["apps"]
+    before = len(apps)
+    apps = [a for a in apps
+            if a.get("name") not in REMOVED_NAMES
+            and a.get("bundleIdentifier") not in REMOVED_BUNDLES]
+    if len(apps) != before:
+        print(f"移除已剔除应用: {before - len(apps)} 个")
+        source["apps"] = apps
+        changed_icon = True
     by_bundle = {a["bundleIdentifier"]: a for a in apps}
     changed = changed_icon
 

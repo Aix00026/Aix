@@ -1310,6 +1310,9 @@ def main():
         if app.get("name") in ("GlassForSlabs",):
             app["subtitle"], app["localizedDescription"] = ZH_INTRO[app["name"]]
             changed = True
+    for app in apps:
+        if has_zh(app.get("localizedDescription")):
+            app["description"] = app["localizedDescription"]
     fix_icons(apps)
     apps.sort(key=sort_key)
     write_preview(source)

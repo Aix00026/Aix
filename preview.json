@@ -18035,14 +18035,14 @@
       "developerName": "Kyosee",
       "subtitle": "增强版多图源漫画阅读器",
       "localizedDescription": "VeneraX 是基于 Venera 增强的开源跨平台漫画阅读器，支持多图源与 AI 翻译。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/Kyosee/VeneraX@v3.0.6/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Kyosee/VeneraX@v3.0.7/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#4A8FE7",
       "category": "books",
       "versions": [
         {
-          "version": "3.0.6",
-          "date": "2026-12-18",
-          "size": 41394628,
+          "version": "3.0.7",
+          "date": "2026-12-27",
+          "size": 41448398,
           "minOSVersion": "15.1"
         }
       ]

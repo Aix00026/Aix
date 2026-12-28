@@ -17,9 +17,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "5.7.1",
-          "date": "2026-12-23T00:00:00Z",
-          "size": 104579428,
+          "version": "6.1.0",
+          "date": "2026-12-28T04:01:17Z",
+          "size": 136106717,
           "minOSVersion": "17.0"
         }
       ]
@@ -338,9 +338,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.3.0",
-          "date": "2026-12-25T04:00:34Z",
-          "size": 46965761,
+          "version": "1.4.1",
+          "date": "2026-12-27T22:56:55Z",
+          "size": 46972069,
           "minOSVersion": "15.0"
         }
       ]
@@ -472,9 +472,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.1.0",
-          "date": "2026-12-25T15:45:08Z",
-          "size": 19886744,
+          "version": "3.2.0",
+          "date": "2026-12-27T11:54:49Z",
+          "size": 20386337,
           "minOSVersion": "17.4"
         }
       ]
@@ -691,9 +691,9 @@
       "category": "books",
       "versions": [
         {
-          "version": "1.4.1",
-          "date": "2026-12-21T00:00:00Z",
-          "size": 65719153,
+          "version": "1.5.0",
+          "date": "2026-12-27T10:13:33Z",
+          "size": 66473811,
           "minOSVersion": "15.5"
         }
       ]
@@ -714,9 +714,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.8.1",
-          "date": "2026-12-18T04:09:18Z",
-          "size": 40083240,
+          "version": "2.8.2",
+          "date": "2026-12-27T14:50:43Z",
+          "size": 40144782,
           "minOSVersion": "15.0"
         }
       ]
@@ -892,9 +892,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "5.3",
-          "date": "2026-12-26T16:28:52Z",
-          "size": 14012136,
+          "version": "5.5",
+          "date": "2026-12-27T20:57:03Z",
+          "size": 14332089,
           "minOSVersion": "16.0"
         }
       ]
@@ -929,9 +929,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.2.3",
-          "date": "2026-12-20T18:53:13Z",
-          "size": 91007343,
+          "version": "3.2.4",
+          "date": "2026-12-27T17:20:52Z",
+          "size": 91474697,
           "minOSVersion": "15.0"
         }
       ]
@@ -947,9 +947,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.10.3",
-          "date": "2026-12-24T00:00:00Z",
-          "size": 21907514,
+          "version": "1.11.0",
+          "date": "2026-12-26T10:51:12Z",
+          "size": 21967878,
           "minOSVersion": "15.0"
         }
       ]
@@ -1008,9 +1008,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.2.3",
-          "date": "2026-12-05T08:09:08Z",
-          "size": 15653321,
+          "version": "1.3.0",
+          "date": "2026-12-27T18:05:08Z",
+          "size": 15781088,
           "minOSVersion": "17.4"
         }
       ]
@@ -1085,9 +1085,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.3.9",
-          "date": "2026-12-23T00:00:00Z",
-          "size": 21221280,
+          "version": "2.3.10",
+          "date": "2026-12-27T12:09:58Z",
+          "size": 21221879,
           "minOSVersion": "15.0"
         }
       ]
@@ -1376,9 +1376,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.0.0",
-          "date": "2026-12-26T00:00:00Z",
-          "size": 15933677,
+          "version": "2026.12.2",
+          "date": "2026-12-27T07:18:12Z",
+          "size": 15933686,
           "minOSVersion": "15.0"
         }
       ]
@@ -1430,9 +1430,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.1.0",
-          "date": "2026-11-13T00:00:00Z",
-          "size": 6138873,
+          "version": "1.2.0",
+          "date": "2026-12-28T00:08:25Z",
+          "size": 25369602,
           "minOSVersion": "26.5"
         }
       ]
@@ -1449,8 +1449,8 @@
       "versions": [
         {
           "version": "13.5",
-          "date": "2026-12-20T00:00:00Z",
-          "size": 105304647,
+          "date": "2026-12-26T13:19:21Z",
+          "size": 119875139,
           "minOSVersion": "15.0"
         }
       ]
@@ -1869,9 +1869,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.3.4+2",
-          "date": "2026-12-25T13:40:45Z",
-          "size": 49083695,
+          "version": "1.3.4",
+          "date": "2026-12-27T07:27:33Z",
+          "size": 49308789,
           "minOSVersion": "15.0"
         }
       ]
@@ -2237,8 +2237,8 @@
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-12-26T13:59:34Z",
-          "size": 7484766,
+          "date": "2026-12-27T14:21:11Z",
+          "size": 7484767,
           "minOSVersion": "16.4"
         }
       ]
@@ -2368,9 +2368,9 @@
       "category": "games",
       "versions": [
         {
-          "version": "1.2.9",
-          "date": "2026-12-23T19:46:18Z",
-          "size": 7701283,
+          "version": "1.3.1",
+          "date": "2026-12-27T14:31:56Z",
+          "size": 7838387,
           "minOSVersion": "15.0"
         }
       ]
@@ -2765,9 +2765,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.3",
-          "date": "2026-12-27T04:52:11Z",
-          "size": 26951462,
+          "version": "2.3.1",
+          "date": "2026-12-27T19:19:03Z",
+          "size": 27333358,
           "minOSVersion": "26.1"
         }
       ]
@@ -4629,9 +4629,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.7.6",
-          "date": "2026-12-26T11:03:57Z",
-          "size": 15313721,
+          "version": "0.7.7",
+          "date": "2026-12-27T13:29:45Z",
+          "size": 15540202,
           "minOSVersion": "16.0"
         }
       ]
@@ -4970,9 +4970,9 @@
       "category": "games",
       "versions": [
         {
-          "version": "1.3",
-          "date": "2026-12-26T00:00:00Z",
-          "size": 73002988,
+          "version": "1.3.1",
+          "date": "2026-12-26T23:42:24Z",
+          "size": 73007826,
           "minOSVersion": "17.0"
         }
       ]
@@ -4989,7 +4989,7 @@
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-10-21T00:00:00Z",
+          "date": "2026-10-21T05:04:44Z",
           "size": 14767413,
           "minOSVersion": "15.0"
         }
@@ -5006,9 +5006,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.8.13",
-          "date": "2026-12-25T17:09:33Z",
-          "size": 21228687,
+          "version": "0.8.15",
+          "date": "2026-12-26T20:25:31Z",
+          "size": 21178948,
           "minOSVersion": "15.0"
         }
       ]
@@ -5201,9 +5201,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.9.15",
-          "date": "2026-12-25T00:00:00Z",
-          "size": 761131271,
+          "version": "1.9.21",
+          "date": "2026-12-27T04:35:54Z",
+          "size": 764909271,
           "minOSVersion": "26.0"
         }
       ]
@@ -5273,9 +5273,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.0.0",
-          "date": "2026-12-25T00:00:00Z",
-          "size": 13401084,
+          "version": "3.2.0",
+          "date": "2026-12-27T02:06:27Z",
+          "size": 13717977,
           "minOSVersion": "17.0"
         }
       ]
@@ -5706,9 +5706,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.7.5",
-          "date": "2026-12-25T19:43:02Z",
-          "size": 7140067,
+          "version": "1.7.5-476",
+          "date": "2026-12-28T03:16:47Z",
+          "size": 7140320,
           "minOSVersion": "15.0"
         }
       ]
@@ -5911,9 +5911,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.21",
-          "date": "2026-11-28T00:00:00Z",
-          "size": 52170831,
+          "version": "0.24",
+          "date": "2026-11-28T07:46:29Z",
+          "size": 52513900,
           "minOSVersion": "18.0"
         }
       ]
@@ -5965,9 +5965,9 @@
       "category": "education",
       "versions": [
         {
-          "version": "2.0.1",
-          "date": "2026-12-23T00:00:00Z",
-          "size": 23680313,
+          "version": "2.0.6",
+          "date": "2026-12-27T03:34:12Z",
+          "size": 24101527,
           "minOSVersion": "13.0"
         }
       ]
@@ -6007,9 +6007,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.2",
-          "date": "2026-12-25T12:05:24Z",
-          "size": 16519079,
+          "version": "2.3",
+          "date": "2026-12-27T08:36:23Z",
+          "size": 16661124,
           "minOSVersion": "18.4"
         }
       ]
@@ -6120,9 +6120,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.5.0",
-          "date": "2026-12-19T21:56:03Z",
-          "size": 40315725,
+          "version": "1.7.0",
+          "date": "2026-12-27T18:36:09Z",
+          "size": 53967404,
           "minOSVersion": "26.0"
         }
       ]
@@ -6577,19 +6577,16 @@
       "developerName": "Leviidev",
       "subtitle": "在 iOS 上运行安卓应用",
       "localizedDescription": "把 APK 拖进来即可全屏运行安卓应用，基于 QEMU 虚拟机，需 JIT 支持。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/bebound/AltGallery@master/apps/Husk/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/images/main.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/images/settings.webp"
-      ],
-      "tintColor": "#5949E5",
-      "category": "utilities",
+      "iconURL": "https://github.com/Leviidev.png",
+      "screenshots": [],
+      "tintColor": "4455AA",
+      "category": "games",
       "versions": [
         {
-          "version": "3.4",
-          "date": "2026-11-05T03:33:53Z",
-          "size": 142303569,
-          "minOSVersion": "16.4"
+          "version": "3.5.1",
+          "date": "2026-12-27T22:20:24Z",
+          "size": 316418382,
+          "minOSVersion": "15.5"
         }
       ]
     },
@@ -6656,8 +6653,8 @@
       "versions": [
         {
           "version": "1.0.0",
-          "date": "2026-12-26T11:16:43Z",
-          "size": 145911994,
+          "date": "2026-12-28T02:19:38Z",
+          "size": 145913824,
           "minOSVersion": "17.0"
         }
       ]
@@ -7833,9 +7830,9 @@
       "category": "books",
       "versions": [
         {
-          "version": "1.0",
-          "date": "2026-12-15T23:26:06Z",
-          "size": 9370050,
+          "version": "1.0.1",
+          "date": "2026-12-27T13:38:42Z",
+          "size": 9402450,
           "minOSVersion": "18.0"
         }
       ]
@@ -7931,9 +7928,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.7.4",
-          "date": "2026-12-20T05:33:41Z",
-          "size": 105839890,
+          "version": "2.8.1",
+          "date": "2026-12-27T14:06:33Z",
+          "size": 150311312,
           "minOSVersion": "26.0"
         }
       ]
@@ -8251,9 +8248,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.9.9",
-          "date": "2026-12-20T19:28:09Z",
-          "size": 46349315,
+          "version": "0.9.10",
+          "date": "2026-12-27T14:29:48Z",
+          "size": 46789413,
           "minOSVersion": "15.1"
         }
       ]
@@ -8674,9 +8671,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.8.16",
-          "date": "2026-12-18T16:09:00Z",
-          "size": 22029601,
+          "version": "3.8.18",
+          "date": "2026-12-27T13:27:15Z",
+          "size": 22045396,
           "minOSVersion": "15.0"
         }
       ]
@@ -8964,9 +8961,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.6.0",
-          "date": "2026-12-24T22:07:08Z",
-          "size": 1575638,
+          "version": "0.7.0",
+          "date": "2026-12-27T21:02:14Z",
+          "size": 1608789,
           "minOSVersion": "17.0"
         }
       ]
@@ -9255,9 +9252,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.9.3",
-          "date": "2026-12-25",
-          "size": 68079101,
+          "version": "0.9.4",
+          "date": "2026-12-27",
+          "size": 68403460,
           "minOSVersion": "15.0"
         }
       ]
@@ -10113,9 +10110,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.2.0",
-          "date": "2026-12-26T08:22:48Z",
-          "size": 31255484,
+          "version": "2.2.1",
+          "date": "2026-12-27T11:46:45Z",
+          "size": 31449513,
           "minOSVersion": "17.0"
         }
       ]
@@ -10131,9 +10128,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.1.6",
-          "date": "2026-12-25T00:00:00Z",
-          "size": 31195254,
+          "version": "2.2.1",
+          "date": "2026-12-27T11:46:45Z",
+          "size": 31449513,
           "minOSVersion": "16.0"
         }
       ]
@@ -10327,9 +10324,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.4.19",
-          "date": "2026-12-26T11:56:04Z",
-          "size": 18575129,
+          "version": "0.4.20",
+          "date": "2026-12-27T16:18:33Z",
+          "size": 22596887,
           "minOSVersion": "17.0"
         }
       ]
@@ -10370,9 +10367,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "4.3.0",
-          "date": "2026-12-07T00:00:00Z",
-          "size": 14561784,
+          "version": "2026.12.0",
+          "date": "2026-12-27T07:08:11Z",
+          "size": 14561795,
           "minOSVersion": "15.0"
         }
       ]
@@ -10584,8 +10581,8 @@
       "versions": [
         {
           "version": "1.0.0",
-          "date": "2026-12-24T20:11:01Z",
-          "size": 18194029,
+          "date": "2026-12-27T11:41:19Z",
+          "size": 18448348,
           "minOSVersion": "18.0"
         }
       ]
@@ -10959,9 +10956,9 @@
       "category": "social",
       "versions": [
         {
-          "version": "1.11.1",
-          "date": "2026-12-24T10:14:02Z",
-          "size": 17108145,
+          "version": "1.12.0",
+          "date": "2026-12-27T16:26:18Z",
+          "size": 17639854,
           "minOSVersion": "15.0"
         }
       ]
@@ -11365,9 +11362,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.2.8",
-          "date": "2026-12-25T20:04:09Z",
-          "size": 9421380,
+          "version": "1.2.9",
+          "date": "2026-12-27T18:10:08Z",
+          "size": 9423549,
           "minOSVersion": "15.0"
         }
       ]
@@ -12581,8 +12578,8 @@
       "versions": [
         {
           "version": "2.2.2",
-          "date": "2026-12-26T10:43:06Z",
-          "size": 25152372,
+          "date": "2026-12-27T13:25:45Z",
+          "size": 25155285,
           "minOSVersion": "14.0"
         }
       ]
@@ -12598,9 +12595,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.4.1",
-          "date": "2026-12-15T15:08:17Z",
-          "size": 8930181,
+          "version": "0.4.3",
+          "date": "2026-12-28T01:43:22Z",
+          "size": 17788257,
           "minOSVersion": "26.0"
         }
       ]
@@ -12679,9 +12676,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.0.2",
-          "date": "2026-12-25T17:39:00Z",
-          "size": 31478586,
+          "version": "3.0.3",
+          "date": "2026-12-27T13:09:17Z",
+          "size": 31751580,
           "minOSVersion": "26.0"
         }
       ]
@@ -12984,9 +12981,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.4.3",
-          "date": "2026-12-25T14:17:44Z",
-          "size": 2214660,
+          "version": "0.4.4",
+          "date": "2026-12-28T01:37:15Z",
+          "size": 2217362,
           "minOSVersion": "16.0"
         }
       ]
@@ -13056,9 +13053,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.8.2",
-          "date": "2026-12-21T23:04:40Z",
-          "size": 3529916,
+          "version": "0.9.0",
+          "date": "2026-12-27T05:55:42Z",
+          "size": 3776514,
           "minOSVersion": "15.0"
         }
       ]
@@ -13156,19 +13153,19 @@
     {
       "name": "Provenance Alpha",
       "bundleIdentifier": "org.provenance-emu.provenance.alpha",
-      "developerName": "Provenance Emu",
+      "developerName": "Provenance-EMU",
       "subtitle": "Provenance 预览版",
       "localizedDescription": "多系统模拟器 Provenance 的 Alpha 预览构建，可与正式版共存安装。",
-      "iconURL": "https://github.com/Provenance-Emu.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Provenance-Emu/Provenance@develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
       "screenshots": [],
       "screenshotURLs": [],
-      "tintColor": "6E5CE6",
+      "tintColor": "FF6B35",
       "category": "games",
       "versions": [
         {
           "version": "3.4.0",
-          "date": "2026-12-26T17:37:28Z",
-          "size": 827751653,
+          "date": "2026-12-28",
+          "size": 828023016,
           "minOSVersion": "17.0"
         }
       ]
@@ -13812,9 +13809,9 @@
       "category": "social",
       "versions": [
         {
-          "version": "1.0.126",
-          "date": "2026-12-18",
-          "size": 4155441,
+          "version": "1.0.128",
+          "date": "2026-12-27",
+          "size": 4159261,
           "minOSVersion": "17.0"
         }
       ]
@@ -14182,9 +14179,9 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.2.0",
-          "date": "2026-12-23T09:09:16Z",
-          "size": 15586841,
+          "version": "2.4.0",
+          "date": "2026-12-28T02:37:38Z",
+          "size": 16068401,
           "minOSVersion": "17.0"
         }
       ]
@@ -14937,9 +14934,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.7.1",
-          "date": "2026-12-25T19:20:21Z",
-          "size": 13495981,
+          "version": "2.7.2",
+          "date": "2026-12-27T01:17:13Z",
+          "size": 14057392,
           "minOSVersion": "17.4"
         }
       ]
@@ -16762,9 +16759,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.17.0",
-          "date": "2026-12-25T03:34:08Z",
-          "size": 5671965,
+          "version": "1.18.0",
+          "date": "2026-12-27T16:06:15Z",
+          "size": 7166044,
           "minOSVersion": "26.0"
         }
       ]
@@ -17620,14 +17617,14 @@
       "developerName": "venera-app",
       "subtitle": "多图源漫画阅读器",
       "localizedDescription": "Venera Prime 是开源多图源漫画阅读器，支持图源扩展、收藏、历史与本地漫画。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/venera-app/venera-prime@v2.8.6/assets/app_icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/venera-app/venera-prime@v2.8.7/assets/app_icon.png",
       "tintColor": "#0784FC",
       "category": "books",
       "versions": [
         {
-          "version": "2.8.6",
-          "date": "2026-12-26",
-          "size": 16869870,
+          "version": "2.8.7",
+          "date": "2026-12-27",
+          "size": 16919990,
           "minOSVersion": "14.0"
         }
       ]
@@ -18250,9 +18247,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.9.93",
-          "date": "2026-12-25T22:20:46Z",
-          "size": 4409193,
+          "version": "0.9.94",
+          "date": "2026-12-27T15:44:10Z",
+          "size": 4429123,
           "minOSVersion": "26.0"
         }
       ]
@@ -18380,9 +18377,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.4.8",
-          "date": "2026-12-26T05:52:37Z",
-          "size": 54802161,
+          "version": "2.4.9",
+          "date": "2026-12-27T03:53:54Z",
+          "size": 54092252,
           "minOSVersion": "26.0"
         }
       ]
@@ -19478,9 +19475,9 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.24.2",
-          "date": "2026-12-27T03:02:20Z",
-          "size": 2352546,
+          "version": "0.24.8",
+          "date": "2026-12-28T01:46:40Z",
+          "size": 2463526,
           "minOSVersion": "16.1"
         }
       ]

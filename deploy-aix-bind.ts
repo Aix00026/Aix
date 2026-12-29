@@ -540,9 +540,50 @@ async function issueDrawSource(oldKeyId: string, udid: string): Promise<Record<s
 //   → 建临时记录、发私有桶签名上传地址 + manifest 地址。
 // GET  ?action=ota-manifest&id=<uuid> → OTA plist（内含 1 小时签名 IPA 地址）。
 // 客户端 itms-services 打开 manifest，系统 HTTPS 下载安装。
-// 防滥用：50MB 上限（免费版）、同 IP 每小时最多 10 次、记录 2 小时过期。
+// 防滥用：同 IP 每小时最多 10 次、记录 2 小时过期并顺手清过期对象。
+// 免费版单文件上限 50MB：新客户端分片上传（每片 32MB，总上限 500MB），
+// 下载走 ota-file 流式拼回整包并支持 Range；旧客户端单文件仍限 50MB。
 const OTA_BUCKET = "aix-ota";
 const OTA_MAX_SIZE = 50 * 1024 * 1024;
+const OTA_CHUNK_SIZE = 32 * 1024 * 1024;
+const OTA_MAX_CHUNKED_SIZE = 500 * 1024 * 1024;
+
+function otaChunkCount(size: number): number {
+  return Math.max(1, Math.ceil(size / OTA_CHUNK_SIZE));
+}
+function otaPartPath(id: string, index: number): string {
+  return `ota/${id}/part-${String(index).padStart(3, "0")}`;
+}
+// 过期记录的对象顺手删掉，免得免费桶 1GB 被临时包塞满（best effort）
+async function cleanupExpiredOta(): Promise<void> {
+  try {
+    const now = new Date().toISOString();
+    const q = await rest(
+      `aix_ota_installs?expires_at=lt.${encodeURIComponent(now)}&select=id,object_path,file_size&limit=20`,
+    );
+    if (!q.ok) return;
+    const rows = await q.json();
+    if (!Array.isArray(rows) || !rows.length) return;
+    const prefixes: string[] = [];
+    for (const row of rows) {
+      if (String(row.object_path).endsWith("/parts")) {
+        for (let i = 0; i < otaChunkCount(Number(row.file_size ?? 0)); i++) {
+          prefixes.push(otaPartPath(row.id, i));
+        }
+      } else {
+        prefixes.push(String(row.object_path));
+      }
+    }
+    await fetch(`${SUPABASE_URL}/storage/v1/object/${OTA_BUCKET}`, {
+      method: "DELETE",
+      headers: { ...svc, "Content-Type": "application/json" },
+      body: JSON.stringify({ prefixes }),
+    }).catch(() => {});
+    for (const row of rows) {
+      await rest(`aix_ota_installs?id=eq.${row.id}`, { method: "DELETE" }).catch(() => {});
+    }
+  } catch { /* 清理失败不挡安装 */ }
+}
 
 function xmlEscape(s: string): string {
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
@@ -560,9 +601,12 @@ async function handleOtaSign(req: Request, selfUrl: string): Promise<Response> {
     return json(400, { error: "bad_bundle_id", message: "包名不对，重新签名再试" });
   }
   if (!size || size <= 0) return json(400, { error: "bad_size", message: "安装包大小不对" });
-  if (size > OTA_MAX_SIZE) {
-    return json(413, { error: "too_large", message: "应用超过 50MB，云端安装传不了" });
+  const chunked = body?.chunked === true;
+  const cap = chunked ? OTA_MAX_CHUNKED_SIZE : OTA_MAX_SIZE;
+  if (size > cap) {
+    return json(413, { error: "too_large", message: `应用超过 ${cap / 1024 / 1024}MB，云端安装传不了` });
   }
+  await cleanupExpiredOta();
   const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim();
   const ipHash = ip ? await sha256Hex("ota:" + ip) : "";
   if (ipHash) {
@@ -578,7 +622,7 @@ async function handleOtaSign(req: Request, selfUrl: string): Promise<Response> {
     }
   }
   const id = crypto.randomUUID();
-  const objectPath = `ota/${id}/app.ipa`;
+  const objectPath = chunked ? `ota/${id}/parts` : `ota/${id}/app.ipa`;
   const ins = await rest("aix_ota_installs", {
     method: "POST",
     body: JSON.stringify({
@@ -590,28 +634,37 @@ async function handleOtaSign(req: Request, selfUrl: string): Promise<Response> {
   if (!ins.ok) {
     return json(500, { error: "ota_create_failed", message: "云端安装还没开通或暂时不可用，稍后再试" });
   }
-  const sign = await fetch(
-    `${SUPABASE_URL}/storage/v1/object/upload/sign/${OTA_BUCKET}/${objectPath}`,
-    { method: "POST", headers: { ...svc, "Content-Type": "application/json" }, body: "{}" },
-  );
-  if (!sign.ok) {
-    await rest(`aix_ota_installs?id=eq.${id}`, { method: "DELETE" }).catch(() => {});
-    return json(500, { error: "ota_sign_failed", message: "拿云端上传地址失败，稍后再试" });
+  const partPaths = chunked
+    ? Array.from({ length: otaChunkCount(size) }, (_, i) => otaPartPath(id, i))
+    : [objectPath];
+  const uploadUrls: string[] = [];
+  for (const partPath of partPaths) {
+    const sign = await fetch(
+      `${SUPABASE_URL}/storage/v1/object/upload/sign/${OTA_BUCKET}/${partPath}`,
+      { method: "POST", headers: { ...svc, "Content-Type": "application/json" }, body: "{}" },
+    );
+    const data = sign.ok ? await sign.json() : null;
+    const rel = String(data?.url ?? "");
+    if (!rel) {
+      await rest(`aix_ota_installs?id=eq.${id}`, { method: "DELETE" }).catch(() => {});
+      return json(500, { error: "ota_sign_failed", message: "拿云端上传地址失败，稍后再试" });
+    }
+    uploadUrls.push(`${SUPABASE_URL}/storage/v1${rel}`);
   }
-  const data = await sign.json();
-  const rel = String(data?.url ?? "");
-  if (!rel) return json(500, { error: "ota_sign_failed", message: "拿云端上传地址失败，稍后再试" });
   return json(200, {
     id,
-    upload_url: `${SUPABASE_URL}/storage/v1${rel}`,
+    upload_url: uploadUrls[0],
+    upload_urls: uploadUrls,
+    chunk_size: OTA_CHUNK_SIZE,
+    chunk_count: uploadUrls.length,
     manifest_url: `${selfUrl}?action=ota-manifest&id=${id}`,
   });
 }
 
-async function handleOtaManifest(id: string): Promise<Response> {
+async function handleOtaManifest(id: string, selfUrl: string): Promise<Response> {
   if (!/^[0-9a-f-]{36}$/i.test(id)) return json(400, { error: "bad_id" });
   const q = await rest(
-    `aix_ota_installs?id=eq.${id}&select=bundle_id,app_name,version,object_path,expires_at&limit=1`,
+    `aix_ota_installs?id=eq.${id}&select=bundle_id,app_name,version,object_path,file_size,expires_at&limit=1`,
   );
   const rows = q.ok ? await q.json() : [];
   if (!rows?.length) return json(404, { error: "not_found", message: "安装链接已失效，重新签名安装" });
@@ -619,17 +672,23 @@ async function handleOtaManifest(id: string): Promise<Response> {
   if (row.expires_at && new Date(row.expires_at).getTime() < Date.now()) {
     return json(410, { error: "expired", message: "安装链接已过期，重新签名安装" });
   }
-  const sign = await fetch(
-    `${SUPABASE_URL}/storage/v1/object/sign/${OTA_BUCKET}/${row.object_path}`,
-    {
-      method: "POST",
-      headers: { ...svc, "Content-Type": "application/json" },
-      body: JSON.stringify({ expiresIn: 3600 }),
-    },
-  );
-  if (!sign.ok) return json(500, { error: "ota_sign_failed", message: "拿安装包地址失败" });
-  const data = await sign.json();
-  const ipaUrl = `${SUPABASE_URL}/storage/v1${data.signedURL ?? data.signedUrl ?? ""}`;
+  let ipaUrl: string;
+  if (String(row.object_path).endsWith("/parts")) {
+    // 分片包：系统从 ota-file 下载，后端流式拼回整包（支持 Range 断点续传）
+    ipaUrl = `${selfUrl}?action=ota-file&id=${id}`;
+  } else {
+    const sign = await fetch(
+      `${SUPABASE_URL}/storage/v1/object/sign/${OTA_BUCKET}/${row.object_path}`,
+      {
+        method: "POST",
+        headers: { ...svc, "Content-Type": "application/json" },
+        body: JSON.stringify({ expiresIn: 3600 }),
+      },
+    );
+    if (!sign.ok) return json(500, { error: "ota_sign_failed", message: "拿安装包地址失败" });
+    const data = await sign.json();
+    ipaUrl = `${SUPABASE_URL}/storage/v1${data.signedURL ?? data.signedUrl ?? ""}`;
+  }
   const plist = `<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
@@ -661,6 +720,102 @@ async function handleOtaManifest(id: string): Promise<Response> {
   });
 }
 
+// GET/HEAD ?action=ota-file&id=<uuid> → 分片拼回整包流式下载，支持 Range。
+async function handleOtaFile(req: Request, id: string): Promise<Response> {
+  if (!/^[0-9a-f-]{36}$/i.test(id)) return json(400, { error: "bad_id" });
+  const q = await rest(
+    `aix_ota_installs?id=eq.${id}&select=object_path,file_size,expires_at&limit=1`,
+  );
+  const rows = q.ok ? await q.json() : [];
+  if (!rows?.length || !String(rows[0].object_path).endsWith("/parts")) {
+    return json(404, { error: "not_found", message: "安装链接已失效，重新签名安装" });
+  }
+  const row = rows[0];
+  if (row.expires_at && new Date(row.expires_at).getTime() < Date.now()) {
+    return json(410, { error: "expired", message: "安装链接已过期，重新签名安装" });
+  }
+  const total = Number(row.file_size ?? 0);
+  if (!total) return json(500, { error: "bad_size" });
+  let start = 0;
+  let end = total - 1;
+  const range = req.headers.get("range") ?? "";
+  const m = range.match(/^bytes=(\d*)-(\d*)$/);
+  if (m && (m[1] || m[2])) {
+    if (!m[1]) {
+      const suffix = Number(m[2]);
+      start = Math.max(0, total - suffix);
+    } else {
+      start = Number(m[1]);
+      end = m[2] ? Math.min(Number(m[2]), total - 1) : total - 1;
+    }
+    if (start > end || start >= total) {
+      return new Response(null, {
+        status: 416,
+        headers: { "Content-Range": `bytes */${total}`, "Accept-Ranges": "bytes" },
+      });
+    }
+  }
+  const length = end - start + 1;
+  const headers: Record<string, string> = {
+    "Content-Type": "application/octet-stream",
+    "Content-Disposition": 'attachment; filename="app.ipa"',
+    "Accept-Ranges": "bytes",
+    "Content-Length": String(length),
+    "Cache-Control": "no-store",
+  };
+  if (m) headers["Content-Range"] = `bytes ${start}-${end}/${total}`;
+  if (req.method === "HEAD") {
+    return new Response(null, { status: m ? 206 : 200, headers });
+  }
+  const stream = new ReadableStream<Uint8Array>({
+    async start(controller) {
+      try {
+        let pos = start;
+        while (pos <= end) {
+          const index = Math.floor(pos / OTA_CHUNK_SIZE);
+          const localStart = pos - index * OTA_CHUNK_SIZE;
+          const localEnd = Math.min(end - index * OTA_CHUNK_SIZE, OTA_CHUNK_SIZE - 1);
+          const upstream = await fetch(
+            `${SUPABASE_URL}/storage/v1/object/${OTA_BUCKET}/${otaPartPath(id, index)}`,
+            { headers: { ...svc, Range: `bytes=${localStart}-${localEnd}` } },
+          );
+          if (!upstream.ok || !upstream.body) {
+            controller.error(new Error(`part ${index} ${upstream.status}`));
+            return;
+          }
+          // 上游若忽略 Range 回整片（200），跳过片内偏移、截到所需长度
+          let skip = upstream.status === 200 ? localStart : 0;
+          let remaining = localEnd - localStart + 1;
+          const reader = upstream.body.getReader();
+          while (remaining > 0) {
+            const { done, value } = await reader.read();
+            if (done || !value) break;
+            let chunk = value;
+            if (skip > 0) {
+              if (chunk.length <= skip) { skip -= chunk.length; continue; }
+              chunk = chunk.subarray(skip);
+              skip = 0;
+            }
+            if (chunk.length > remaining) chunk = chunk.subarray(0, remaining);
+            controller.enqueue(chunk);
+            remaining -= chunk.length;
+          }
+          await reader.cancel().catch(() => {});
+          if (remaining > 0) {
+            controller.error(new Error(`part ${index} short`));
+            return;
+          }
+          pos = index * OTA_CHUNK_SIZE + localEnd + 1;
+        }
+        controller.close();
+      } catch (e) {
+        controller.error(e);
+      }
+    },
+  });
+  return new Response(stream, { status: m ? 206 : 200, headers });
+}
+
 Deno.serve(async (req: Request) => {
   const url = new URL(req.url);
   // req.url 在 Edge 运行时里是内部地址（http 且缺 /functions/v1），自拼公开地址
@@ -681,7 +836,8 @@ Deno.serve(async (req: Request) => {
   if (action === "verify" && req.method === "POST") return handleVerify(req);
   if (action === "draw" && req.method === "POST") return handleDraw(req);
   if (action === "ota-sign" && req.method === "POST") return handleOtaSign(req, selfUrl);
-  if (action === "ota-manifest" && req.method === "GET") return handleOtaManifest(url.searchParams.get("id") ?? "");
+  if (action === "ota-manifest" && req.method === "GET") return handleOtaManifest(url.searchParams.get("id") ?? "", selfUrl);
+  if (action === "ota-file" && (req.method === "GET" || req.method === "HEAD")) return handleOtaFile(req, url.searchParams.get("id") ?? "");
   if (action === "profile" && req.method === "GET") return handleProfile(selfUrl, token);
   if (action === "callback" && req.method === "POST") return handleCallback(req, token);
   if (action === "show-profile" && req.method === "GET") return handleShowProfile(selfUrl);
